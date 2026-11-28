@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:42:03.201993+00:00",
+ "updated": "2026-11-28T18:27:08.005761+00:00",
  "categories": [
   {
    "id": "top",
@@ -49,17 +49,17 @@
         "outlet": "El País"
        },
        {
-        "title": "La victoria del PSOE y otras sorpresas posibles, según las encuestas",
-        "link": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-11-28/la-victoria-del-psoe-y-otras-sorpresas-posibles-segun-las-encuestas.html",
-        "pub": "2026-11-28T04:30:01+00:00",
-        "desc": "El resultado más probable es una mayoría del PP y Vox, pero dentro del margen de incertidumbre caben otros resultados, desde la remontada de Sánchez hasta la ola derechista",
-        "outlet": "El País"
-       },
-       {
         "title": "Feijóo viaja a Ceuta en la jornada de reflexión para pelear los últimos votos",
         "link": "https://elpais.com/espana/elecciones-generales/2026-11-28/feijoo-viaja-a-ceuta-en-la-jornada-de-reflexion-para-pelear-los-ultimos-votos.html",
         "pub": "2026-11-28T11:33:15+00:00",
         "desc": "El PP afirma que el candidato no tendrá agenda pública ni participará en actos políticos para no infringir el límite legal",
+        "outlet": "El País"
+       },
+       {
+        "title": "Del paseo en bici de Sánchez al viaje a Ceuta de Feijóo: así pasan el día de reflexión los candidatos al 29N",
+        "link": "https://elpais.com/videos/2026-11-28/del-paseo-en-bici-de-sanchez-al-viaje-a-ceuta-de-feijoo-asi-pasan-el-dia-de-reflexion-los-candidatos-al-29n.html",
+        "pub": "2026-11-28T17:57:33+00:00",
+        "desc": "Recopilación de las imágenes que han compartido los políticos haciendo deporte, paseando al perro o en el tren, de camino a ver a sus familiares",
         "outlet": "El País"
        }
       ],
@@ -129,9 +129,9 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Noticias Telemundo Mediodía 11/27",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdEFvckplc2tWZnR2SFR0UW8xSkNqZzUyNGw4dzJHbmE1a2Q5YnNiWFBLa3N5bmx1a1FLdHFac21qdm1aazdBT2hMdXJpNXVMNi1ONnEtRW4zQk5Yc3cwU3drMkRGOE1vSHlqeEtyZ2lVM3ZKQThqS2s2VUxEbTgyeWFaOVlYVkR3dUdnZGZNVnBmQTRfZkNub1ktdWlYcTZNM1p0QTJwcGNTeWJxd1poWThYcVYtaW5KVkVjc1lzR3M0d2djMGpSeFl1SEUxcVVrcm1LTVRockE?oc=5",
-        "pub": "2026-11-28T01:35:00+00:00",
+        "title": "Estados Unidos sopesa un acuerdo con Rafael Caro Quintero para evitar el juicio; esto se sabe",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQzBSOFhHS0xfQ1pDRHpTSmN4dFVxN0VLVGZyQkljRE1wQnFaZzI1ZWtoSVg3ejd4cm8yaVl0Mmp6RnBJNkQ1ZEJ0Zk0xREhiN1VXSmE1aHNhdS1xY0ltMm1icS00R1d3X1lwWk01d0g3R3k0ZTVwUVM3RnNDSXRmaUx3Y3M4eXNVZ2F6YmEyY0JBU2JNcEFoUHQxNl8tT1NHN3dKS3JaaVRqSlZCNHMxamxXUUctclhhZVJCV2JpNVlhb2NyUlR4R3Uxb2NiN2dMTmc?oc=5",
+        "pub": "2026-11-27T23:10:25+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -179,15 +179,9 @@
       "name": "Univision",
       "items": [
        {
-        "title": "¿Dónde y a qué hora ver en vivo el juego Atlas vs. Toluca de la Liga MX?",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWXVrNFI1aExGbTRPemI2bktEdmtDRWJBc3Zua2VHZHo1OVQ3UHJ2V0VNM3lhVTUzT1IwZTZiNENvUGdWSl9sYVFQM3YtVDdTMS1jc19DOUxtcWhnVW5ZYlFkTDRLR3E5Zm1RaEZIbnlScEdnd0gySXQzeW1YVkh1Y2VFNXJobHNfUUVRX1hnVGZsN2UxYWFMVW9OaG9LWHFhSG8tT0VwYlNYeFRTQnlhZ0VOZ20wcHRnUnB6SkxodlJyQQ?oc=5",
-        "pub": "2026-11-27T20:26:00+00:00",
-        "outlet": "Univision"
-       },
-       {
-        "title": "¿Dónde y a qué hora ver en vivo el juego América vs. Monterrey de la Liga MX?",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWWFQdThPVmhGVTNPOUxHWlFFYUZSUmNnYUVoTmV4Y1NiejR6VVFCaFY5d1U4cmE0VmxuUy14cl9xWVZlY1V3U0NhcjRjZDI4czhfZmFia3k4Y2RoLXliN0tUSGp2MkNzZFFySktENm1xcy03TlVreHEwVzlJbHh4TlVGbUg4Y3RHZk5jTHI3MTVhREk0ZUt5Vk1mbDl3U0xaS041QVBsLVRVem1oNzJwcndnczFiUQ?oc=5",
-        "pub": "2026-11-27T22:13:00+00:00",
+        "title": "Hija de ‘La Venenosa’ se pone implantes de seno: “Es mi cuerpo, es mi decisión”",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDNZR3J4NjhiVmNzcWR4bTNDOENYbEMyTjdGZzluOEN3YVV3dURQZHUzbW1kNGttcUZYOXhQTVhBbC0zUXBnY2NneTFQTGxkTmpwVUhoOFhaRndmU1piVkZXS0VaQU84MU9uRHl6MklNd2hXNGhEdW9MVDFTWlBFdDZXRjVjR18xUDdEa0xaZ1lRYldwY0RpZGMycmh0US1aQWFJWERvUkw1SkpHYVUtY0Fidw?oc=5",
+        "pub": "2026-11-28T00:11:00+00:00",
         "outlet": "Univision"
        },
        {
@@ -197,15 +191,21 @@
         "outlet": "Univision"
        },
        {
-        "title": "Hija de ‘La Venenosa’ se pone implantes de seno: “Es mi cuerpo, es mi decisión”",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDNZR3J4NjhiVmNzcWR4bTNDOENYbEMyTjdGZzluOEN3YVV3dURQZHUzbW1kNGttcUZYOXhQTVhBbC0zUXBnY2NneTFQTGxkTmpwVUhoOFhaRndmU1piVkZXS0VaQU84MU9uRHl6MklNd2hXNGhEdW9MVDFTWlBFdDZXRjVjR18xUDdEa0xaZ1lRYldwY0RpZGMycmh0US1aQWFJWERvUkw1SkpHYVUtY0Fidw?oc=5",
-        "pub": "2026-11-28T00:11:00+00:00",
-        "outlet": "Univision"
-       },
-       {
         "title": "Se desploman las aprobaciones de visas para personas con \"habilidades extraordinarias\"",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbmZVZEZWWHY3Q2VwRnFPUGxrb0FDeEtyRXBMUEdEbllJaXVxQ1RsRVRubWhrZ3hWWEVEOTVTWWthVXAySHh4V1o4dm0wbVFUTDcxMjhteWJMbGd5UE9ITEdBU0M1dk10dWw5VlBES01vUFBURW9zRUF1aUxiMWdQdUdJckE2MlkxYTIzVFJXY1ZBTlBzUmxrVDVrZ0JQSXd4U3JMY2lZY3RqSmFDZHJHOGlXZEFsQXYxVG5pQjZqckM5cE1kMWVMcVdmNA?oc=5",
         "pub": "2026-11-28T00:21:51+00:00",
+        "outlet": "Univision"
+       },
+       {
+        "title": "¡Sobrina de Poncho de Nigris se compromete!: así se lo propusieron",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcjRPaDZHYmc5bXZrU1EzVU94dlktR2ZfN3VfNEVqUGtLeDFlc2YwTnhBY2RwVW5jOFhQamFCQkI1X0NQOERUVDBNQlFNUlhFdFJaMTBnVGtOYlhIQmIydGRvcF9EWnFMUFZmdV9SSmZmNElzQ0pnS2h0M2l1a1dfbG40LWtKUXVNVWh6S2ZGWlREYTc0ZWVQR2FOVXNuQXRMdHFjYl8xbTFmM3RtU3poZ3F3?oc=5",
+        "pub": "2026-11-28T00:29:00+00:00",
+        "outlet": "Univision"
+       },
+       {
+        "title": "Alejandra Guzmán se vuelve a lesionar la cadera en concierto: ¡la retiraron en camilla!",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOHZrM0JNY1ZCRU5CUUVPSEI5NUNnN3o2MlpyR29GVFBjZWtFZ0QwSzJGcmVsa19zUVh4Yl9hREl6YTI5RWJFTmNhUDNEN3luQ1hJYUpOM0Q2TGI3ejQyT2Z2MGd1enhWS1VaTzE0MjdqUktXTC0yMEtzSmRVcmVoeTY1LXZYa0tQVmhvQU12cGttYldsS3VmUHVGeFo0T2d1cmZjWW5XcE01RGl2c3k4ZW5SMHFHN01Xei1zT1N5X3RTZkxtVy1nVjZHVlRQZw?oc=5",
+        "pub": "2026-11-28T05:06:00+00:00",
         "outlet": "Univision"
        }
       ],
@@ -283,21 +283,21 @@
         "outlet": "Univision"
        },
        {
-        "title": "Hija de ‘La Venenosa’ se pone implantes de seno: “Es mi cuerpo, es mi decisión”",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDNZR3J4NjhiVmNzcWR4bTNDOENYbEMyTjdGZzluOEN3YVV3dURQZHUzbW1kNGttcUZYOXhQTVhBbC0zUXBnY2NneTFQTGxkTmpwVUhoOFhaRndmU1piVkZXS0VaQU84MU9uRHl6MklNd2hXNGhEdW9MVDFTWlBFdDZXRjVjR18xUDdEa0xaZ1lRYldwY0RpZGMycmh0US1aQWFJWERvUkw1SkpHYVUtY0Fidw?oc=5",
-        "pub": "2026-11-28T00:11:00+00:00",
-        "outlet": "Univision"
-       },
-       {
         "title": "Entretenimiento - Página 2830",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MM21uMzVPWGFFSC01bko0ZThLMG45dUwxdEZDSWxZNlk2Sjg2b0dJckcyd3p3LXVIdFhzYlRlQmo0Z3huQXBCX2tiNVpwRUxYbDVSRmQyVnBjQVlHclhlYVhxRE8xWnh1?oc=5",
         "pub": "2026-11-27T07:59:37+00:00",
         "outlet": "Univision"
        },
        {
-        "title": "Abogado de presunta víctima de 15 años de Vadhir Derbez dice que ella no busca dinero",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdjR0UVZ3SEwtVHR3VXZNNVJLSXQ4TGs1dU11RGR5UkNVb1lKRXFLcWNRLThjWDhOUi1wVzBVVTBfbVF4b3B4dHFBRHhLZE94MExIcWkwMmlyUFpHUndqSkVkNmNQb21jYTVpbklpUjhiSEJGb3RjQUNJOEhmU0YzRmdRZ29IUng4dkRrcDREeEc3bkNabzh4WkFET0l0Wmp4WHhPbmNiMGRPWFNIbjkwaWt6MnBXN21Tc0RoM2N1UU4yT2M?oc=5",
-        "pub": "2026-11-27T20:57:00+00:00",
+        "title": "Luis de Llano afirma que no podría pagar indemnización a Sasha Sökol: vive de su pensión",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUhXc2JXWmg4aWNVb21SMWEwNHQxcDEzNURyeUl4VHFlOHBkTEN6Sk1TVFhwbzdvRjFmQVlVcndKNFFmeHA2dUE3RVdMR3F1OG1JWWp6ZGQ4eEJITWlRRTNHM2xpNzBvZU1SX0RKSE1UbU0zV1BJeVZlSTd3YWhESGM5WElqR3lIMlhrV0RsX2V0Q3BPbmh1VkFXREthLUdBWkk0cTZJSmtRMkl6c19LTDU4T09EZGI4VHRTbEEyU1lpNE1WVGc?oc=5",
+        "pub": "2026-11-28T01:58:00+00:00",
+        "outlet": "Univision"
+       },
+       {
+        "title": "Ex de Ernesto Zedillo Jr habla de su relación con Michel Kuri, expareja de Lucero, ¿fueron novios?",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOUxyWlR4NmZEcGwydzBjLVJTcnMxQm4zRWRVUEhjVWYtUFVxU0twTFFhbFhOaHNKcW9XMTlBTFotZUE4ejR4cWR6NFJDNHZjemlxc0NXbHR1QjlBS3NpZ2laSlBfb2loN0VHekNFQnV2NFZiVEEtQm1DYkRicU9HLTZNajExa2ZybVZKenV1YzVZWklvQklmUUNYWHJEMXZxeU1kTFBiSFA?oc=5",
+        "pub": "2026-11-28T04:28:27+00:00",
         "outlet": "Univision"
        }
       ],
@@ -345,33 +345,9 @@
       "name": "El País",
       "items": [
        {
-        "title": "Capitalismo de Estado a la estadounidense: cómo Trump normaliza la injerencia en las grandes empresas",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUTFfWjduWnB2TUJOVnhQTEhFeGY1WFZTMVJkaGpPN3N2eVpXdmRMYWpIM2w1dGhmRzV4NTVVVEdjVkEyRDFEaFZkamhHcGlpbTdGMkhXYy1jVXJWbUF4WWdfcHQzUS1iWEFUTWFhXzdIMXVTT01MTTJTMnQyUWNVeE9fZEpuTlc2LXlXanZOOFJLM25zZW9aZGx3cXo5VXgzc3BfQzNiWk9DTjZmQUl0SklZNTVvNDZKTEdQa1FfZTNRdnZPaEVySENfVmJQNHNVVGtpM9IB6AFBVV95cUxPWXN4ZVpWUUpJWXVZV1Y2WGswN1RsYUxxeGFMU1RmUG5RQ2F1QUNTZk1lSGdCNElhVVNCWjd0ejlQNHN2bnA0M1pveWRlTWpzUmtESWFaVHRGZm5CajBiUFcyaEJrZjUwakRRdnpXVlc4NnROTHFmUkxNQVFFLUZGZmF0ZUoxWm5OcGdXRzdsRGRWNmRseU9PVTNlVHQ5MnE2aFdwU2lMeTN6emFkZ214WW50X1JTa2RNZjN5N2JPcGpVZm9jVzhCQW9aYlFsd2t0UUtjU0JZNTI5allWUnhLTkxRM3BVS3ky?oc=5",
+        "title": "Samuel Vilchez Santiago, representante estatal de Florida: “Los demócratas deben priorizar una reforma migratoria”",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQby03RzlITW5zVWRUMExOSmR6YVZBVVNGZUJsS0l4MExSWk0xUlk3SmdValNLMUF4ZC1ZS2VnR2JZQmJnSUN2eEZ2aHVqRWd4NkVxSV9FeGplbldoUmhOdVZ0RTVnY2lmT2ZkNnBCajB6QktJb3prd19GSmVmZjBSM3BiZzFEUUhnTnZiZXhoUU1zRGV5azJKTE5hQkNnUnpjSUlsdFA3MXQtUmR0enhBSkR3MjFpX2xqMTh2a1FqY0VkNUpYbnFmODBJTVQ4QWRIUTdDN2FqUTRCclRRY09CMHg2YTkwWnRSZGI2cERfONIBgwJBVV95cUxQLXRmVVpUTXgyMHB2dElDV1k0cTdWMlpQZ3N5Y2lXX3Y1TG9sWHFNNDJxdjd3WUQwdF92Njg1WGVQOVM3Um95RjlSWUcxTXZZMWxSWDNHY1VIeldBX2xTRzBsb1pZci0taEgwZXZVTXFKNmlDWk9Qc19MOUlwNnFqbUZGTk4xNW1kdndzU1ptNFA2akV3clRkRTRaN2dRekdGYlJ0by1KdXNOOE9oM2xJM0xNVnczcElmS0kydi1Scy1SLWVscFQ5U3FDMVhqYk9iUlM0MmdsTk9LaU02UGdqa3JvMzgxNWdTM2F2RHNsV1l0dHgtaDllUHNHajhtWE9SaHBR?oc=5",
         "pub": "2026-11-28T09:30:00+00:00",
-        "outlet": "El País"
-       },
-       {
-        "title": "Las pensiones subirán un 3,5% en 2027 tras crecer la inflación el 4,1% en noviembre",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWdmMVNJVDdDOHVycjM4TEZua09HTU9nS3pac1FWRGljaUxfLThDVDk5S1prQ0VJNjNEQlBuTjZjQXkxMWlIMjVDUnFObEJNUDQweF9HLVI2WHlNYVp4azZXTkVDM1VvS05RbG4wb3BpRlVsTUU0Slh6T3hJekJwMGRnZDRqd9IBmgFBVV95cUxNQlRTZ2RRSElLQUJCQnM1WGZWUUNNOXdmeE9CZTZmOVE4ZjJnc2JjYm5UbFpGa3ZIVkQ3eFNTdGlXeE9jcTN6OFlvU1FvRWxHSXp0N1dLMGJEd2cwYzBwLU9JRHFxeGtuWkZyaFhmaGw3ODk3ZE9iQlMxTXdLaWdubUVxYXRLdDVwNXRxb2FxMUJTdldmbGE5ZlVB?oc=5",
-        "pub": "2026-11-27T08:00:08+00:00",
-        "outlet": "El País"
-       },
-       {
-        "title": "España se convierte en la última oportunidad de México para recuperar el caso contra Inés Gómez Mont",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOHI1a0I0cVpJUzFvUmVVUjhtbGFLdUlVNWVxOGhpR2dVdXpRZmNhZU1xOFdYNENRbnFQUlIxQlZRdjNyY2hJWjljbFdzbVRjTWxrYnFudGloYVAzUlRibDFtcGUycjdqcE05czJ1WkFpWm91bEFzZDZ1WE5fWTJMZHJDU1NDYlJtY3R4bVh1ZmpFc0VXWW9PRnEyX3dGdVI4czVEV3RJeHVmSlZrNzNueFVuQnNLVkNtRTdUWkV5eFlfdG1JN3B2akJGODVmY3dUUGFnVlZkSGdzZ9IB7gFBVV95cUxOdEVCSGV3eEI3OWhRSmZHWlkwSnMyMWVkZWM4ajBVcW9sQlNiOVRyU3J0Zm02cEd3R3hybXZpeWg5QWhIdk5ZTmRqRXVnaUhCamJLVTdvS25CeFdhNExVZVc3N0d3SEJnRmkzclNUZHBYM3UyVkhlM0JjY0ZIdnZZSmdaZm9UUFd5NGtYS2RqS3pmcDhxZkNjSzBGZE5KMkswVUNfNkJQZWQwWFdKMmY4ZDB4Sm5wVlRLcXo4UUU2N3dGcllUSEJVcEZJek1iXzA4RjQtRVdIMjd4aktIdVRJVWMtam5fdUg5NUYzY0p3?oc=5",
-        "pub": "2026-11-27T09:30:00+00:00",
-        "outlet": "El País"
-       },
-       {
-        "title": "Los diez minutos que desenredaron el nudo para encumbrar a Hernández de Cos como presidente del BCE",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRDR3R3hSb1VZQTRweXh1NEtvaFVZMm96ZjdtNk84T1ZGZmRTWHVvOEJkOGxITGpQVlRiTUtKZTNLNEtGU1hGb2lVVGZ2MTZkNWtEUTZjZXZzYmN5ODV3aFVuUHFtUFM2MXFVQVdCY3lMbURwa1MzZldaSHVIc0h1LTJUWmRWVlZjNEt2Q05HTlFUMnBpb2EyRDNXNTV6SnYyM250R0pHb0FIS0hkVFlpUWVmUEtISnExX2NqUkhXOElmUWpoYWE5cDJnU2JDM2NZNkx4NUhwRFEyTmvSAe8BQVVfeXFMT2V5N01tSWh0VTVaRnZoQ3ctUkZkWjJUY1ZNc05YZnZVd0kzZWdRWHlYcUtkNVdwY1FweGxSbE4tWW5RTkVqY25pYlZLRVVkNUN3REdEc083N2RjLXROWFQ4b3BUVjJ1YU5vODF5WnhOTXNsM1NnbllOM05BMDZfZ21xUFB5dzdiSGx4RjF5MXo2N3RCVWtFcVJ4aExiSUR1RHBjSjF5M2hWMkltX3YxZnJ6WldIZW9uZXRFTW02OHdRZGdtOXJGVmhhcEVfa3FQVC1GNnhaRm01Y3YyRUpHUjhid1Y1eG9aUGVmMGQ2OVk?oc=5",
-        "pub": "2026-11-27T04:30:01+00:00",
-        "outlet": "El País"
-       },
-       {
-        "title": "Rodrigo Valdés, director de Asuntos Fiscales del FMI: “La situación fiscal en España requiere atención a las pensiones”",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc1FiX1NhcXN4RXhYdXhNUVBERVJMeGsycE1FYVN4VGVkS05xQ0dUMFFZQ1o0LXQ3TVBFS3diSlZVVVViWGdfUE9GREx4Tkd5VGdIajVxdFN4UzFQUFFtLTNDUEVlUjRPSnZZQW90dU96S3ZnZW13Wm03ZGxHXzRfUlJURUVJWEkyZmNERlJiN25KWmx4TUsyUlpaU0IzVGpEeFFDV2Uxc25lanlPOGltQXZtNE1wT1dpak9JdlNNRFdnTktMRjdDWDBCckZDUHVkNmlYQTA4bjNuRmdZZ2dCcXh3LTJCM09vV2R0X2dfcHfSAYQCQVVfeXFMTlh1NmFIWHJvRTkycTlFNmI1Qm5MX3RWUmxVUmdnRnFJb1k4cXBRVEtUcFJTUklBNUliWk1uTm9kaFFZZVdFT095T0RjTi1xNzZJYTREeHN0TUM0NWttbzl5VUJpek5hdjd5aU1DNDlITk8tVjJjdExvQnZBUHc4UnR1YjY1blZMR2xkNWQxMkVkVVpqS2tSUG1VS2VCQ0diZ0licG9GVU45U0Z2ZllWZmFjQVZMc2cxbEJPWHQ5ZWFZc2UxQ1BPamlPejN5RGhDZ3pUdnZGbHRGWGF4LVdGUXItMjBiRThTa1FUNU1Ld19XUDZiZ25Mbnk3UEhOalg0Wk53T2U?oc=5",
-        "pub": "2026-11-28T04:30:01+00:00",
         "outlet": "El País"
        }
       ],
@@ -511,15 +487,15 @@
         "outlet": "Fox News"
        },
        {
-        "title": "Tom Brady and Terry Bradshaw roast Aaron Rodgers for McCarthy breakup; both feuded with their coaches",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUk40MlAxaUJReEhrUFZCOG9ZMWxCVFkwWFZuNUxJVTdKSE9VZVBIMEhXX2hvZE1TRTdaTW9oclVGalBsUDdZazdoaGF5dmNVZWdkQlVOV3c1c1VVU3Uya0xZQXlBcy1aVk1BaVlDdGtBZDlvSjN6WTdnQlRZdHRHa3BYWDFidTlmM3JsRlpuZmYxVjhSXzl3eV90NkFkZDNLNWd0bFhtZEdXMVJYX2FxOHhBTWtQR0dwcFJXRXo3aGRMTVFJUS1R?oc=5",
-        "pub": "2026-11-27T15:44:17+00:00",
-        "outlet": "Fox News"
-       },
-       {
         "title": "Multiple Florida State captains refuse handshakes with Florida at coin toss, raising sportsmanship questions",
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdkpFQlo0T193VTJxTW5relNQbGVXajdGS2EydndsX19reW5MbmozUGhlSGIzVHRrSkQ1QzY0ay1neF9wSXFTS2pYQ1JQekJ0ZFU5RXdYX3B4Q29TV09EQ0FCV2d1aTIyM3JjZjdNZmJhNWtpd2x2cXA3cEdKeFR1a2dOOUtpbkk3ZG5EN0RodWR4TTlnMmphb2NPVjlfbFdoZlpfbm5kVUVKcGlmdGhadTlYUEd1ZEFqUTNfLTlESGNzWGtEWGItT0RDSllKMWh2SVlBeg?oc=5",
         "pub": "2026-11-28T02:35:20+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Tom Brady and Terry Bradshaw roast Aaron Rodgers for McCarthy breakup; both feuded with their coaches",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUk40MlAxaUJReEhrUFZCOG9ZMWxCVFkwWFZuNUxJVTdKSE9VZVBIMEhXX2hvZE1TRTdaTW9oclVGalBsUDdZazdoaGF5dmNVZWdkQlVOV3c1c1VVU3Uya0xZQXlBcy1aVk1BaVlDdGtBZDlvSjN6WTdnQlRZdHRHa3BYWDFidTlmM3JsRlpuZmYxVjhSXzl3eV90NkFkZDNLNWd0bFhtZEdXMVJYX2FxOHhBTWtQR0dwcFJXRXo3aGRMTVFJUS1R?oc=5",
+        "pub": "2026-11-27T15:44:17+00:00",
         "outlet": "Fox News"
        },
        {
