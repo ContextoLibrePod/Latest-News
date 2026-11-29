@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:27:54.556094+00:00",
+ "updated": "2026-11-29T20:21:37.584038+00:00",
  "categories": [
   {
    "id": "top",
@@ -28,38 +28,38 @@
       "name": "El País",
       "items": [
        {
-        "title": "Resultados de las elecciones generales 29N, en directo | El sondeo de TVE da como ganador al PP y Feijóo podrá gobernar con el apoyo de Vox",
+        "title": "Resultados de las elecciones generales 29N, en directo | Con el 12,5% del voto el PP y Vox sumarían 178 escaños",
         "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-        "pub": "2026-11-29T19:26:55+00:00",
-        "desc": "Los colegios han cerrado a las 20.00 | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023 | A las 14.00, habían votado más del 45,7% ya el máximo en demo",
+        "pub": "2026-11-29T20:20:55+00:00",
+        "desc": "El PSOE lograría 113, Vox, 47, ERC, 10 y Frente Amplio, 10 | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
         "outlet": "El País"
        },
        {
-        "title": "Récord histórico de participación en unas elecciones generales a las 18.00: el 68,2% ya ha votado",
-        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n-a-las-1800.html",
-        "pub": "2026-11-29T18:24:41+00:00",
-        "desc": "El porcentaje es casi cinco puntos superior al máximo de la serie histórica, de marzo de 1996, tras un salto de 15 puntos respecto a 2023, el mayor registrado. Cinco comunidades autónomas superan el 7",
+        "title": "Cómo va el escrutinio y cómo fue en de 2023: el PSOE empezó ganando y luego creció el PP",
+        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-fue-el-escrutinio-de-2023-el-psoe-empezo-ganando-y-luego-crecio-el-pp.html",
+        "pub": "2026-11-29T04:30:01+00:00",
+        "desc": "El recuento sigue patrones habituales. En 2023 y 2019, conforme avanzaba el conteo de votos, bajaba la izquierda y subía la derecha",
         "outlet": "El País"
        },
        {
-        "title": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
-        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-mapa-de-la-participacion-en-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
-        "pub": "2026-11-29T13:46:42+00:00",
-        "desc": "La participación a las 18.00 ha superado el 68%. Mostramos cómo votó cada lugar en 2023 y en 2019 y cuánta gente ha votado hasta ahora",
+        "title": "Los resultados de las elecciones generales del 29-N, municipio a municipio",
+        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/los-resultados-de-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
+        "pub": "2026-11-29T20:06:26+00:00",
+        "desc": "Explore los datos y decenas de combinaciones para ver el voto. Escrutado: x%",
         "outlet": "El País"
        },
        {
-        "title": "Las elecciones generales del 29N, en directo | El sondeo de TVE da la victoria al PP y Feijóo podría gobernar con el apoyo de Vox",
-        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-noche-de-las-elecciones-generales-del-29n-en-directo-programa-especial-de-video.html",
-        "pub": "2026-11-29T17:55:29+00:00",
-        "desc": "Sigue con EL PAÍS la noche electoral con el análisis de nuestros especialistas y todos los sondeos y resultados minuto a minuto",
+        "title": "Cómo ha votado España en todas las elecciones generales desde 1977, en mapas y gráficos",
+        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-ha-votado-espana-en-todas-las-elecciones-generales-desde-1977-en-mapas-y-graficos.html",
+        "pub": "2026-11-29T04:30:00+00:00",
+        "desc": "En el mapa puede explorar el voto en 16 elecciones, municipio a municipio: repasamos además datos históricos de participación y reparto escaños en todas las provincias",
         "outlet": "El País"
        },
        {
-        "title": "Diez números para seguir el escrutinio de las elecciones de este 29-N",
-        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/diez-numeros-para-seguir-el-escrutinio-de-las-elecciones-de-este-29-n.html",
-        "pub": "2026-11-29T15:14:08+00:00",
-        "desc": "La mayoría absoluta está en 176. El PP parte de 137; el PSOE, de 121. Vox doblaría sus escaños llegando a 66. Frente Amplio aspira al 10%. Podemos y SALF necesitan un 3% en Madrid",
+        "title": "El PP gana las elecciones generales según el sondeo de las televisiones públicas",
+        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-pp-gana-las-elecciones-generales-segun-el-sondeo-de-las-televisiones-publicas.html",
+        "pub": "2026-11-29T19:19:30+00:00",
+        "desc": "Sigma Dos otorga entre 129 y 134 escaños a los populares, frente a 119-124 el PSOE y 44-48 a Vox",
         "outlet": "El País"
        }
       ],
@@ -123,15 +123,15 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Sobrevivientes de tiroteos piden a la Corte Suprema no revertir medidas sobre armas de asalto",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOakI1X1pfUGhjY0VuYjk4cmlzM3MwaHQyRHBwcnQ5a2JoZWlHQUR1MUhXQ0R3WmxZSEI2LU5rcmxXQ0FLMWVlc24yeWNBeHlCaGd4RHo1REIySTlkbWtwV0tSNkpIcXpfMU1iYVJmWUhUN2tISERDVzhHc1ozR09WSWlfS2FERWRpbThVUnE2eGh6M2R2VVVOY3BhOHpRYXV5TlluaTZQWTlGQkFuMHVCTTlFdlljUQ?oc=5",
-        "pub": "2026-11-28T23:57:57+00:00",
-        "outlet": "Telemundo"
-       },
-       {
         "title": "Noticias fin de semana 11/28",
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdW11YkpieG8za2VKazdvcTlTSEFFczc0WEcxTU1Vc05ZdktIal85bFdDVFA1NmRPZm05bjhfTlM4cE5kdTc0RzYxZ1EyeGhVbEpnQV9nSVNwem9QMk5KVndvdTdnTGl5eTJ2LWZUYUNDUV9KOUVEU1NoOWU5Q2hiQmZYb2hickR1enRIQ09XaG1XYXhQQ2k0ZmV0bGZhZlJOZ0R4OUZJX21iTWUxZEtyVHpxekh1UEVjQXJZcy1JTW4tN05YZFBOQkxvMng3c3M?oc=5",
         "pub": "2026-11-29T19:05:38+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Sobrevivientes de tiroteos piden a la Corte Suprema no revertir medidas sobre armas de asalto",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOakI1X1pfUGhjY0VuYjk4cmlzM3MwaHQyRHBwcnQ5a2JoZWlHQUR1MUhXQ0R3WmxZSEI2LU5rcmxXQ0FLMWVlc24yeWNBeHlCaGd4RHo1REIySTlkbWtwV0tSNkpIcXpfMU1iYVJmWUhUN2tISERDVzhHc1ozR09WSWlfS2FERWRpbThVUnE2eGh6M2R2VVVOY3BhOHpRYXV5TlluaTZQWTlGQkFuMHVCTTlFdlljUQ?oc=5",
+        "pub": "2026-11-28T23:57:57+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -185,15 +185,15 @@
         "outlet": "Univision"
        },
        {
-        "title": "Leo, horóscopo del domingo 29 de noviembre de 2026: fortalece tu mente antes de dormir",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdllmYXVzaGIyRTg4dmFJc3JCb3FYVmF2WFRkcW85TVdnZk1pYWZJem90YWxQeUY4RFJpNU9KU3JxODN0bjdUNDkyM1p5NUtFc0V1ZktwTndyRXdvZnByOVZpVmlSZVdBbzJpVHowdUYxTVczaU02YTZmVVVqZER2RGgtLUhoQVQ2LV9nUjdBOA?oc=5",
-        "pub": "2026-11-29T04:07:02+00:00",
-        "outlet": "Univision"
-       },
-       {
         "title": "Libra, horóscopo del domingo 29 de noviembre de 2026: construye un refugio de paz",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzhBQjAwdEpiOWJINGZhcW5QVEFqTGVoemZ2OTNyakctcTFkckF5eVBoOGljSC1vbVNkbnNlbFRSNDdPWldYRW5QYnNCcUZ4UnZQbko2el9fTVVXYmpTamd5aUNPX1Jic1lQOU1xSlhfa1hVMDhNNG54bkFoZ0FIZzQ5Q3JlV0Jla2I4Y2JGcjlSdw?oc=5",
         "pub": "2026-11-29T04:07:08+00:00",
+        "outlet": "Univision"
+       },
+       {
+        "title": "Acuario, horóscopo del domingo 29 de noviembre de 2026: suelta el pasado, abraza el futuro",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0p4TXJZYmpjdTFrU3lqZDdEc2hhZ0hfVm12MlJkcDV4WDE5MFNKNzQxMThkNFVoTTdpaTA3dllLVU1Qdk8yM3J0T1JsdmpKTm5DYzByQVY5QVFHSDBGX1RLZzFMTTZ0MEE3YmllZ3ZnVUluWW51alY5U3ZxUVo3d3hZdEZYZGx4cDYwWE5mbWhpc2E4?oc=5",
+        "pub": "2026-11-29T04:07:04+00:00",
         "outlet": "Univision"
        }
       ],
@@ -209,27 +209,27 @@
         "outlet": "Telemundo"
        },
        {
+        "title": "Newcastle sorprende al Brighton y rompe su racha invicta en casa",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSEl3VDJsbl91OGpONVRHQkZILUUyV2ZDOVJHek1pVFgyUXVacHk2NENHRklWRXg2TUdwWVpoMHdpeHp4MnktX28wdlUzYjU2c25yNVZoYjBsblRPcDVoTXRsaE9vNjRrRXlwSDI4SjdwWG5JMTM2a2JLRnlkUmhyWkhuWGxOOTVmUzE3OGZCdkVxUkFJbXhsdXVUWHBMR1lRb0xMaEJjeWxjWXdjaGp1NVpPNms0bE1icU8tVll4R3VqQkw4TC1EYlR4VXpHZw?oc=5",
+        "pub": "2026-11-29T18:05:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "¡Polémico gol del Arsenal! City reclama falta sobre Donnarumma y mano",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONy0xX3FqbVg1dE9aeVVGeHlsRHMwTnhheG1oZGoyMlgxc2JKa0lnR3hTalg4d2Fkc1RWLWVFT3E2dm1jbGJZTC1HeE9LazRmQkJpOTc3N2Rjbjg1Z242UnM5MXphLUpmOU1nUEt1UU1OYkI0QkJyOXdpSDFtUmRJb2Uwb3hNc0Nwa0poZm1lTEhFUDdhWFBYRExWTDFMTlJ5aFZNd1lid0xTWkxJZkVNNUhXUE11dlNVT2x2YkUtbnVVbTl1NXlFY0lxekJ1c2lFUXc?oc=5",
+        "pub": "2026-11-29T08:23:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Enzo Fernández hace el segundo gol del City en potente jugada",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVhIWFc5ZjNxQXRabGtfQUJVNVZ6TGxXUVpnc3FPVnJCdHhuNGdXVDBxLWs1TmZDLVNsaVg1d3RqUGJVYjMxd1ZfMWNPeDRIb3NJOHlBZDY2QU5obG9GRGt0QmxCdmFyb1AwbUE3cW13cG8tNE1LT0Zyc1JQX09YU2NESEwxZGVHVllON1dnZXB4cTZKUENfRVB1NVlpODNRRWt4VTUwWXlmcG5ZanJoQnFrOGxlWEFkLWxZRjAwSy1RRHRBMHN0Z3Fn?oc=5",
+        "pub": "2026-11-29T07:22:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
         "title": "Gol tempranero del Newcastle por la vía penalti",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQamN0Mm42d2lfLXF0b1ZOejdqODVCS2x6VzFIdUJhQW5KQzlvczVJUGk0TGZmNUk0YzRvcnEwLU5oQmMta1RfcnlFaTEwU1kwX1VXOUdjX2lZaHhmSnVEU0N0SURsS3YzNkNFbTNKR3Q5aE82dm1aekxHaWRjbnl2Q0gwZ2lIb095WkpzdURZcjlMTmtrMGJwQjhCZGo1bllxWjdJQUl6M2VsQ29NQTRneGJWZVo0aGs?oc=5",
         "pub": "2026-11-29T07:49:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
-        "title": "James Maddison rompe el empate y Tottenham pega primero al Sunderland",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONEU1TDFTWDE1cmNsY2REcjhmY2o2REJHdlFXUzA5a2k0al84YzE2NVd0Q0hYQU0zNTZnemxKOTBrZXN6RVF4U1JyNGtmOTloVDNlajNoZ3VTWURoRG80TTJHbVBxcWRJX2xlcFd2aWoxX3d1dHVfOTJTN1dBanJ1eVpLZDhXRjFBT3R1d0JnWVA5ajVOc0w3TzVQUHhUeVR6VDBKOVE1VVVrRURXZ3NvSU4wd2ItSUVrQkEyNDdIek4xZnB4U1E5aDdFUVhmcFRCX2k5VQ?oc=5",
-        "pub": "2026-11-29T06:16:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
-        "title": "Everton y Liverpool terminan empatados en el Derbi de Merseyside",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV0xZX3JTM3lFZ2NvNzg4ZEhXU3prOThDbzZkTllUSjRvaGFxcGFpeEp0RmlQamxLU3ZDWDFudkNpaWhTMWE2RURuV0ZSdUpPa21xVElQYTh4Vm44YTZEWWVtQTczaGJDdHZkdlpWWGkxMnh0VXpybEZEcDVQbVRjdXpSZGhwaEVPT3k0UHhzUjZHU1dOSHpuTzVmS2J3aGFtSHlxdmZ3UEZXM1duQUpQZUFWSHJ6dWN3VmJURmFMdllCTHRwd2E5c2VQSkZuUQ?oc=5",
-        "pub": "2026-11-29T15:09:10+00:00",
-        "outlet": "Telemundo"
-       },
-       {
-        "title": "La pesadilla del Manchester United no termina: Pochettino tampoco encuentra respuestas",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVzdCTGVCNUp1akVZQktZTEJPV0R6cGdNX0xYSDRKRTRlVmFUbFhPbE1vOWFKMmw0Y0dHMkdfb1lFa044SDBwTmNVaEpKWHVBZnp5R3diUktNLUZxU1V2SWRqNGk2eGEya2pobjYxWG9xTDJHOUpKTjlTN21TYVpPRGZ2VUdyUV93WmlmdHF4dlI3MUVCQUp4SnJBTGFVQ0F4MnpXbF9vM2lMZGdWWklQOHA2blBrdWw4ZUFjeVY5Q0l1djNnZXZqa1UwQzUwRktEVTdjSExkNXBTbWFPMWQta2dPb1hxS2xWUXc?oc=5",
-        "pub": "2026-11-28T07:09:00+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -291,7 +291,7 @@
        {
         "title": "Muere Mike Love, cofundador de los legendarios Beach Boys: fue voz de 'California Girls'",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObjlXN1hidVNYdzlvcWNLaFpEemh5UlBQNHUxNXNleWhsWWRoMGhQQkdSV1dNWmdTSnMtbndFNi1DZmRPOTVON3RzcE9fTDlpM0lwbnoyanA0YzJ3MTVrQXNJVTQ1TGV3ekFXR1lQV2VwQ0o1VUVRUTU0Q2g0YnFUVDc1MA?oc=5",
-        "pub": "2026-11-29T13:54:51+00:00",
+        "pub": "2026-11-29T13:57:18+00:00",
         "outlet": "Univision"
        }
       ],
@@ -325,9 +325,9 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Resumen Al Rojo Vivo, Viernes 27 de noviembre 2026",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0Z4b05sOXMxSGl6bU83eDE0NzZkdWhZM0ttbFJZUVB6MEFZemI2dUlBUzcxdDVUcnY3ZUNMY1NaT1lnWlQ1R0VlcWpJWTJUMElnYTlUZDVFMHo1S0MzX0xxaDNUTDFlSWZvZVQ4TUcxTDdrMkNYTzI5Q0N6MmhTSFhTVGRBOWpzY1dMQ2ppVFozcW9wamNhSnZkNVBGS1I0eVZmRVcycDVwTTRNVTV3YzUzSQ?oc=5",
-        "pub": "2026-11-27T20:02:00+00:00",
+        "title": "Gol en contra de Jeremie Frimpong y Everton iguala el marcador frente al Liverpool",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR3pTVmRZd195ZzlHamUxR0J0T3ZfZlNaWGx3aGc3Wjk5NEtfUTN2bUxzRU5pOVg5d0tNNElWUW5YZ294dF91anRPREhaZ1g4d0NPaTA2QkZZa0NNVm0yMFZoMGozRER0RWpqc1I4MG85U21qVXc1MTFHZVZuc2VPd0Vlanh2YVZtZTJwOXd5SmxteVRuZXpsaHBoSEQ5VjVNV2sySVhIR2VGR2VkRDhNcEttQlRIc2xBOVpid3JLbVB5OGxfbTlFNEh1SkZZNWJlWUxsU2ZGT2lxNmFFV0c3T3JBY213dw?oc=5",
+        "pub": "2026-11-29T06:00:00+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -339,15 +339,33 @@
       "name": "El País",
       "items": [
        {
-        "title": "Y finalmente, tras posponerse por primera vez en un siglo, Nueva York celebra el tradicional desfile de globos de Acción de Gracias",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZURVYnZhcWRibHVQYnBfT05URDlWSDhVbWE0eFdKdDhkWE1aOUNBQmJQTGx5N3lUd0FFRU9OYTRadzZlTzJqYm92Mm5IdWNLcTdHejg3UmE0Q1RLdmVpLU80OW1xN3RteXRvaEVYUy1TT1FHdDl6MGc4TVBJakRSOFZzeTZ5WDJ2STJqX05LTGEzWXJsa2g3OE81Zlo4SERRcUhFa20xaGUwUl9tcUlUam5zVVNPT2JrTzZXSTZBS0FFRUNhNi1mUDVwbU8tS3ZCQjVCQW85bnkwc0RTMjJDNTcxV1FTZVJqUHZfUG9KQWh3V3k0XzRrb0VoONIBjwJBVV95cUxNaHN1c3BxVk5Ja1hydVJuelg1SFhGU0NDcUZhaUstNzJxb2o0TExnT211Y0lLcmlRU21va2QzenVraklvbGk2ZHRIN2NKODVMRmw0ZzhWaEtNZFFsZmY2N0swMVgtUnNBckRHSGV2UzF4OU91VzlpMUR2Y0FITFBIczlSQjBrc2lxRVNucVVPcXdKaHoydWpNakRfX3Qzb0hyWkFtcUNELTBpTXNheEJ1SFVTN2xoTWI1VnVORS1SZTFrN2ZrYl9iaFI1VmRYMmM4bVBaMEVYenRaeTBSUjFWbkZGcmZPejAyRWtkLTBWcHphalV4LS1FLTJ3VnItbVZnZ3pTWWZHaDRBOXp6UkRR?oc=5",
-        "pub": "2026-11-28T17:16:54+00:00",
+        "title": "Ni coca ni petróleo: hacer economía en el amazónico Putumayo con turismo y cacao",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaGI5MGRtdkpZeWtyamRNTUFwOUQ0ckR3cl92YnhHQlpMTUhWTkpGRVkwU3lSTGVYZ0ZicEpHbzdZMDJwcmlQVjN4LURoRlB1R1hZZVRkREJ4REdJYlZWUWhJWlh3SnVKdnd1emVTLUd2Y2pFeTgyZnNNNWV4UmVlS2pXZU9DeXNSNjktUE9qd0kteDNuOV9QamhKX08ya3BJVFRvVzZRZFRzZEZTOFczc0Y0MFlKWS1jRlI2b2V5R3NmMmpNRV9qcdIB3AFBVV95cUxQd1dic3Y3dzVQTXNvSUV2N0ozbk1BSmtRZWNERlZtZnBtM0gzdDY5OVJmZkk4a1p0aW9QV0FpQnFwcW9zbnBzTHJzc1pyLUhERzRLY3NmSWg1eGR3M0lSVnNuWncya25WalNKUC04OE43MmlSSW9oSXdVN2o2N1JXenRKNHcyNkI4TVJSMDBzSTMzV2puTXY4OFFTQ1hqZE9iWVh6VDZsTlhSLXVyN19Ia1RPblRiLWtZWFJGdU1zam1DXy1FNENYamdELW40OG1XZFlVRk5sVktyYWRq?oc=5",
+        "pub": "2026-11-29T04:45:00+00:00",
         "outlet": "El País"
        },
        {
-        "title": "Samuel Vilchez Santiago, representante estatal de Florida: “Los demócratas deben priorizar una reforma migratoria”",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQby03RzlITW5zVWRUMExOSmR6YVZBVVNGZUJsS0l4MExSWk0xUlk3SmdValNLMUF4ZC1ZS2VnR2JZQmJnSUN2eEZ2aHVqRWd4NkVxSV9FeGplbldoUmhOdVZ0RTVnY2lmT2ZkNnBCajB6QktJb3prd19GSmVmZjBSM3BiZzFEUUhnTnZiZXhoUU1zRGV5azJKTE5hQkNnUnpjSUlsdFA3MXQtUmR0enhBSkR3MjFpX2xqMTh2a1FqY0VkNUpYbnFmODBJTVQ4QWRIUTdDN2FqUTRCclRRY09CMHg2YTkwWnRSZGI2cERfONIBgwJBVV95cUxQLXRmVVpUTXgyMHB2dElDV1k0cTdWMlpQZ3N5Y2lXX3Y1TG9sWHFNNDJxdjd3WUQwdF92Njg1WGVQOVM3Um95RjlSWUcxTXZZMWxSWDNHY1VIeldBX2xTRzBsb1pZci0taEgwZXZVTXFKNmlDWk9Qc19MOUlwNnFqbUZGTk4xNW1kdndzU1ptNFA2akV3clRkRTRaN2dRekdGYlJ0by1KdXNOOE9oM2xJM0xNVnczcElmS0kydi1Scy1SLWVscFQ5U3FDMVhqYk9iUlM0MmdsTk9LaU02UGdqa3JvMzgxNWdTM2F2RHNsV1l0dHgtaDllUHNHajhtWE9SaHBR?oc=5",
+        "title": "Plus Ultra busca un comprador entre pequeñas aerolíneas para evitar un largo proceso ante Competencia",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPamtBX2xVWWlnQWlWWWZnelllcWlaRzB6SUFOdks3bmpGTGtaMGQ1bXIwQ2pqV0RFYTJCSjg5QUprcWxacG80TlBBczlId0xualplTFpKczc5ZmFNTTI5aGgxUTY0ZTNXaFhOYkQxODgtdW05YTgzN1JkaDNvMkNfUnpmc2dRQkd6QXpRYlJReWVoYmNGN041V3BCcjd4OXdlOURUOGpKNkRTZ3hSbWd3cTB1MElxTnpSc2k5ZDJrVGd6VUVjRDA0czhGN1VfSXFJTUFrcldZQUwxckdMYmtFMTRlVm5EVTh1UWVEbNIBgAJBVV95cUxNY0RWYVVhVFBkcTYzOExPa25lMmR5ejlGdDB6UWJuMUJMY05EZU9ER3MxcHpNWEZPNm10dUFWSHNyTGVKTzljcjRVVk5zQm15N1lGYzVfbHI4cmJuMEZERWxsZnM0eHZZY3NBR2NoSVA2aEhodjhqSTA3TWlkeDlQejZNXzd0akNVOXhMTkVnWVRIT1gzRUZnUTh1UlVZN3l5YlFrUVJIQlZNRlVrcjhUSW5sTE9LbkdwRVh4Q3E0MWdzVUZvMDhLRy04emZXcl9uQ0hPWG9jY0ZMaWdjQ3dBdUloUU9Nb0pNMUh4aGFfMTEwSktYU29zeGhHb3E2Yk05?oc=5",
+        "pub": "2026-11-28T04:15:00+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "Capitalismo de Estado a la estadounidense: cómo Trump normaliza la injerencia en las grandes empresas",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUTFfWjduWnB2TUJOVnhQTEhFeGY1WFZTMVJkaGpPN3N2eVpXdmRMYWpIM2w1dGhmRzV4NTVVVEdjVkEyRDFEaFZkamhHcGlpbTdGMkhXYy1jVXJWbUF4WWdfcHQzUS1iWEFUTWFhXzdIMXVTT01MTTJTMnQyUWNVeE9fZEpuTlc2LXlXanZOOFJLM25zZW9aZGx3cXo5VXgzc3BfQzNiWk9DTjZmQUl0SklZNTVvNDZKTEdQa1FfZTNRdnZPaEVySENfVmJQNHNVVGtpM9IB6AFBVV95cUxPWXN4ZVpWUUpJWXVZV1Y2WGswN1RsYUxxeGFMU1RmUG5RQ2F1QUNTZk1lSGdCNElhVVNCWjd0ejlQNHN2bnA0M1pveWRlTWpzUmtESWFaVHRGZm5CajBiUFcyaEJrZjUwakRRdnpXVlc4NnROTHFmUkxNQVFFLUZGZmF0ZUoxWm5OcGdXRzdsRGRWNmRseU9PVTNlVHQ5MnE2aFdwU2lMeTN6emFkZ214WW50X1JTa2RNZjN5N2JPcGpVZm9jVzhCQW9aYlFsd2t0UUtjU0JZNTI5allWUnhLTkxRM3BVS3ky?oc=5",
         "pub": "2026-11-28T09:30:00+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "La Audiencia Nacional investiga si una trama de prostitución pagaba la casa o el coche de un teniente coronel de la Guardia Civil",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWXYtOV9QaEdteGk5MnNQNEFCNkNMOExSbnFHN0FibGFRWTZycG9ia0JXZTVXWkRLWkRDVHl6Mm9KdUNRS1BTMmpRZU4wbDhNRkxScUVqaVc5N2xBU2NtNThJUWhRNldVbEJMeXdJMk9yYV9TQkQxX29lcEhoNVk2aHN4Y2o3X0UtTS1mWW1QN29WV2dKMk03UWFXQnNxN2JZQThjRzRBTEg1NVJ6V3hSWnpka1YwWDhCYlBxN3BDYXhFTF92YnkyakR2SUhsZHZha0JtcXhCY0x0Q0dsZ2NHV2FLUnVVLXMzaWo4dDVGbXpYZm85MUswN29CRVdEa1Rl0gGUAkFVX3lxTFA5SzlqZUFfRV9GamdkZDdRUDRxX0dhSW9QUThneU1Yczl1b01ETmRYOV9jc0Y1SnZLMUg0UWNqNDFFcmZkb1F3RkxERGlWQWFVTmNtOUxFQ25Rc1QxbDM2d0hiNDlBYjdCMHFVZE1fcFh1MzRsNFlyTlJ0WDR6dGVYSnlTYjVPOWFZTmFXWG5fZEl6dm9CbmNlVmJYcG5XSVFobFVIRmtNUFJOQXVQSHN0TUU4T3RvNE9zdmhLb0N1Y1JVb2RyN1c1U1R1T0FIZ01yVWhsc1E1aC1ROU1leGllUkJlWHA4ZlRVY0Vkd1dKdk9uOG53YVpTMGJjS1B5eVFaNnFGU3lRRERuMVhnM1JubjFVMw?oc=5",
+        "pub": "2026-11-29T04:30:01+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "De qué sirve tener a españoles en el corazón del poder económico europeo",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaTNPVmNkUlZQTmVCOTJ3cWcySkFNN2M5QXFwam94U2ZnOHNoRTJOcVRkdUJoRHU1ajJTekVBT2RzdmgwQnZhZDBocFZvRUdtREJjNDRMRkxtbWRDRlJXeUg1ZGZ1TDR2d2k5Qm9IaENISHBUOVV1X05GeXk4bGJEVjlZbDlUV2VIT1ZJTVBGWE5FVno5Q1UxSWtyU3UtbFBlZmJSQTBzOVhaLXlVeVhTQVl5X0JnSFnSAcsBQVVfeXFMTnJodVdhOWRkd2R3RTZkamN0UkJLVUN3ODVTb0MwcFlGdGxBbVFRckRNWDBKNXZRVUFZWHM2RWNzSWZoc2xxRmZDSlhmSy1Lb0tRem1kSjNwb1RxTjZHTV8wTHpvcjlvX1FtZHkwaEJLNGRaNl9rd1k2SDFnVjNOZ3d5Yk41V0hPQXFHM0hEUDRvUVJjVmlaSGV5T3U4SWdVYmV2QXV1dG5Yb29uaGJHNTIzNXRpQ0k5V1ptNzZWeVJGZnMwbkNwbExXOHM?oc=5",
+        "pub": "2026-11-29T04:30:00+00:00",
         "outlet": "El País"
        }
       ],
@@ -435,39 +453,8 @@
     "top": [
      {
       "name": "Fox News",
-      "items": [
-       {
-        "title": "Qatar Grand Prix betting guide: Mercedes owns the front row",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHVHeG9hVjh3OUlOX0RBc3pVNm5halNibGpfMG5ucTQ3SEU1S09PYU53elZVRTkzNFJYYUphSmpJc1ZrOG5vRDdwTUcwMjlyTU1IcmdCeEY5TEQ3UXUzQ3M0ckszMktzcFVWdFVfeVlmQllvSy14dy1xY0JwRWRDZEswRWtDT1NiMmo1c3NwNWRQeU5td3lWYzh3?oc=5",
-        "pub": "2026-11-29T13:21:00+00:00",
-        "outlet": "Fox News"
-       },
-       {
-        "title": "UCLA had the College Football Playoff in sight. USC made sure the Bruins felt every bit of the collapse | OutKick",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlN6OFNZTHd2T3B6Q0RYTUNrUEZ3eE5HUDlFX1hFM3FQSDRQeWJHdlBqbkpuSUhZa2FJVGcxVDkzaDNXMDVlQUc2cm5SUXN1cEFxLUk5bE44ams0bFlsa2g0a0xYbHRoTnBiMHNvTzBwSGo0elM5WGstUnZUWUxuTWlHdmF1TnVkUVd1VU9NSXQ4VkdwUFpQTTFEcEZBOTdRY1YxeXRlaG5JNER1M0dPNFgyOU9aQ1VfVmJF?oc=5",
-        "pub": "2026-11-28T23:59:17+00:00",
-        "outlet": "Fox News"
-       },
-       {
-        "title": "Tim McGraw calls '1883' the 'hardest job' he's ever done after grueling 14-hour shoot days",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSmZDLXhtWF95eVBVZG5fXzlfbXc2ZXJZZnhCSWZOMDJWaGNyZFUtNW1qM182ek5OMXQ3cl9YVDR0Z3JObjFtVExxVjZrdUowQ2ljeHJmRXgySjVPSXdhdWo1ZkdrcXd1QkdvMlMyZlFjbzk2NktYWXp6N1lDcU84OFpwRXVFX3BTQU5ESHUwbnFYRTFHZGtVMWVqbVpZeTBGcFFwaUFlY0RuUDVaTGhIV3JWMXV1QUpfTnhv0gHAAUFVX3lxTE4xUFdxOE1GUUtjTldnQjJuLTd0SHBkUTF4R2F0cXBrQmJNVXJDMGRza1lOVDRKSzJKVURqemoyMDhMQ3laT1JHM3N2RWtpU05COEJzS3p1R1E0bEdxNGMyNWp4bVV4bWNJc2VmdlFzaS1xam9fSjE2OV92S1VrZ2NGLWV1Z1RESXpyeHZYMVlfaVhiNkdTay15U0QzT19vekdiTUZHeWxWQjhGMUtwMVJLcUs2VWdXa0c0eFJVLVdEag?oc=5",
-        "pub": "2026-11-28T21:35:24+00:00",
-        "outlet": "Fox News"
-       },
-       {
-        "title": "Michigan players flipped off Ohio State, then gave the school a $24-million reason to fire Kyle Whittingham | OutKick",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjIzcnZvVXVVNjFZZ2g5YUljbEVMV0ZYWE5neVgwci1MbVl5ck9aLUZncDV3R2NPUFRpRU5wWG9odElGa0kwbkhFVVJwSXNuSzZDZzZfVG1kV3AyNG5rUFBoMko4cWI1RGluaDFoTlhnY3VycmZobmZSU0tyeUtLcXdjYWFkNGJkUFp2OG40ZzZxNXBtUWNsS1hLd2JYdDYwVS0wQzVtT2UxbmpfcWFFVzRBLUw3dTRUQjc0d0o3MjJQUUdwQkI0RDB3?oc=5",
-        "pub": "2026-11-28T20:43:59+00:00",
-        "outlet": "Fox News"
-       },
-       {
-        "title": "Buried church even bigger than White House unearthed in ancient Christian city",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUDF5Y09SZ3dxUUd5TDFXZUcxLUF4OE9qOFRSbDNYbmdYT010UVprWEFTWndJZHFaaTZkQUFSeVJmajV1R21aSHpDTmF1bWFvM01FZ3JQOWdDZ1BKcTJrc19Qdld6anRMbGlIdy1VNHhweUMzejNMQjJLd0hmWEJxaFZMNklMbERnbHR4ZWN0a2RnQUp6ZW9mSy14MG8zWWlCYWc2VjZEZFVnd9IBrwFBVV95cUxOTXUtRURETFU1c2NjdFdiWHhYVllFVFdWczJOeUs3elJJMUNSVVVGZ19Gc2V6a0M0OXYzcTZqVXd3bHZmLXU5WE1oajlDa2JZdTFtdTlGNDVCX0pxTmJ1U2xLTXFTMjE4VTByV2ZFWlJJQ0U4TkNBMndvc1NzWFh2b0lJbWxLTGJtZnVvcnFSbTVOTGRZRWR2QkxRWGR3akZ4R3ZsT01pU3JiS2lKSnhj?oc=5",
-        "pub": "2026-11-29T11:00:36+00:00",
-        "outlet": "Fox News"
-       }
-      ],
-      "error": null
+      "items": [],
+      "error": "No se pudo leer: HTTP Error 429: Too Many Requests"
      }
     ],
     "sports": [
@@ -487,15 +474,15 @@
         "outlet": "Fox News"
        },
        {
-        "title": "Trio of former Packers teammates blast Aaron Rodgers for publicly criticizing Mike McCarthy",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjNyUHZVVlRvTXdhTEc1OWxORjQxVjNLbURFRmFCeVlwVUFtTTJiRHZqVlY4VUR5VmsyZ2hZSTNnMXVGLW4tRlY3VXo0aU41YmJLVmFZM0o5QWFkRlpCUGFtVGd3c3FTSF9xUURSbE9iYTBaOHd3dnJvRmltbFYxS2NSWlBVa1ItM19wS1pBSHdUUkRUSW1QLUJpeGd6MjVCbGE4TWxwRkV3RlVIeVZHVnNBLWtqVFk3SUthbmY1eE4?oc=5",
-        "pub": "2026-11-28T13:04:35+00:00",
+        "title": "OutKick Shows",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8zZUFuY04zRmlhS01MZE0zR2hUMDdhTFdBVGJabWRWMnBGeHo4ZjVZcXQ5cmlCZUt4WUllWVNha0VNek9HX0E?oc=5",
+        "pub": "2026-11-29T16:26:20+00:00",
         "outlet": "Fox News"
        },
        {
-        "title": "Ryan Day drops hammer on Michigan with epic NSFW postgame interview after Ohio State's historic rout",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWtmNjcyakI5NXdSY2otMC1OeHRzSEhrUFNHcDFTZUw4UV9yOFpWUVdkZ3E0WFFhamhlalhlREkwV0N1eWpjTGVkR2gybk82dGxLeHhtckxaVk14YTl1SVlvZ1JkRUpZVXR6dlVOOFBaaHRvWGpjUUd6bzkxeXB5OGxOaUw4SlBmaDJhY1ZvMEJfWDVnX3VVTUtVWENuMEp0dE1mRzAtYjQtQUZibElPM1Y0WXFjYmM4cm5lMjhvZWE?oc=5",
-        "pub": "2026-11-28T22:32:43+00:00",
+        "title": "Aaron Rodgers claims he was barred from Steelers facility before infamous interview in message to Al Michaels",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTmN3ZjhGd1hhbEhEbkVhbDdUVjJOVkRUT1RQdjJNOEJBNjZnRzlaRFFYemNaWEdyWlowVVpVLXRuMTlnY3k5Z1ZpdXk5dkJiUmVBSnBpekJEOVhCRUVuZmtFaUYxeGdmOTB3Z2xweGgzUzNjR2tCZU1kdkhwUWZSQkVadzlCSWg5dW9zRkNjcmI1VVVnOWJ6UXM4NDdfSVhzQ1NpN1NpU2RmcGxnZGxKUmVmazF3QUtBM0dVNm9TWXA?oc=5",
+        "pub": "2026-11-28T00:50:40+00:00",
         "outlet": "Fox News"
        },
        {
@@ -514,7 +501,7 @@
       "items": [
        {
         "title": "Stephen Baldwin says Hollywood is seeing 'mind-blowing' shift as more celebrities embrace Christianity",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYTlVWXIxNkhvRjQ3Y0FMSFFyamdKdnZIaXdvMTNraEJYMEZINUhMLUIweExnVDZ1Z3N0MzQ3ZGt0QWRfSGNnSnNFRW5HVl9vd3MtSFdXb1RqZENMcEpmRE56UmdsSmEwb2pJeDBIOC1Sc3VIX1hHUmdPRXJZeHJtaXRTWWhXMU44U0RpWEdPRzE3VXBBOG5SNlR4UE1NV3pSVnpNR3BPRkp0cHdzbzlMZzB2dTRoUQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYTlVWXIxNkhvRjQ3Y0FMSFFyamdKdnZIaXdvMTNraEJYMEZINUhMLUIweExnVDZ1Z3N0MzQ3ZGt0QWRfSGNnSnNFRW5HVl9vd3MtSFdXb1RqZENMcEpmRE56UmdsSmEwb2pJeDBIOC1Sc3VIX1hHUmdPRXJZeHJtaXRTWWhXMU44U0RpWEdPRzE3VXBBOG5SNlR4UE1NV3pSVnpNR3BPRkp0cHdzbzlMZzB2dTRoUdIBuwFBVV95cUxOclpBT2NsOS02dXpnWGtZcTgyQ0hKQmhGb0ROVi1XOVUwOGJrcEN6RlVVbWJ0VW9aU2NvWXlJVmlwYXZ1T19zZGtFNmhVTnZ6UDNDRlVqMldTQ1prWjdSSEsyU0FGSFNlMFVtMnJtQ2NhaVRKdkpyZ0FqTENCcmxxM1ZBUmxVZTlDN0tHSDR4ai1NMFJDSDQwZWpCRWVyUnA3eDNrYTlITkNUWXpFZTU2MDdwUWJxcElTZHJJ?oc=5",
         "pub": "2026-11-28T16:00:46+00:00",
         "outlet": "Fox News"
        },
@@ -531,15 +518,15 @@
         "outlet": "Fox News"
        },
        {
-        "title": "Brittany Aldean says Christmas Eve task leaves husband Jason questioning her holiday shopping",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV240MkVQOUsyelM4R1ltenotN1hVSEdvTGt4LWRTMnVTSDV6NGV0czYtTUNSdVliSWFxWGcweEl4YnJhYWJEQWF5aFFFaEx2ZlR4bzdQeUhzSHE5UHk5QmhZNC1VbFdoYm5qcjNRVjhGRk5SeEFtNDFYQUxDNUF2dXphbnIyQThEeTRndndHTEZOVnd2dXloa3JZOHZCV0U3WDhYYVhBcVlqbjRnT0RhLVluTHRnbzExMkt1MXF6cWlZN295bm9haDc1d9IB0AFBVV95cUxNM1g0b1BBdDBwSlBJb0FTeU54MFFEaXQ2NnZGaGxQZVRsU05Dc3hQSG5aUWJHVm44S0JIRllMZ0w0RUY2RUFfMnZ2VjN4TWdaWkVCaUswMktKYUlfWmxCMEJGNFdEdVozbzVSYmRrcnFBcTJ5X2xpOU0wb2NVcTlndDlqNzdpNElVUWxOQXNDbkJRdUl3NHdiWllKRm1MSVE1NG5DdDBrd21RY1hhT183TXlzbmZMZE1BZ1lhZEtUM2ROem4xSzhEYVFNNnRJV2pC?oc=5",
-        "pub": "2026-11-29T13:00:42+00:00",
+        "title": "Ethel Kennedy had a 'wild streak,' fooled dinner guest with Judy Garland place-card prank: memoir",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWWp2NFZQTWRsU2E5S1p1RVdWd0QzUkJ0NGxNaXY0X3lfN2pRM3k0QTFfY0FmT2NuaTFBa0lqQk1jajBKZTl0MG1mckZDX1R6NWJqRndSNXlOeDVZWTRrNVV1bXRZYkczZU1Sdk94QnhwcEVtU3hsQ0ctV1kwMTN1bGM3amRCN3pBdG05cVNwNk5BXzJJZko5Z25kS2lpOFdGbmZOV1VMZnpwd3NGV2IwMzlSdC1Ta2o5VnZsTXlORE9ZQdIBxwFBVV95cUxNRWZwVXRPRHdHRXdwUmw3UFVNUjVoeHo0QldHVVlKcUhlbDYzM1JMVV9jOWFESDE4MHp0Nl8wd2daS3ZGWW9BVjI2Nnd1ZHE1YzBGZy1kUHNBTGdObEY5MWRSWkd1ZDZ6N1d2N0dSU2NxTmNwUEl2Q2FzdDB2UDhPelhrNkVfaTNXZE5LdEpTRlFpOFdpNmN2dWNSUUtBQXVLSHpmeDh3RjlzWlJoR2tlZmxxNVVvMU0wU3k3Y0ltZ21QYTR4NzRB?oc=5",
+        "pub": "2026-11-29T16:00:30+00:00",
         "outlet": "Fox News"
        },
        {
-        "title": "Beach Boys co-founder and legendary singer Mike Love dead at 85",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmQ0SjRoMlBrcldtb3hKNFNJbGVvUlhhZ21MTEdlSzd0RnJfR2VxUG1RcW1oTldORHlURUFUY3FpNkVXOXVyeDZxZ1ZMd24wR1Y5OGwzbHhNeXBPUUNlVVNZVWRPVDVjZUM1R09lZGk1ZFZBbVpySFpMOEZua3FLTV9TNA?oc=5",
-        "pub": "2026-11-29T04:49:16+00:00",
+        "title": "Brittany Aldean says Christmas Eve task leaves husband Jason questioning her holiday shopping",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV240MkVQOUsyelM4R1ltenotN1hVSEdvTGt4LWRTMnVTSDV6NGV0czYtTUNSdVliSWFxWGcweEl4YnJhYWJEQWF5aFFFaEx2ZlR4bzdQeUhzSHE5UHk5QmhZNC1VbFdoYm5qcjNRVjhGRk5SeEFtNDFYQUxDNUF2dXphbnIyQThEeTRndndHTEZOVnd2dXloa3JZOHZCV0U3WDhYYVhBcVlqbjRnT0RhLVluTHRnbzExMkt1MXF6cWlZN295bm9haDc1d9IB0AFBVV95cUxNM1g0b1BBdDBwSlBJb0FTeU54MFFEaXQ2NnZGaGxQZVRsU05Dc3hQSG5aUWJHVm44S0JIRllMZ0w0RUY2RUFfMnZ2VjN4TWdaWkVCaUswMktKYUlfWmxCMEJGNFdEdVozbzVSYmRrcnFBcTJ5X2xpOU0wb2NVcTlndDlqNzdpNElVUWxOQXNDbkJRdUl3NHdiWllKRm1MSVE1NG5DdDBrd21RY1hhT183TXlzbmZMZE1BZ1lhZEtUM2ROem4xSzhEYVFNNnRJV2pC?oc=5",
+        "pub": "2026-11-29T13:00:42+00:00",
         "outlet": "Fox News"
        }
       ],
