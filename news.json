@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:21:37.584038+00:00",
+ "updated": "2026-11-29T21:17:04.287385+00:00",
  "categories": [
   {
    "id": "top",
@@ -28,24 +28,31 @@
       "name": "El País",
       "items": [
        {
-        "title": "Resultados de las elecciones generales 29N, en directo | Con el 12,5% del voto el PP y Vox sumarían 178 escaños",
+        "title": "Resultados de las elecciones generales 29N, en directo | El PP y Vox logran una amplia mayoría con 186 escaños, con el 70% del voto escrutado",
         "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-        "pub": "2026-11-29T20:20:55+00:00",
-        "desc": "El PSOE lograría 113, Vox, 47, ERC, 10 y Frente Amplio, 10 | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
+        "pub": "2026-11-29T21:14:39+00:00",
+        "desc": "El PP logra 134, el PSOE 117, Vox 50, ERC, 11 y Frente Amplio, 10 | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
         "outlet": "El País"
        },
        {
-        "title": "Cómo va el escrutinio y cómo fue en de 2023: el PSOE empezó ganando y luego creció el PP",
-        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-fue-el-escrutinio-de-2023-el-psoe-empezo-ganando-y-luego-crecio-el-pp.html",
-        "pub": "2026-11-29T04:30:01+00:00",
-        "desc": "El recuento sigue patrones habituales. En 2023 y 2019, conforme avanzaba el conteo de votos, bajaba la izquierda y subía la derecha",
+        "title": "¿Quién gana? Siga la tendencia del escrutinio en tiempo real",
+        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/quien-gana-siga-la-tendencia-del-escrutinio-en-tiempo-real.html",
+        "pub": "2026-11-29T20:10:03+00:00",
+        "desc": "Los gráficos para anticipar el resultado antes de que acabe el recuento",
+        "outlet": "El País"
+       },
+       {
+        "title": "Escrutinio en tiempo real | ¿Cuáles son los escaños más disputados? Consulta qué queda por asignar en cada provincia",
+        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/escrutinio-en-tiempo-real-cuales-son-los-escanos-mas-disputados-consulta-que-queda-por-asignar-en-cada-provincia.html",
+        "pub": "2026-11-29T20:04:14+00:00",
+        "desc": "Escrutinio en tiempo real | ¿Cuáles son los escaños más disputados? Consulta qué queda por asignar en cada provincia",
         "outlet": "El País"
        },
        {
         "title": "Los resultados de las elecciones generales del 29-N, municipio a municipio",
         "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/los-resultados-de-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
         "pub": "2026-11-29T20:06:26+00:00",
-        "desc": "Explore los datos y decenas de combinaciones para ver el voto. Escrutado: x%",
+        "desc": "Explore los datos y decenas de combinaciones para ver el voto.",
         "outlet": "El País"
        },
        {
@@ -53,13 +60,6 @@
         "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-ha-votado-espana-en-todas-las-elecciones-generales-desde-1977-en-mapas-y-graficos.html",
         "pub": "2026-11-29T04:30:00+00:00",
         "desc": "En el mapa puede explorar el voto en 16 elecciones, municipio a municipio: repasamos además datos históricos de participación y reparto escaños en todas las provincias",
-        "outlet": "El País"
-       },
-       {
-        "title": "El PP gana las elecciones generales según el sondeo de las televisiones públicas",
-        "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-pp-gana-las-elecciones-generales-segun-el-sondeo-de-las-televisiones-publicas.html",
-        "pub": "2026-11-29T19:19:30+00:00",
-        "desc": "Sigma Dos otorga entre 129 y 134 escaños a los populares, frente a 119-124 el PSOE y 44-48 a Vox",
         "outlet": "El País"
        }
       ],
@@ -75,27 +75,27 @@
         "outlet": "Univision"
        },
        {
-        "title": "Sheriff de Virginia suspende acuerdo con ICE tras entregar a 330 inmigrantes este año",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORHc5c0UyWk9HUk1oMzdFcjhJNUpXTXhnekd2anZhMC1jbG8teEZZVEViN2tBREVKXzdBTjhnT0hJVUhETjVlZWwwRWlvRWdHM0VSNGw2ZGNVclVnNU5MYmVoTVRwRUxhUnRGOC1Ba25FZ1M2TDJ5ZHRnaXNVMGpXYUdXZmxZcExiQVpteUlUR2dRQ2lObVM5aldZSV9WMWh5c24tLUZfTGRuWFpsZnBnOXpCT0lUbk00anRDaUloWDZPUWlWQjRCdjBMejE?oc=5",
-        "pub": "2026-11-29T04:21:46+00:00",
-        "outlet": "Univision"
-       },
-       {
-        "title": "El conductor estadounidense somalí de Uber atacado cerca de Minneapolis ha muerto",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0VpX3U3aU5oZGpMRGd3emRBNzJVUUppVGtDeEdpNjNsUjhtd1RvSzluMm82QjcyUkVkaXFqNWh4a2tsMjk0WnpZRTl3MWpocDBFcXcyZGlaT3pxRm1rZGl3Y1dXeElWMElkS0Y0V2RKSmVTMk5oeDVJTGw1bTJodGJCbllRSEpPQl9maHNiaHd2U2hLMnNZbk1ZUy13d05mZ1E2alRTR3FsV1NNMWtnaE9iTFVnR21xUktwSXFKQkQ?oc=5",
-        "pub": "2026-11-29T03:55:44+00:00",
-        "outlet": "Univision"
-       },
-       {
         "title": "Demandan a ICE por detener a mujeres embarazadas y lactantes pese a sus propias reglas",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNVdudE1MM0dremY3a19lY19JNTNvdi1heGJJRGtvQnFGdXhXb0xFdk1nTnFycWJoS1ItWktCWXZMNWpieVlxTUFnd2l5UFhZTWdqM01JdUJqVWtNemUzTjJKSy1nRUpSeHMydDNyd1Q5djZqYk9yd2doNlB5a2Nhdm9YQ0d5b254Y0lLVk1nRGhsVnFBS1JsVnE3T1NTQ2NZRGNzbDR1MXpDV2ZaOHRiZlJXOUtnUVp5OFlGWDRoeG1XZGRIZC1jTFc1ekF4Zw?oc=5",
         "pub": "2026-11-29T04:18:35+00:00",
         "outlet": "Univision"
        },
        {
-        "title": "La madre de los trillizos colombianos detenidos por ICE en Alabama falleció sin ver a sus hijos libres",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT1JkZzZZSTNocWwyenU5UW4yc29YM1NpUmY2cTVXaExYclRZR092WUp6Wi1UUk1ua1FQMmhKQTcycU1BYW9UNEt1ak1EV2Z4ckpFbG40cGRpZG5uZ2J5RHZxcjNSQ25zaS1yVXBjb0JqZlNPbkpjclZ0OWo1RW94YW85dHFUOVBMM3loS1NaTHVxbmxMS2xuc2ZFQTVyMlBwSnZwLWxGbUYzcGdaREFUbEdMcjVMakJZclcyVkZJQW1HWXhGWVc1RTZXSXpvRFI4U3dKX2xJXzItYzl2ZUVyMXVQVQ?oc=5",
-        "pub": "2026-11-29T04:41:25+00:00",
+        "title": "Sheriff de Virginia suspende acuerdo con ICE tras entregar a 330 inmigrantes este año",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORHc5c0UyWk9HUk1oMzdFcjhJNUpXTXhnekd2anZhMC1jbG8teEZZVEViN2tBREVKXzdBTjhnT0hJVUhETjVlZWwwRWlvRWdHM0VSNGw2ZGNVclVnNU5MYmVoTVRwRUxhUnRGOC1Ba25FZ1M2TDJ5ZHRnaXNVMGpXYUdXZmxZcExiQVpteUlUR2dRQ2lObVM5aldZSV9WMWh5c24tLUZfTGRuWFpsZnBnOXpCT0lUbk00anRDaUloWDZPUWlWQjRCdjBMejE?oc=5",
+        "pub": "2026-11-29T04:21:46+00:00",
+        "outlet": "Univision"
+       },
+       {
+        "title": "Demócratas buscan frenar arrestos de ICE en aeropuertos y limitar el uso de datos de pasajeros",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM0UxNVo3OGpPQ1B6eGZ3SFR2b0RrRnBiSVBkVWZPcmZnaXpjZU5ja0FOUnRReWNfUjhxbDFJVzhHcEg1ZTlPZ0tOUXRnLUk0dFBlUEtFOUVXZ29mYzMzQkptY2VwT3V6azAyT2o2VWVNY2dSVjlvZVQyOW41cEpDZWRBMWxWM2JkcWl2WVI1TVliRHp1QUo4b3ZzR0gyYmdJa0phVHZVc1Y2Sk9ZLXU5VXlpaGlEd2pSeWl3M2w5QlJuc3VJSVBOaHQyYmY4TzIyTmc5c0toLVM?oc=5",
+        "pub": "2026-11-29T03:53:36+00:00",
+        "outlet": "Univision"
+       },
+       {
+        "title": "El conductor estadounidense somalí de Uber atacado cerca de Minneapolis ha muerto",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0VpX3U3aU5oZGpMRGd3emRBNzJVUUppVGtDeEdpNjNsUjhtd1RvSzluMm82QjcyUkVkaXFqNWh4a2tsMjk0WnpZRTl3MWpocDBFcXcyZGlaT3pxRm1rZGl3Y1dXeElWMElkS0Y0V2RKSmVTMk5oeDVJTGw1bTJodGJCbllRSEpPQl9maHNiaHd2U2hLMnNZbk1ZUy13d05mZ1E2alRTR3FsV1NNMWtnaE9iTFVnR21xUktwSXFKQkQ?oc=5",
+        "pub": "2026-11-29T03:55:44+00:00",
         "outlet": "Univision"
        }
       ],
@@ -167,9 +167,9 @@
       "name": "Univision",
       "items": [
        {
-        "title": "Chiqui Delgado y su look en la boda de su hija: \"¡La mamá de la novia más espectacular!\"",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmUFBMdGdRLXdyOWt2VUl1RXdYelYwZ3loeTdOR2s0eDUwOU5OeVpra253YmFKbTZsYjRXQ1pVRTBoQ3J2eVBXdHRIVDJ4bmg2ZzdHcnhQd1JBY2NUcTZvR2tiakNGWnNwUVRfdWdERGFfS0NY?oc=5",
-        "pub": "2026-11-29T16:05:39+00:00",
+        "title": "Boda de la hija mayor de Chiqui Delgado: la ceremonia, el vestido de novia y más",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS1JYTThMc0lKUUxUOHFaWDBtdUtOSEZudF9fMjcxcjZhUlhhcXkyUnRGOHZuZGdmcE92bHB4eTBUU3RXX1gwbF95YjlrU0U1aHIyOU9hOE1SXy1VWTFwbVYwUnR2RHBQY3VCUDZya2pfLWxGLXozM3FEek4wMXE3NTRYcjFXb1pUeTRqdEZvMHN0QQ?oc=5",
+        "pub": "2026-11-29T12:09:48+00:00",
         "outlet": "Univision"
        },
        {
@@ -179,21 +179,21 @@
         "outlet": "Univision"
        },
        {
-        "title": "Virgo, horóscopo del domingo 29 de noviembre de 2026: establece límites para tu paz",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRUpINGRXRF9Pb0NJOWp1cnByMlNBVlRoWlRYaDVqV3VYYThFbnQ1V2pScmp0RVI4RmZrSFVKNmo2RExPeE1LMnhWeDJZSzRKQXJ3b01VM0RCcXNqcnBhc3NiMDlhcW9SRnRJbzAwTXNCVDBkZVVVcFVWQjBxVEgxdmY1ams3Zk5ZNlNDSWk4TkV6dw?oc=5",
-        "pub": "2026-11-29T04:07:07+00:00",
+        "title": "Piscis, horóscopo del domingo 29 de noviembre de 2026: honra tus límites y sigue adelante",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdW5tQXRLaW9vemtJeXAzQlRmeTJtX3UyYnEzOTl6QkZBS3Z5cEx2TC1vM2FGbTBhWDBFcU52dVpVMUNqbWdPWkNrcC0yVnExS1k5Y1FpZDVqbGhjdzFlMjhndDQzNE9kdUgzaE8zaThhcGJrSF8yLTV2QWRCNG5RRUM4ZFNKLVk1UkJBT1o2c1VJdjA?oc=5",
+        "pub": "2026-11-29T04:07:06+00:00",
         "outlet": "Univision"
        },
        {
-        "title": "Libra, horóscopo del domingo 29 de noviembre de 2026: construye un refugio de paz",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzhBQjAwdEpiOWJINGZhcW5QVEFqTGVoemZ2OTNyakctcTFkckF5eVBoOGljSC1vbVNkbnNlbFRSNDdPWldYRW5QYnNCcUZ4UnZQbko2el9fTVVXYmpTamd5aUNPX1Jic1lQOU1xSlhfa1hVMDhNNG54bkFoZ0FIZzQ5Q3JlV0Jla2I4Y2JGcjlSdw?oc=5",
-        "pub": "2026-11-29T04:07:08+00:00",
+        "title": "Aries, horóscopo del domingo 29 de noviembre de 2026: inviértete, transforma e inspira ahora",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjh0Uk9paDl0RkxIdUZCSVJsbHZOaVpNak52ajdjelVkY0lTQUlHX0Z4TUVDY19yT2szOV9YNUFFZVhXaDRNaXdsekd4WFlZUGEwanR1RkxhNmxYTGsyUEF1V3RsNDQ2bkJwUXhxbEt3em5MUjZYYmRrODFJQlFBTnFOVnpPcjgwQXFVRHF5TFFpUQ?oc=5",
+        "pub": "2026-11-29T04:07:05+00:00",
         "outlet": "Univision"
        },
        {
-        "title": "Acuario, horóscopo del domingo 29 de noviembre de 2026: suelta el pasado, abraza el futuro",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0p4TXJZYmpjdTFrU3lqZDdEc2hhZ0hfVm12MlJkcDV4WDE5MFNKNzQxMThkNFVoTTdpaTA3dllLVU1Qdk8yM3J0T1JsdmpKTm5DYzByQVY5QVFHSDBGX1RLZzFMTTZ0MEE3YmllZ3ZnVUluWW51alY5U3ZxUVo3d3hZdEZYZGx4cDYwWE5mbWhpc2E4?oc=5",
-        "pub": "2026-11-29T04:07:04+00:00",
+        "title": "Capricornio, horóscopo del domingo 29 de noviembre de 2026: elige desde el corazón hoy",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeG9PMHlWb1dleDJ4RXJBVFk2UW02a1dtdDVudzBMTHBULVBmQzZXV0VuX0pIRnJUTmhCTmNjcFFIZFdWMGF4MkFhVnBka29hRHlaYkNBa01SY2pHbWxMbU9sNzJNOU1KSDBWR1lvWkZHcTd6dE9PcWkwWjVsWnIyZHU1QWJTUHNKdXN6NDBXUnRkNHZzSmdEVEZn?oc=5",
+        "pub": "2026-11-29T04:07:05+00:00",
         "outlet": "Univision"
        }
       ],
@@ -209,12 +209,6 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Newcastle sorprende al Brighton y rompe su racha invicta en casa",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSEl3VDJsbl91OGpONVRHQkZILUUyV2ZDOVJHek1pVFgyUXVacHk2NENHRklWRXg2TUdwWVpoMHdpeHp4MnktX28wdlUzYjU2c25yNVZoYjBsblRPcDVoTXRsaE9vNjRrRXlwSDI4SjdwWG5JMTM2a2JLRnlkUmhyWkhuWGxOOTVmUzE3OGZCdkVxUkFJbXhsdXVUWHBMR1lRb0xMaEJjeWxjWXdjaGp1NVpPNms0bE1icU8tVll4R3VqQkw4TC1EYlR4VXpHZw?oc=5",
-        "pub": "2026-11-29T18:05:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
         "title": "¡Polémico gol del Arsenal! City reclama falta sobre Donnarumma y mano",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONy0xX3FqbVg1dE9aeVVGeHlsRHMwTnhheG1oZGoyMlgxc2JKa0lnR3hTalg4d2Fkc1RWLWVFT3E2dm1jbGJZTC1HeE9LazRmQkJpOTc3N2Rjbjg1Z242UnM5MXphLUpmOU1nUEt1UU1OYkI0QkJyOXdpSDFtUmRJb2Uwb3hNc0Nwa0poZm1lTEhFUDdhWFBYRExWTDFMTlJ5aFZNd1lid0xTWkxJZkVNNUhXUE11dlNVT2x2YkUtbnVVbTl1NXlFY0lxekJ1c2lFUXc?oc=5",
         "pub": "2026-11-29T08:23:00+00:00",
@@ -224,6 +218,12 @@
         "title": "Enzo Fernández hace el segundo gol del City en potente jugada",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVhIWFc5ZjNxQXRabGtfQUJVNVZ6TGxXUVpnc3FPVnJCdHhuNGdXVDBxLWs1TmZDLVNsaVg1d3RqUGJVYjMxd1ZfMWNPeDRIb3NJOHlBZDY2QU5obG9GRGt0QmxCdmFyb1AwbUE3cW13cG8tNE1LT0Zyc1JQX09YU2NESEwxZGVHVllON1dnZXB4cTZKUENfRVB1NVlpODNRRWt4VTUwWXlmcG5ZanJoQnFrOGxlWEFkLWxZRjAwSy1RRHRBMHN0Z3Fn?oc=5",
         "pub": "2026-11-29T07:22:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Golazo del Arsenal, con dos cabezazos en el área, para empatar el partido",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeG5fdlYzTmRvRmNIX3dIWl9Mb1ptS1Y4ekVEYzVuSU91RmdITWZVS3lVNXZvWjZnamNIWF9uaGlFbUVIaEtkTmltTXV5WWNBTE1zVU56djlLLVU1cUpoVUkzV3htb1dDTC1jTzV5MEZFaVRRSXhQX2JsODk1b3VaVTQwQXFfTFo3QS1SZGJubjkyS1pOTDMyYTFIVlRvVUFjQ0Y0Tkp2Z1JPQ3pYNTU3aE94aXJaU2RXR0VWc1BqWUFCWWU4ZVZaRXhrTUdDaW5VUkR4Xy1UYw?oc=5",
+        "pub": "2026-11-29T06:24:00+00:00",
         "outlet": "Telemundo"
        },
        {
@@ -241,21 +241,33 @@
       "name": "El País",
       "items": [
        {
-        "title": "Y finalmente, tras posponerse por primera vez en un siglo, Nueva York celebra el tradicional desfile de globos de Acción de Gracias",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZURVYnZhcWRibHVQYnBfT05URDlWSDhVbWE0eFdKdDhkWE1aOUNBQmJQTGx5N3lUd0FFRU9OYTRadzZlTzJqYm92Mm5IdWNLcTdHejg3UmE0Q1RLdmVpLU80OW1xN3RteXRvaEVYUy1TT1FHdDl6MGc4TVBJakRSOFZzeTZ5WDJ2STJqX05LTGEzWXJsa2g3OE81Zlo4SERRcUhFa20xaGUwUl9tcUlUam5zVVNPT2JrTzZXSTZBS0FFRUNhNi1mUDVwbU8tS3ZCQjVCQW85bnkwc0RTMjJDNTcxV1FTZVJqUHZfUG9KQWh3V3k0XzRrb0VoONIBjwJBVV95cUxNaHN1c3BxVk5Ja1hydVJuelg1SFhGU0NDcUZhaUstNzJxb2o0TExnT211Y0lLcmlRU21va2QzenVraklvbGk2ZHRIN2NKODVMRmw0ZzhWaEtNZFFsZmY2N0swMVgtUnNBckRHSGV2UzF4OU91VzlpMUR2Y0FITFBIczlSQjBrc2lxRVNucVVPcXdKaHoydWpNakRfX3Qzb0hyWkFtcUNELTBpTXNheEJ1SFVTN2xoTWI1VnVORS1SZTFrN2ZrYl9iaFI1VmRYMmM4bVBaMEVYenRaeTBSUjFWbkZGcmZPejAyRWtkLTBWcHphalV4LS1FLTJ3VnItbVZnZ3pTWWZHaDRBOXp6UkRR?oc=5",
-        "pub": "2026-11-28T17:16:54+00:00",
+        "title": "Pablo Milanés: retrato íntimo de una vida marcada por el amor, la música y la pérdida",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYVVNRDFBXzdGei1qNHlKSDNXU29pY2hVMnJ3aEJPbjF1bXNxSzBxdUZFbDJWdUxPaVVyNWhhVmh6TDgycGxKVl9Md2IzME5USThVMFprcEp1a0ItRm42MzVOd1pfc2pxY20zNnc5c3BReDlwUzhSNk00b1ZxT3gtbmFURkdzYUE2eHVaNnhBd1hEWWVuZmt3bHVKYnk3bnNlT2JaRmwzMEowVTJEcVRlR0wwN1YyM19yeVNXTWhtSjhlV21B0gHYAUFVX3lxTE5VaFktZHc0TXhXeVRSVXp2anlTTURvVHM4bGRYbTlGblRxYmxtXzhqYkJidEpteDlxbEZYSGU5blZOTVdGYXpqWHNfd1E2OHcyS2FHUHI2TW5vMWF4Qkp3a3NubnJ3ZFlYYk85TVV1Q2g5MnNYaldTRVcyRjdHRGhjY2w1SmJRaFdrYjFXSElYYUVjQmFZM0tXbnVWcHRqdXZQemlxaWNKWkFqTW40SmQ1eDlHekExTE9iMTZyWERTZVRpOVFUTUNibFBKekFNczVGYmU5U1dkeQ?oc=5",
+        "pub": "2026-11-28T04:30:01+00:00",
         "outlet": "El País"
        },
        {
-        "title": "Un sismo de magnitud 5 sacude Los Ángeles",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOVo0RzVEWTM2RWhwbkgzTDZMRllWbWI2YllGcExFWWxIdEsyMU9GMVNGb19WZmdHcGp2dGQ0cy1RWXhiclFvNGxwNTBocF90UGVRcWlQWjhpYUtpekRFM2V0ZlZVd1k1Mjh4NDRXSTdWbHk0bVBRRXR1Rm0wWW1JeFY2M3lMQdIBmgFBVV95cUxOYW42MGItbFJ2Y2FDeXIyLXYycWVHeUVOQVhTM0xUc0Y5SUJJYXRPTHo0Zld4cDBEWV9HWnhicTJ0S1JhbkJhMjVqTkQ5cG9Xal8zUE8xRlMzZmlueDNLenFJUGh1V2VoWTUzZExlT19TVkV3MFp5VjVTTjU0YjAyRzBpR2VOa1U1OVF0QThHdzd2dkZNLWswTThB?oc=5",
-        "pub": "2026-11-29T03:45:43+00:00",
+        "title": "Muere el cantante de The Beach Boys Mike Love a los 85 años",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWRXLWZzbzJLWVZ6ei1VYUZvblJacFlkZ2liZTFIcW9iTGY3eUduS3NjV0Zad1gyeHFfUW5TSjVBTktqemNXMzFsYnR1RDhpR0pjRkRPYzNhNXdzQ3BMYUpYNkdUUUFPNGo3S0h6RkxMZlJEb0xaajA4STE5SHV6eGxyeUJaXzJVdFNWdkJtMkJXRnRXbTNwT2JQRUE5bmx3dFdyMdIBuAFBVV95cUxNUHZhQVJsU3hXVS1xV285aWxPbUQ3MlFROEQwdEtRY3Z4Rm1iT1lUaWdIMlNLbGZOdVBvcXlpVWdpYWFyNWJkTTNXdHdGQmNybkFCRXY0VFBDSnVSM0dHYUVQa1ZBQzA3bXBTUk50bmZHSERaUDlhcHBwVWl2UU1heHRMLVIwRWlMSmpadkVEVW5jcG1pUTdiSGZwYjF1Z0x3a25IZUxFUjI1RjkycHBSb2xWeGtLSHNT?oc=5",
+        "pub": "2026-11-29T07:43:13+00:00",
         "outlet": "El País"
        },
        {
-        "title": "Samuel Vilchez Santiago, representante estatal de Florida: “Los demócratas deben priorizar una reforma migratoria”",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQby03RzlITW5zVWRUMExOSmR6YVZBVVNGZUJsS0l4MExSWk0xUlk3SmdValNLMUF4ZC1ZS2VnR2JZQmJnSUN2eEZ2aHVqRWd4NkVxSV9FeGplbldoUmhOdVZ0RTVnY2lmT2ZkNnBCajB6QktJb3prd19GSmVmZjBSM3BiZzFEUUhnTnZiZXhoUU1zRGV5azJKTE5hQkNnUnpjSUlsdFA3MXQtUmR0enhBSkR3MjFpX2xqMTh2a1FqY0VkNUpYbnFmODBJTVQ4QWRIUTdDN2FqUTRCclRRY09CMHg2YTkwWnRSZGI2cERfONIBgwJBVV95cUxQLXRmVVpUTXgyMHB2dElDV1k0cTdWMlpQZ3N5Y2lXX3Y1TG9sWHFNNDJxdjd3WUQwdF92Njg1WGVQOVM3Um95RjlSWUcxTXZZMWxSWDNHY1VIeldBX2xTRzBsb1pZci0taEgwZXZVTXFKNmlDWk9Qc19MOUlwNnFqbUZGTk4xNW1kdndzU1ptNFA2akV3clRkRTRaN2dRekdGYlJ0by1KdXNOOE9oM2xJM0xNVnczcElmS0kydi1Scy1SLWVscFQ5U3FDMVhqYk9iUlM0MmdsTk9LaU02UGdqa3JvMzgxNWdTM2F2RHNsV1l0dHgtaDllUHNHajhtWE9SaHBR?oc=5",
-        "pub": "2026-11-28T09:30:00+00:00",
+        "title": "Blanca Romero detalla en televisión los motivos de su ruptura con Quique Sánchez Flores: “Descubrí que tenía contacto con otras mujeres”",
+        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQTGNnSnZUaWNFcWVYQjM0LUVMR2R1UDVlMFBXbmFDR0UxZkRTM3BaLUxTLVZDVzZUb1c0ZFBlOUlYRTNMNTMzNTJVdV82UDlGOHZNMkRsOFlmUWlXR1VYTXp2aG9mU3AzZkFVZWttOEZIRmhpdmZ0bUUyeURKRjgwak1Gdml0bUNNMVV1QjAzekdaXzZMN2Rac1NLNXNWd0owMzEyZWg3NTQ0a0VfV3VnbXpPUGZ2UzFxR1VDT2dlbmJoZ0V0eEVVS2JkUXRRZGNjS3J6aWJDcE41dXJIRFBUYlNWN3ZXYlVKU2twVXNraVVfUUhxLV9GSWp6RUtTNWhGWUtrQdIBmAJBVV95cUxNU0t0TEVKLUhzcFJ2blJVWGY5MzR2WXlZUVRQZnhyZVl0VEw3eXd5a0hkVzRqZ1ZxcUFxTUoycEhOd2toQUpWcVZtRXlMYmM3U3EyNktTbjRQRGpSQnIwRWo5dlczemVqUGtiVy1JTV9pbUdvdVpGRlRLb3NaQ1kwTXZ2ODk4TEhDYTI2WVpmWUl2QlFOTHJnTnJ5ZWlfb044Q3QzblU1alQwT3FJSjZBOFdkOGg0S3Jla0EyZElQRjNXcXZkWmR5cXVNaUs2YUxaZTBTQlRUVTRLWTg3RGVGNWNURlprNEtuMG9MbU5BZ3lDaUNaN1FHNGw4cGpzR2piRGVYZEMyNmJabUwtdW1UUGlFUEJucHRC?oc=5",
+        "pub": "2026-11-28T10:42:02+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "Los 60 años del emblemático disco con el que Violeta Parra tocó lo más alto de la creación latinoamericana",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMEx2RU9yaUhkVUdDVFFzRGZXVzBIaDVSM1VVN2Vkc2htRHJtcnN3djI5aXJDX05ZbkZOVlpsR2duZjZCTWhsS1VITzBGWjAzSWVYWmtxdm1iOUtGOUJwbUw4bE91TEkzWFk2VGpUZS1nTXVVaHBzcjRHRlBmMVZQOGM5a3NPMVR3OGF3STdzaE1WUWJHMnJybnFWcTM0ai1Ya0JSWE5mU3p0Wkg4VVYyTHZUNG1Nc1dBMGxWZ1pVVFJaSmxnOXBtR2RkNzhteVNWb2VXLS1WbDFPVU1JVFFld9IB9AFBVV95cUxQSXBkMVJhcnowX3NzTU9PNk9uWjJaWVdZblF3ZXhmdzJPVmljMnIwRjJlcXYwUzJ0bExXNE5GVk5aRy1QbXRlWnFwVlRBYWdELUdHSEplYTVDSVY3TEhIbm5xMUpvcWU3bzUyWnlsSk5xQ1pmbzlTc0lJMjZKUExteFFTY0RUdHhqYmdCWG9DV1FHME9nV05QVWZ4UVNFUEZneFZkR0NEc2tGejlZMDdqWWlnSGhGeEtDM1piUXh1b1Fsd3lVMlRGeHpRajU0Y2xLT2NNbHJLRzNfUXVlWXltWlN5aUNkZVVnX0hlS1NnRExpX1hK?oc=5",
+        "pub": "2026-11-28T02:30:00+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "Los planes de Keanu Reeves y su pareja Alexandra Grant en Valencia: museo, cena italiana y Moto GP",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUjBLSUNTZkRuMnpJSXdOdFJvcWpZajdLbE14VDIyejF1aGZYQm5jNDRyd3B6NnA3aTNQWkFPZmNWMmRXSmRteUY3bE52VXREUVBIaS0wWkhSRTBJb1Q2UVh1QTNDXy12cHVUR25tNGxVNWQyNU96Mlcxb05xS1Ztei1kdnJMQzlXaE9NaThGb19uOVBoVGZyNTQ4bHd2Z0JYblZSdWU5UGs4cTNzclMwaVJGWWlFSW1vZnp2Zm5WbFAzcWQtTkE0RF81U2MzUjV3akhB0gHnAUFVX3lxTE42dFBsZ1E5LWRrV0Ita3lORUs4WEtJZVZBQWVDb24taGFZS2NmNDVLdGFuYUhxWWdqR1NoM0NPOGFibk5XdllqWmlqZGVzMEs0cnNnZ1FvUGtTZXQ5NTVMQWVIRkplWGhlTlZFVDQwd1YxSDk5TGVoS1hFNUMzYTFGSlV3LXdla2ZYUlBJVW5ScXphN2RkZUlzM2I5MW9jT2pWUkc0ai04eV9sOFdXU2hlNUZMbWFlV0tOLWNoc3NQbUJUTmQ5M3dhRktjR1NISXBiRlFrMlFXTFhDZ2VlNTZYU0VpeGlaQQ?oc=5",
+        "pub": "2026-11-28T19:01:45+00:00",
         "outlet": "El País"
        }
       ],
@@ -271,27 +283,27 @@
         "outlet": "Univision"
        },
        {
-        "title": "Chiqui Delgado y su look en la boda de su hija: \"¡La mamá de la novia más espectacular!\"",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmUFBMdGdRLXdyOWt2VUl1RXdYelYwZ3loeTdOR2s0eDUwOU5OeVpra253YmFKbTZsYjRXQ1pVRTBoQ3J2eVBXdHRIVDJ4bmg2ZzdHcnhQd1JBY2NUcTZvR2tiakNGWnNwUVRfdWdERGFfS0NY?oc=5",
-        "pub": "2026-11-29T16:05:39+00:00",
-        "outlet": "Univision"
-       },
-       {
         "title": "Acusan a Salvador Zerboni de supuesta agresión a niñera y a vecino: policía acude a su casa",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYVJlTlRqcldZRVltckVTRHRqTzBtcHd1OG5sMkFOQVoxTkc2TDBJM2paRHlzMVN2dHU3S1NUdXAtemNJSDRqTVpWODVUMXlqNzNMLVJPYjFZTnlLOFpVc0FOSUVvODI0bmZBa2ZwVV9VbTVycHNFbjFNUUJXcEhfUjdRRy1PSW05WXpVeFpUbw?oc=5",
         "pub": "2026-11-29T12:57:17+00:00",
         "outlet": "Univision"
        },
        {
-        "title": "Hija de ‘La Venenosa’ se pone implantes de seno: “Es mi cuerpo, es mi decisión”",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDNZR3J4NjhiVmNzcWR4bTNDOENYbEMyTjdGZzluOEN3YVV3dURQZHUzbW1kNGttcUZYOXhQTVhBbC0zUXBnY2NneTFQTGxkTmpwVUhoOFhaRndmU1piVkZXS0VaQU84MU9uRHl6MklNd2hXNGhEdW9MVDFTWlBFdDZXRjVjR18xUDdEa0xaZ1lRYldwY0RpZGMycmh0US1aQWFJWERvUkw1SkpHYVUtY0Fidw?oc=5",
-        "pub": "2026-11-28T00:11:00+00:00",
+        "title": "Chiqui Delgado y su look en la boda de su hija: \"¡La mamá de la novia más espectacular!\"",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmUFBMdGdRLXdyOWt2VUl1RXdYelYwZ3loeTdOR2s0eDUwOU5OeVpra253YmFKbTZsYjRXQ1pVRTBoQ3J2eVBXdHRIVDJ4bmg2ZzdHcnhQd1JBY2NUcTZvR2tiakNGWnNwUVRfdWdERGFfS0NY?oc=5",
+        "pub": "2026-11-29T16:05:39+00:00",
         "outlet": "Univision"
        },
        {
         "title": "Muere Mike Love, cofundador de los legendarios Beach Boys: fue voz de 'California Girls'",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObjlXN1hidVNYdzlvcWNLaFpEemh5UlBQNHUxNXNleWhsWWRoMGhQQkdSV1dNWmdTSnMtbndFNi1DZmRPOTVON3RzcE9fTDlpM0lwbnoyanA0YzJ3MTVrQXNJVTQ1TGV3ekFXR1lQV2VwQ0o1VUVRUTU0Q2g0YnFUVDc1MA?oc=5",
-        "pub": "2026-11-29T13:57:18+00:00",
+        "pub": "2026-11-29T13:54:51+00:00",
+        "outlet": "Univision"
+       },
+       {
+        "title": "Don Francisco cierra la primera temporada de 'Gigantes con Don Francisco': \"Todos los regresos tienen algo especial\"",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS0s2em5GS0U4NENqSXBPaU5GZWxDOU9zN3U4SXVyQ0V2UmNYX0M0azlXY3R1eng2ZVFCaDRNb1BRcmFPLWFuanJsMThKSEdFN29uQWJldlNJWkFrdlk0UzNRbzE4NW9NbUZrSUpua3hvaGV4UlM5RWFUem9ZUHhSazRzN1Fyel93UGRwZlNqYXdwSWhxXzBmQ3dFQlp1a0pqN1ZxR2c5WkVfX09zOVhSMEFhcVZjdVAzOW9EUG1LRUEyc0hIamEzSkdPNHhPX1JuaVFiMEtmaUc2dlN2dXNiUC15Q2FaNVU?oc=5",
+        "pub": "2026-11-28T04:01:06+00:00",
         "outlet": "Univision"
        }
       ],
@@ -304,12 +316,6 @@
         "title": "En Casa con Telemundo 11/27",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFdYVjZ0b09JN1dKU0lJZUZqQVdtODlBYVZwclUxSUlhQVp0al9rQTJrMGdUZFJMMmpvOVNZaFp6aWx0bUliMDVXNmVDZldzM1FWRlVNWkdBOU1HWGlkcXVjYTR5eWM2TTNkcUFVN2NjdldIN1k2U1RUSl9abHJvTE53TTV4QjBRT2pNdFVMZ2h2NGJ3Q3g5ejYwbV82T0o2SkFZUDBQMDk0aEZTdi10aWlRY210U0hkTm84NDhuYUZpUmMz?oc=5",
         "pub": "2026-11-28T08:19:53+00:00",
-        "outlet": "Telemundo"
-       },
-       {
-        "title": "Las noticias de la mañana, viernes 27 de noviembre de 2026",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZUlhQU8zU052ejlJckNDSVJ2UWdPSEdkMVlMZjVrRnZ3SEl2MC03TnViUnlsM0szVklPNXdtcjFtcS1xQU1vY2x6Mm42bmtuN2JSWkFEN3dGNGxyWnRFV1V6TGZ3c2tKczhkbmdBcjJYY1VTYnZMTzVzOTVtVWlBWnBRUnJER01mNVViakhsdldtWUwxT25ZRW9TOThvSWhFVnE4alRLSWVMeGpFeHNZMDZQek5vVVU5YTI5ZlhjQWVmdVFUeDlkeE5R?oc=5",
-        "pub": "2026-11-27T20:25:00+00:00",
         "outlet": "Telemundo"
        },
        {
@@ -328,6 +334,12 @@
         "title": "Gol en contra de Jeremie Frimpong y Everton iguala el marcador frente al Liverpool",
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR3pTVmRZd195ZzlHamUxR0J0T3ZfZlNaWGx3aGc3Wjk5NEtfUTN2bUxzRU5pOVg5d0tNNElWUW5YZ294dF91anRPREhaZ1g4d0NPaTA2QkZZa0NNVm0yMFZoMGozRER0RWpqc1I4MG85U21qVXc1MTFHZVZuc2VPd0Vlanh2YVZtZTJwOXd5SmxteVRuZXpsaHBoSEQ5VjVNV2sySVhIR2VGR2VkRDhNcEttQlRIc2xBOVpid3JLbVB5OGxfbTlFNEh1SkZZNWJlWUxsU2ZGT2lxNmFFV0c3T3JBY213dw?oc=5",
         "pub": "2026-11-29T06:00:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Everton y Liverpool terminan empatados en el Derbi de Merseyside",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV0xZX3JTM3lFZ2NvNzg4ZEhXU3prOThDbzZkTllUSjRvaGFxcGFpeEp0RmlQamxLU3ZDWDFudkNpaWhTMWE2RURuV0ZSdUpPa21xVElQYTh4Vm44YTZEWWVtQTczaGJDdHZkdlpWWGkxMnh0VXpybEZEcDVQbVRjdXpSZGhwaEVPT3k0UHhzUjZHU1dOSHpuTzVmS2J3aGFtSHlxdmZ3UEZXM1duQUpQZUFWSHJ6dWN3VmJURmFMdllCTHRwd2E5c2VQSkZuUQ?oc=5",
+        "pub": "2026-11-29T15:09:10+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -429,9 +441,9 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "La torre de control del aeropuerto de Los Ángeles creyó que el sismo era de magnitud 7.5",
-        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPRnI1bVdaLTlVQW50UzZvdm12QjRJTlhnc0RuMjdaU0RIcXRmZzJHaklEeS1iZG1EUjVmV3FDUFV1T2YwdEdJSjRYTGdtQ2lyREdCME44OEpNOVhIenJMRF9rcjBXRWRMUnNLdllBc2txRWNfR2s4NkJxUjA5RS1yQnhaYVUyOGhheHl5OW1pYmE5WHExNG9POXZEbFRISjhDTXJNZWVCNzQxVnplUXlVR0ROQ2VVR0JFU0NseXlLeVJVY2ZjWmc2SG9KZ3d3Yks1dFBCSGIxalhjdFNmUDJhV25tUzFlY1QzdVJRSUtRSlZaeHVicFlicDY4bnNBaUxtdjhueVZvNWdCblJ2d0xxZ3JkYlo1S00?oc=5",
-        "pub": "2026-11-28T08:54:00+00:00",
+        "title": "Una explosión destruye una casa y provoca un incendio en Minnesota",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMk55VU0tZEJ1Wkd0OWZuWlRtLWhrTVRpVmlWaXk1ejM1X0VuNnpHYWFIU3hwd0F0dHV5LUh0UWxhM0Q5LWRSS2tyWmVMdFFfV1pHcVZNeTYyVm1UUmZWMUtpUXBWQmh2bHFnenlXLWp3WXRNazZpMll5SzRyVGd4TmQ2dXBkYVBQcGtRUFBsTlg1UGdxU1VDaV9Yb1BlWGlkSE5ZdlhJVzFaaVNCSTMtcnNid2dKb05SQnV1b3Q3aFZaV2ZBVVZBaHo3b1RYUWlCbzZaSzJ6ek45X0RSYVhOQ0dEdEhyYW0wMk1sd3Y1RVpiQ090WDEyZmF3?oc=5",
+        "pub": "2026-11-29T05:49:00+00:00",
         "outlet": "Telemundo"
        },
        {
@@ -453,8 +465,39 @@
     "top": [
      {
       "name": "Fox News",
-      "items": [],
-      "error": "No se pudo leer: HTTP Error 429: Too Many Requests"
+      "items": [
+       {
+        "title": "Banks warn AI agents could leave you paying for mistakes",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS0dPZS1YaGt4Y3lnU00xaXFaYTNfV1h6LXplYm1LYS0zeXdoc2ZzZGdLczRFWTZkeWFES2psR1ZZbmVsTHo0MGhkMkFlcHhwNnpfbHhwcHJIX3dnSlp5UzBSb0xtX18ydk9TUXVwZV9Sb1F5NW93Um4ycFc3Q2Z3ckd1U09SNTZq0gGOAUFVX3lxTE5ZSGQyWHc5azBCekw4aXFyRTFMbE5NRHNTaHJ0b2g1MkZGQlVYZ1hrOXZGMWpPUEhrcDdiRS1ybDJIYkdIZk80cjdrMjhwb3lndzY5NUZ4NmUxWXhYbmtiV0hYQTB4TWpNcTNNN0Q5MlhMUEI2TEN6enVjTFBEcUI1Wm1uak1CMW1oUVNKZEE?oc=5",
+        "pub": "2026-11-29T15:52:32+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Qatar Grand Prix betting guide: Mercedes owns the front row",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHVHeG9hVjh3OUlOX0RBc3pVNm5halNibGpfMG5ucTQ3SEU1S09PYU53elZVRTkzNFJYYUphSmpJc1ZrOG5vRDdwTUcwMjlyTU1IcmdCeEY5TEQ3UXUzQ3M0ckszMktzcFVWdFVfeVlmQllvSy14dy1xY0JwRWRDZEswRWtDT1NiMmo1c3NwNWRQeU5td3lWYzh3?oc=5",
+        "pub": "2026-11-29T13:21:00+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Rex Ryan rips coach Mike McCarthy on ESPN for neglecting half the Steelers roster: 'That's a disgrace'",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDdXQ3kzenp1VkkxQUxiRnppMDFNbEtpeTFEV0ExLWhENXV1ZWc0b0VEZHgzRmdxcllhT0NxVFh3aVNNckZCMjNjLWNGX3J0dnZ2eGs2SXk3NWVSZl9RaW4zdFQ5RGZTRmpYREFkdEZlOUlRMEIzWHZ1TTExcFVfY19hSUIxd2VtOUdtNHpJc215bDJhSUZ4bEYtdm16Y0pTVk5fTVBtQTYxdHJ5WFNxM1RtRmJNVWhNMHc?oc=5",
+        "pub": "2026-11-29T17:07:46+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "UCLA had the College Football Playoff in sight. USC made sure the Bruins felt every bit of the collapse | OutKick",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlN6OFNZTHd2T3B6Q0RYTUNrUEZ3eE5HUDlFX1hFM3FQSDRQeWJHdlBqbkpuSUhZa2FJVGcxVDkzaDNXMDVlQUc2cm5SUXN1cEFxLUk5bE44ams0bFlsa2g0a0xYbHRoTnBiMHNvTzBwSGo0elM5WGstUnZUWUxuTWlHdmF1TnVkUVd1VU9NSXQ4VkdwUFpQTTFEcEZBOTdRY1YxeXRlaG5JNER1M0dPNFgyOU9aQ1VfVmJF?oc=5",
+        "pub": "2026-11-28T23:59:17+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Tim McGraw calls '1883' the 'hardest job' he's ever done after grueling 14-hour shoot days",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSmZDLXhtWF95eVBVZG5fXzlfbXc2ZXJZZnhCSWZOMDJWaGNyZFUtNW1qM182ek5OMXQ3cl9YVDR0Z3JObjFtVExxVjZrdUowQ2ljeHJmRXgySjVPSXdhdWo1ZkdrcXd1QkdvMlMyZlFjbzk2NktYWXp6N1lDcU84OFpwRXVFX3BTQU5ESHUwbnFYRTFHZGtVMWVqbVpZeTBGcFFwaUFlY0RuUDVaTGhIV3JWMXV1QUpfTnhv0gHAAUFVX3lxTE4xUFdxOE1GUUtjTldnQjJuLTd0SHBkUTF4R2F0cXBrQmJNVXJDMGRza1lOVDRKSzJKVURqemoyMDhMQ3laT1JHM3N2RWtpU05COEJzS3p1R1E0bEdxNGMyNWp4bVV4bWNJc2VmdlFzaS1xam9fSjE2OV92S1VrZ2NGLWV1Z1RESXpyeHZYMVlfaVhiNkdTay15U0QzT19vekdiTUZHeWxWQjhGMUtwMVJLcUs2VWdXa0c0eFJVLVdEag?oc=5",
+        "pub": "2026-11-28T21:35:24+00:00",
+        "outlet": "Fox News"
+       }
+      ],
+      "error": null
      }
     ],
     "sports": [
@@ -474,21 +517,21 @@
         "outlet": "Fox News"
        },
        {
-        "title": "OutKick Shows",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8zZUFuY04zRmlhS01MZE0zR2hUMDdhTFdBVGJabWRWMnBGeHo4ZjVZcXQ5cmlCZUt4WUllWVNha0VNek9HX0E?oc=5",
-        "pub": "2026-11-29T16:26:20+00:00",
+        "title": "Michigan's day went from bad to worse when their post-game Chick-fil-A caught on fire",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnFmb3ZaYTN1R2hLRTZPY3NwbWZKUmFBYjBVUmJEWXVXLTZqc3N2eGJsa0diZGtpSzRHTXVMQjBYTDZVVmlMTFp3ZjNoWVY2Vjl5a2RIc1NKV0NxVTl0WjZvSHNiR2owdk41VnRQekdKUmo4cndNekN4UkNhdjAzYU4waUk4djdkRzVZeUZDTDkySDJuUWFSaURLeXdkWURuZFFj?oc=5",
+        "pub": "2026-11-29T03:25:40+00:00",
         "outlet": "Fox News"
        },
        {
-        "title": "Aaron Rodgers claims he was barred from Steelers facility before infamous interview in message to Al Michaels",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTmN3ZjhGd1hhbEhEbkVhbDdUVjJOVkRUT1RQdjJNOEJBNjZnRzlaRFFYemNaWEdyWlowVVpVLXRuMTlnY3k5Z1ZpdXk5dkJiUmVBSnBpekJEOVhCRUVuZmtFaUYxeGdmOTB3Z2xweGgzUzNjR2tCZU1kdkhwUWZSQkVadzlCSWg5dW9zRkNjcmI1VVVnOWJ6UXM4NDdfSVhzQ1NpN1NpU2RmcGxnZGxKUmVmazF3QUtBM0dVNm9TWXA?oc=5",
-        "pub": "2026-11-28T00:50:40+00:00",
+        "title": "Trio of former Packers teammates blast Aaron Rodgers for publicly criticizing Mike McCarthy",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjNyUHZVVlRvTXdhTEc1OWxORjQxVjNLbURFRmFCeVlwVUFtTTJiRHZqVlY4VUR5VmsyZ2hZSTNnMXVGLW4tRlY3VXo0aU41YmJLVmFZM0o5QWFkRlpCUGFtVGd3c3FTSF9xUURSbE9iYTBaOHd3dnJvRmltbFYxS2NSWlBVa1ItM19wS1pBSHdUUkRUSW1QLUJpeGd6MjVCbGE4TWxwRkV3RlVIeVZHVnNBLWtqVFk3SUthbmY1eE4?oc=5",
+        "pub": "2026-11-28T13:04:35+00:00",
         "outlet": "Fox News"
        },
        {
-        "title": "WWE enters Survivor Series: WarGames with heavy hearts following the death of Bronson Reed at 38",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkloclJJTTdZazUyOGtuMU5QekhZNmM2ZkhER05WVlk3WGJEQ0xDRWF2N3ZaWHJITFhWWXRIYUlnMEhJOC1Db2pkZGtlanhBVWRBcmdiRkVZV012OE1jdVRhREt0TlNoM0M5amctWTJfSndNLU0yUUZ1MVFMSlJTWDJMbVpuX2tGSnVOT0liZ2FsMFgwR3RuTGFOWk05UnJKenNYTC1WekpFS1U3WVFxTUpOdm5DSVhVNm5n?oc=5",
-        "pub": "2026-11-28T12:54:26+00:00",
+        "title": "Michigan players flipped off Ohio State, then gave the school a $24-million reason to fire Kyle Whittingham | OutKick",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjIzcnZvVXVVNjFZZ2g5YUljbEVMV0ZYWE5neVgwci1MbVl5ck9aLUZncDV3R2NPUFRpRU5wWG9odElGa0kwbkhFVVJwSXNuSzZDZzZfVG1kV3AyNG5rUFBoMko4cWI1RGluaDFoTlhnY3VycmZobmZSU0tyeUtLcXdjYWFkNGJkUFp2OG40ZzZxNXBtUWNsS1hLd2JYdDYwVS0wQzVtT2UxbmpfcWFFVzRBLUw3dTRUQjc0d0o3MjJQUUdwQkI0RDB3?oc=5",
+        "pub": "2026-11-28T20:43:59+00:00",
         "outlet": "Fox News"
        }
       ],
@@ -550,15 +593,15 @@
         "outlet": "Fox News"
        },
        {
-        "title": "Feds shut down $6B bank in largest financial shuttering in 3 years",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWmUxXzZOdzhlVjZyNTNEb3l1dGd1TzVTcGZIRlRWUC1WVUQ3dHBmSWtKSlZYWHRKZkVZdzhIdHdGRFBfejRkOWU1YzJzeGdGZm1rZXVlS2RmcDRpN0EyaGVKZDRCcHVHdjhERDBvNks5VTBMMjFmWDRYRVQyejRwY0tkTXZBVEt5Um9FUEJaRjZJSWNoUmozS0w3d9IBoAFBVV95cUxQd2NyUlNfdlBZUlQxOG4yVFE3NkJCNGtvWHV2WXJ1UUQ2WGVxbFFTOEs0dzdFLVlhclNGcVdycGp4QW53cVVCNFpZdlpER2dldnM2Rk8zanRQWjQxLV9BZ0dncGt3RWhER2hpeW1vTXZnbUgyUWZfbTVac0lOa2NUS3VRbU9XZ3hkMDM5Y1Z4bUpVNDNHUWpKYzRUUjk5Y2pP?oc=5",
-        "pub": "2026-11-28T17:50:50+00:00",
-        "outlet": "Fox News"
-       },
-       {
         "title": "Black Friday sales rose despite affordability concerns. Here’s what shoppers spent big on",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLTBaVWlCU1d3dmVuOU14RXp1cnp2WjNSU080ajgyby1VbVM4VGtaWWtvcnE2cWQ2RzRNdVBfcEVoWGxlSUUzQWliR2VKN0dpalhnMFlUMS1JSkxMM0RYeV9xblVBOVd3Rmxqd3h6RGZGc0JUcW1HNS1jWHFNNk5QT0NVaGF4TjVteGpLQUVjYjM4LS02S25pampVbXZYSE1qQTREdWNtSlJyRFlvdi0taG91VnhrTjhrdGIw0gHAAUFVX3lxTE1DQUgzSlJUa3lDTVAzUFBEMi1ZMEZpX2dVTElfdm53Zm5ZTXN0Y01OTlotRXRTQzgxZGg0TEYxSXJLc0I5d0Rwa08xMUR6ZGhKVDRMcTYtYkhuV2xNQ19Lb3BTbzNHRDdleWRNZmFVb0ZsN2xoeEFHaTdfOU1rSVVOSGdzdTdMaFBUX1Zxak00TVRnSW1kMWx3bW05SktXUllvNzFCUjJqVE8zY2l0a2t1SnJoblFnel9TbW1aY28ydQ?oc=5",
         "pub": "2026-11-29T15:27:00+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Feds shut down $6B bank in largest financial shuttering in 3 years",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWmUxXzZOdzhlVjZyNTNEb3l1dGd1TzVTcGZIRlRWUC1WVUQ3dHBmSWtKSlZYWHRKZkVZdzhIdHdGRFBfejRkOWU1YzJzeGdGZm1rZXVlS2RmcDRpN0EyaGVKZDRCcHVHdjhERDBvNks5VTBMMjFmWDRYRVQyejRwY0tkTXZBVEt5Um9FUEJaRjZJSWNoUmozS0w3d9IBoAFBVV95cUxQd2NyUlNfdlBZUlQxOG4yVFE3NkJCNGtvWHV2WXJ1UUQ2WGVxbFFTOEs0dzdFLVlhclNGcVdycGp4QW53cVVCNFpZdlpER2dldnM2Rk8zanRQWjQxLV9BZ0dncGt3RWhER2hpeW1vTXZnbUgyUWZfbTVac0lOa2NUS3VRbU9XZ3hkMDM5Y1Z4bUpVNDNHUWpKYzRUUjk5Y2pP?oc=5",
+        "pub": "2026-11-28T17:50:50+00:00",
         "outlet": "Fox News"
        },
        {
