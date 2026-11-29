@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:26:42.552325+00:00",
+ "updated": "2026-11-29T00:13:01.530013+00:00",
  "categories": [
   {
    "id": "top",
@@ -69,6 +69,12 @@
       "name": "Univision",
       "items": [
        {
+        "title": "Sismo de magnitud 5.0 sacude área de Los Ángeles; no hay reportes de daños ni víctimas",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTFhMTGdXR2E1YlRCTV9VWGFheXlEdnZUV0RQeElnakNMRm54S3UxV2FsUVlQbFBseWNFdGFBajEtZlZLRGNsVThrSXlIVm9yc2lzUmV5bDJRUHczV2dsUzVQWVplUHFsYl9mQ3FuYzM0VDFyekJpYWZSSmt2MHpMWlpacnliWlRKOURRWFkway1Qcmdfek5rVmhrZndmN0ZxaXdDMXV3VmlTLTNoN3p6c2NUYTIySEFvMU13ME1ndTJ4dE56cmJBbE54Z1RyRXJ1?oc=5",
+        "pub": "2026-11-28T18:20:47+00:00",
+        "outlet": "Univision"
+       },
+       {
         "title": "La EPA afirma que no ha habido un aumento de la contaminación después de que el Ejército detonara un depósito de azida de plomo en Iowa",
         "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZ2hMWllKMWFsQnB4dUNDckp2anRmcjRWa2JROTFfMlNqSV96STFibndkSEVoaXcwaDIwMVdFaFRoSlVmeWRlbnVGTmJCWVpxc0NvZEZSVGVpV3BKUVZ5OXNuZlBxdXVQYkEtby1WUERWMHVsYXVZY0M0bzhxX2hMV0k3allIMWZoclhXanVSbFkxMGd4Y3NWZmt4YnQzMnFNc3pvY3l4N0hMdzJWTkVtbEt1RWw0SmVmeU9nVkhnc1l3VmJ1Tk1kVDMxakk2YlNyMkRLeWxLZUNPSUw5Y1V6YWdKY1FqTjljTzFMNVVjV21BMV9ZM2lyRE0zOTBzdWZFaGFkaW14T0hZZ3luNndEcmlucw?oc=5",
         "pub": "2026-11-28T20:46:35+00:00",
@@ -90,12 +96,6 @@
         "title": "La Corte Suprema decidirá si las prohibiciones de armas de asalto violan la Segunda Enmienda",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdUFTalBDeldzanBwOHo4bFR6TWZoQjBmcWxPTkVBbkdta0NEMXJKQVh2eFQyV0hIY3NOUFlxNTk4Z1BsR2k1TGwwamFzRUlIX3NKdGNZRlgxMjR3MVh4UlpVVmpXOEdJNy11Z0JqOXNOZ1Nkb2FDbjlNM2tTdFJleGN2aHk3Q1BYdzJXQXJ4cHJNRGRoc0taSEhWYlpybHh0VlJYTWVUejNacnNKWDRidHVPTmRSYWtOVTAwcTF5SnlBc05oLTluWm85WkFFTGM0cFE?oc=5",
         "pub": "2026-11-28T20:39:42+00:00",
-        "outlet": "Univision"
-       },
-       {
-        "title": "El desfile no se canceló en su casa: Una mujer de Arizona recrea Macy’s en su jardín",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOekYtTlZFNFk2eWhwWVRTNGFSdmZlTlNHWTdLTXlWRkFSbUdLTlVLZjliaVhxN2hYV1E2UlI0cl91aXVjb004eUVlaDM1VVpkZFVkZWp5cWZUWVlCNTBQTWVSSFlybkNxMHFaLVVuYnNtdHJRTDJmVGlhbEdlZVhtTjNUSnlsekFKbTNNWkpSLVFEc2FkX2FLdGE5RzBxVnNfYV91dkpBYlhzRVF4U0R4Ym9NOGt6Skp2S21LblUzQXk?oc=5",
-        "pub": "2026-11-28T01:42:21+00:00",
         "outlet": "Univision"
        }
       ],
@@ -143,15 +143,33 @@
       "name": "El País",
       "items": [
        {
-        "title": "Las tormentas dejan más de 900.000 hogares sin luz en Thanksgiving en Estados Unidos",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaExDOXR4Y3BxaGhrMVNMV21LS2Z4U01uLTV2TUtpX292VC1qUE8xQ3N5WFI2UU1tSUpCQWtEcnZPLXAxQnFFSFpJMVhDU3hEUHU2cFc1VzdZdExFOGNOM04tQXVhTklDU0gyVmZKZzl6T3hibHpFZEQ3c3pENGttd21ORWdpTENNeWV6Ty1Edk50bGZnUm84ejVwQUNQem1kaXFSZzBnQU81OUZoekg5VnFMQjhDaFZQQnM3SUhR0gHSAUFVX3lxTFBXNkhTU2ZRSHZpWERHdFJoTTJlWUxIUF9oRk41U1Z6cDFLaDVERS0xNWJ2azFvTGI5V3RLdWpEYnVZOW84Z1lnaG0xa3FGMjVTeWlxN2ZyVzZsNlJQYmxWeWpBRFo5VjBrenJ4cE1yU2V4TXJFRjRRVlVsWW1YMEl2Y3ZEQ2NaWEtRTDVSUk1HbmlFUUZCQlZUSFg1cThvaU1mLVVGV2lVZHJoMGFTTHp6VW1tYlJKdFNja0RxUDktTm9UMFVUa0c2dDF3bUc1OUNaZw?oc=5",
-        "pub": "2026-11-27T04:10:09+00:00",
+        "title": "Haaland no quiere ser Lewandowski",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnZsdmJPOTlTU0ZTOVhoUWg1b0N1aWd2X2VSOUlqSUNwNjB0d3RjdTMwZUE3QXkteU4xWHZySmdEMEZ4VWpwbm1tUGNFaUUzVkp0SDJYai1XbXJRRWFzZE1NOFFmS3dwbUdrcFYxb0dhcHQzT0sxUGRTZjluNGRhVlNjS212MTFxSUNVZNIBoAFBVV95cUxNSkpzb0U1VUo1LWhSWS1uQmVzS2QxaU5MUFlQTXM0TEdCSVJFRDRteDlHOHNHMGt6dkNrRXkxTWpsYlV1dDdEUVA5OUUyd2JvVXZGUk5mbG1hXzRMZWVFS0RZbl8wdkZfNjNlcGVzT19CYU5oWmhUeTMyU2VIVExneE9xejFEZm9pSXlOWVB2VGREaWZQMElGQjhFQ0YwTUE2?oc=5",
+        "pub": "2026-11-27T20:17:31+00:00",
         "outlet": "El País"
        },
        {
-        "title": "Samuel Vilchez Santiago, representante estatal de Florida: “Los demócratas deben priorizar una reforma migratoria”",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQby03RzlITW5zVWRUMExOSmR6YVZBVVNGZUJsS0l4MExSWk0xUlk3SmdValNLMUF4ZC1ZS2VnR2JZQmJnSUN2eEZ2aHVqRWd4NkVxSV9FeGplbldoUmhOdVZ0RTVnY2lmT2ZkNnBCajB6QktJb3prd19GSmVmZjBSM3BiZzFEUUhnTnZiZXhoUU1zRGV5azJKTE5hQkNnUnpjSUlsdFA3MXQtUmR0enhBSkR3MjFpX2xqMTh2a1FqY0VkNUpYbnFmODBJTVQ4QWRIUTdDN2FqUTRCclRRY09CMHg2YTkwWnRSZGI2cERfONIBgwJBVV95cUxQLXRmVVpUTXgyMHB2dElDV1k0cTdWMlpQZ3N5Y2lXX3Y1TG9sWHFNNDJxdjd3WUQwdF92Njg1WGVQOVM3Um95RjlSWUcxTXZZMWxSWDNHY1VIeldBX2xTRzBsb1pZci0taEgwZXZVTXFKNmlDWk9Qc19MOUlwNnFqbUZGTk4xNW1kdndzU1ptNFA2akV3clRkRTRaN2dRekdGYlJ0by1KdXNOOE9oM2xJM0xNVnczcElmS0kydi1Scy1SLWVscFQ5U3FDMVhqYk9iUlM0MmdsTk9LaU02UGdqa3JvMzgxNWdTM2F2RHNsV1l0dHgtaDllUHNHajhtWE9SaHBR?oc=5",
-        "pub": "2026-11-28T09:30:00+00:00",
+        "title": "Alineaciones Brann Bergen vs Aarhus | Conference League 2026/2027",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdDg5NVFXcC1qNU1tVk14LTRya2lnX0QzRHQtczFvRHRQOEJqcDdUYnZUYkFuckpJMFVxR2pwYXNyVi11Q3lGYno0R1JzaVE5SkpLRkh2aFZLVmdvZ2FFclVKeFNBSkViLVVuVEg2c0lJdlByODNHanBNSjktVlJXYlFFQ044dTZqQXJuc3Zfc1BZT0tDaldodWhUWWkxYVA2bGk4UG9Xamk2ZjdHRGVrQjNNWG1XX19HS0dSblBYVHM?oc=5",
+        "pub": "2026-11-28T21:39:35+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "Los “grandes problemas” de Ferrari",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUYyTEIyaVIwWTViTTJCeFdmUjU0OFdHb2p0ak1UbGg3TmFUOGtnY05FRGtBYVh1dVV0SmRxTkxqWUc0NWNjaVhTSjZxbmdHX29yT2NfQ204VHptMDMtb1kwUkpkdTBYMlZUODZSV0pkNFF0aTF0ZVZ2X1RTTGh6WGxtNVRnTl8xSTdyMmdQbzFnSWk1RzA4ck9ZamRxMTBUQzRB0gGjAUFVX3lxTE4tRjJMQjJpUjBZNWJNMkJ4V2ZSNTQ4V0dvanRqTVRsaDdOYVQ4a2djTkVEa0FhWHV1VXRKZHFOTGpZRzQ1Y2NpWFNKNnFuZ0dfb3JPY19DbThUem0wMy1vWTBSSmR1MFgyVlQ4NlJXSmQ0UXRpMXRlVnZfVFNMaHpYbG01VGdOXzFJN3IyZ1BvMWdJaTVHMDhyT1lqZHExMFRDNEE?oc=5",
+        "pub": "2026-11-28T19:19:41+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "Alineaciones Toluca vs Atlas | Liga MX Apertura 2026",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQkVyaXN6UmNiVm91akltUjJIWlpUZlhrM3VwemlYNjZhSVFGWWVudlR4bzdDcGw5bzNROTZaYThJbUNURFJsSWgzdm90ay1HQWVMaG5MMm1fQVFzRVg3dWluLUNKdjJXSDMxeHNja3lDcTFvV0dZX29XX3IzZVRnSlVhSTdxWmJsV05nMXE5TnpSV01WMURCdy1feXpqdlhhY21KNnFLSmhPWnJWMlFwT3lDQmZTSnM?oc=5",
+        "pub": "2026-11-28T00:43:49+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "El Alavés caza a un Real Madrid sin gracia",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelVNQlQyb2NqRkpDUWtzbHM4OWdITmNJUlZ1blVQd2ZWYkVCaC1UdDQzX1F3azJ4em9VRlE1VGRNblZhc0JrNU9qRGQ2Y3AzNWJ6blROZURDel96Mmh1cXB0S1BiR0Y4TzM0TEZZZzhpNy1td0cxc1lYbkh1Q08wYlMzY05xNXpJY0ZaVHhvbEtObHNONFg5V2ptMFFIeFlvcFZSeG12MlJSTmZi0gGsAUFVX3lxTE16VU1CVDJvY2pGSkNRa3Nsczg5Z0hOY0lSVnVuVVB3ZlZiRUJoLVR0NDNfUXdrMnh6b1VGUTVUZE1uVmFzQms1T2pEZDZjcDM1YnpuVE5lREN6X3oyaHVxcHRLUGJHRjhPMzRMRllnOGk3LW13RzFzWVhuSHVDTzBiUzNjTnE1ekljRlpUeG9sS05sc040WDlXam0wUUh4WW9wVlJ4bXYyUlJOZmI?oc=5",
+        "pub": "2026-11-28T22:29:50+00:00",
         "outlet": "El País"
        }
       ],
@@ -173,21 +191,21 @@
         "outlet": "Univision"
        },
        {
+        "title": "Alejandra Guzmán se vuelve a lesionar la cadera en concierto: ¡la retiraron en camilla!",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOHZrM0JNY1ZCRU5CUUVPSEI5NUNnN3o2MlpyR29GVFBjZWtFZ0QwSzJGcmVsa19zUVh4Yl9hREl6YTI5RWJFTmNhUDNEN3luQ1hJYUpOM0Q2TGI3ejQyT2Z2MGd1enhWS1VaTzE0MjdqUktXTC0yMEtzSmRVcmVoeTY1LXZYa0tQVmhvQU12cGttYldsS3VmUHVGeFo0T2d1cmZjWW5XcE01RGl2c3k4ZW5SMHFHN01Xei1zT1N5X3RTZkxtVy1nVjZHVlRQZw?oc=5",
+        "pub": "2026-11-28T05:06:00+00:00",
+        "outlet": "Univision"
+       },
+       {
+        "title": "Géminis, horóscopo del sábado 28 de noviembre de 2026: transforma retos en logros impactantes",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ21kNmhWUFFGa29qNFluZXRZazRFV1YydWtacDNNZVY1MnozYnRuSEVwWGRSaWplVHhRdjZuZzFSXzFmNnNJeDYtVWV0U2oxSnZFUHR6SWtGVlo1ZWRiWUxELUlRWE02cGR2NTNWQmU5b2pTVUtjcWxjMGp3UXBoRjc2Si0wY25jMkVHb0d3enpIbjg?oc=5",
+        "pub": "2026-11-28T04:07:06+00:00",
+        "outlet": "Univision"
+       },
+       {
         "title": "Leo, horóscopo del sábado 28 de noviembre de 2026: cuidarte es amor propio urgente",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZVRDQndma2FsQTR0ZklpSFZYc1dXSWEtRlh4NmNoa1ZYTTZDTWkzYkJlVHNKamkzTk94VVhjZlFrR09IbnNLQ004cFlRX2FFUGhCb2lzMVo0ZDBYSXZFVW1pVXM2V0xGQmE5eVpkRV9ydUN4TGNsUzRCVmFNdmxJY0pHZmhkLVpWbi1UTGFn?oc=5",
         "pub": "2026-11-28T04:07:04+00:00",
-        "outlet": "Univision"
-       },
-       {
-        "title": "Aries, horóscopo del sábado 28 de noviembre de 2026: define metas y suelta lastre",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3l1N0VwTF92RXhKWmFXWlFEYTc4WlpGZEswLVpiM3NIczhMSFljT2g2VnhwXy1RNXpzZktscXNpT1BlZWllRDRuSXZoX2lRa1dmQzhSUHgzTEF0TGV3aEpYWHltUXhmZklpRWJ2enNnenJaeXhFMkJuWW5WQm5falViQkVNQzFkbmNEZkR2Z3o?oc=5",
-        "pub": "2026-11-28T04:07:07+00:00",
-        "outlet": "Univision"
-       },
-       {
-        "title": "Virgo, horóscopo del sábado 28 de noviembre de 2026: cultiva tu paz interior ahora",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS0JlR095a0lKTHpzNmFCTDZRQkhvcjlPU1BNVUdHREc5ZFhEZWc4V1R3Q3BpUkVWMDhueDAySUJhY3FXSkhhTmprdnJfQjFFbG1YZk0tcWxyNVJPQi11aEtCWmQ2aXZkcFRhOWVBTHJoenpEOHJkemwyWGt0VWxmcGc1dU5JQXV5cFVmOWZYeXg?oc=5",
-        "pub": "2026-11-28T04:07:05+00:00",
         "outlet": "Univision"
        }
       ],
@@ -215,15 +233,15 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Gol de Alysson y Aston Villa toma ventaja ante Ipswich Town en la Premier League",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbXI5ZWRwbU5XY0xlcDNoLWhnaWdBa2FWaWtmOWx5Zlo0S2c1aVdBUW1uaGF4UFN5RnFCd2RzNkg0anlIQkxhV18yV1ZvUG94bGtqOE84YXpDWkl2cWxKMTVpeEpRNDJLOWhuUkxNY2JRODAtVlNvU0Vac29VNUdsZVZDb2tBTko4bkVfNTBjQzVFMEhQbDB6MExnT01rZW54bWUzOGxvdkdFY3JFdmZKeXhxZUpsS3ZfMEEzVjlpWVU1cDQtTktzNmRsY3RVdVhLRlg0eUxQS1NRV0lXN293OGI2NA?oc=5",
-        "pub": "2026-11-28T07:01:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
         "title": "Kevin Schade marca el 0-4 en la goleada del Brentford ante el Manchester United",
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc0ZWbzRaajBqMXdYNmlVZW1fYjMtQmI5RUxDQ20zU2ZtYmpRRE92QUFCX09TVWtmeWhuclJpa3hBdkdUUlNoLTRiczJQUklEU3BwcllaR3AtSjNlaDFGdWJ4VElPMVlQUWd0Q0hfRjdBYWR5aVB0NHRkTnNsVnFsLWkwMU51OW5hNGdqWGlCNVZuUFhNcFhaZ3hsUWFOS3BHNHlwU1djZnl6dTZMZllUQ2hfSWtSaWN6VS1LNlRyZlJ6ckZpSlBESTNPOGN4eTV3YXRHcjBWQWQ5M1hJNnVDR0dB?oc=5",
         "pub": "2026-11-28T06:15:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Gol de Alysson y Aston Villa toma ventaja ante Ipswich Town en la Premier League",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbXI5ZWRwbU5XY0xlcDNoLWhnaWdBa2FWaWtmOWx5Zlo0S2c1aVdBUW1uaGF4UFN5RnFCd2RzNkg0anlIQkxhV18yV1ZvUG94bGtqOE84YXpDWkl2cWxKMTVpeEpRNDJLOWhuUkxNY2JRODAtVlNvU0Vac29VNUdsZVZDb2tBTko4bkVfNTBjQzVFMEhQbDB6MExnT01rZW54bWUzOGxvdkdFY3JFdmZKeXhxZUpsS3ZfMEEzVjlpWVU1cDQtTktzNmRsY3RVdVhLRlg0eUxQS1NRV0lXN293OGI2NA?oc=5",
+        "pub": "2026-11-28T07:01:00+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -289,15 +307,15 @@
         "outlet": "Univision"
        },
        {
-        "title": "Ex de Ernesto Zedillo Jr habla de su relación con Michel Kuri, expareja de Lucero, ¿fueron novios?",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOUxyWlR4NmZEcGwydzBjLVJTcnMxQm4zRWRVUEhjVWYtUFVxU0twTFFhbFhOaHNKcW9XMTlBTFotZUE4ejR4cWR6NFJDNHZjemlxc0NXbHR1QjlBS3NpZ2laSlBfb2loN0VHekNFQnV2NFZiVEEtQm1DYkRicU9HLTZNajExa2ZybVZKenV1YzVZWklvQklmUUNYWHJEMXZxeU1kTFBiSFA?oc=5",
-        "pub": "2026-11-28T04:28:27+00:00",
+        "title": "Luis de Llano afirma que no podría pagar indemnización a Sasha Sökol: vive de su pensión",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUhXc2JXWmg4aWNVb21SMWEwNHQxcDEzNURyeUl4VHFlOHBkTEN6Sk1TVFhwbzdvRjFmQVlVcndKNFFmeHA2dUE3RVdMR3F1OG1JWWp6ZGQ4eEJITWlRRTNHM2xpNzBvZU1SX0RKSE1UbU0zV1BJeVZlSTd3YWhESGM5WElqR3lIMlhrV0RsX2V0Q3BPbmh1VkFXREthLUdBWkk0cTZJSmtRMkl6c19LTDU4T09EZGI4VHRTbEEyU1lpNE1WVGc?oc=5",
+        "pub": "2026-11-28T01:58:00+00:00",
         "outlet": "Univision"
        },
        {
-        "title": "A Alejandra Guzmán se le vuelve a ‘zafar’ la cadera en concierto: abandona el escenario en camilla",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjh6LXRpUHdFRkVHQlRHLXN5MV9YYjU5eDJ2RXByZmtGeUZ0SV8zQlI5X1k3NEJjWi1qdUNtX0w4Z2hnWE12YTM4SDF1bFl6LUE2cTdRUHQ5c2FMZEJtb3pWXzdRaVdQclFoMnhYNU9oa3M2S1hfTV9rcUE1T1oxa1VSb1VKSExZb1IzZHY3Q0VUM3YyN0Fr?oc=5",
-        "pub": "2026-11-28T04:24:02+00:00",
+        "title": "Ex de Ernesto Zedillo Jr habla de su relación con Michel Kuri, expareja de Lucero, ¿fueron novios?",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOUxyWlR4NmZEcGwydzBjLVJTcnMxQm4zRWRVUEhjVWYtUFVxU0twTFFhbFhOaHNKcW9XMTlBTFotZUE4ejR4cWR6NFJDNHZjemlxc0NXbHR1QjlBS3NpZ2laSlBfb2loN0VHekNFQnV2NFZiVEEtQm1DYkRicU9HLTZNajExa2ZybVZKenV1YzVZWklvQklmUUNYWHJEMXZxeU1kTFBiSFA?oc=5",
+        "pub": "2026-11-28T04:28:27+00:00",
         "outlet": "Univision"
        }
       ],
@@ -325,15 +343,15 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Alejandra Guzmán es reconocida como Personalidad del Año por EstiloDF",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOREkxQWlPbnVBUGdlZ1djejk0UFpDZkpPZ0ZPOTRwR0ZQa0NwY0duVnEtSUJkVmVSVjdTS3N6LXA4ZUV6U3lqYWlzVmtYcEw2Szl1cTB1V3Y0LUVRZHVUT2dfRkQ5cFVpand2Tm5iRTlpSzJwb1BEdkg5Tm11X1FIa3dtWVQ0QjhZclRoZ2VQTmVJTXlBNzdyQ25LeEtVWFQzSHlkdFR2Y0VHWWx3YWphVldmNHA0ZUZCR3kyT2pDN2FPLS1wcEp1MlU4NURkdVljSjBlY2ZlSVY?oc=5",
-        "pub": "2026-11-27T06:08:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
         "title": "La familia Aguilar comparte cómo celebraron Thanksgiving",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX2VjMVJtQkxYbXlZb3NLVlhSVUd0QTVtLUJKWVJ6ZkZhaV9XTlNSRWxwQ0NFLUxTZHlvaUFXNlZ3VkNoV2daM1JnUUFmNzFncUdJQjRCRlFBaXVkZUx0YUl3RmZYNTEyejZiektYYWhOWnFna2FseW5rMm10YXRrRmRhaGRaZkh4RC1yS2ZRUVlJRXpvVXVxM1JLN05hLVpoZXJLZFdOaDJWQ1hDbVllRERPVHJWLWxrUXJoZWttXzg?oc=5",
         "pub": "2026-11-27T06:07:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Gobierno de México reitera que defenderá a afectados por cancelación de concierto de Luis Miguel",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORzh6QnEtQ1ZXc3VkNEdOcUxnN0hTcjlYeWRjeHdHNVM5ODBVRUhBT0N3dGhTemQ4QTZGN1lnT1ZGd3RVVzJabXFBWXVGRlBvVlp2dmhid2k4eTJGaGthTFhXbkFvU2tOVm8tcGl4cUc0OVdWVVZwNnNpNEh5RVlKU25pN1ktVUYwLTZzSVpWeFdZUDlHYi16WHk2VHZNaTRpdVdCNTVlX2hNRW14UDU4TlVXVjRlTnVGV1BkMi1fRlhiUmZWdTNfQjBYQkl2czhucUpFV19EWGlYdTdrdExNUUIxNmMyMVJTal9RZ2R4V1VPajhWUkE?oc=5",
+        "pub": "2026-11-27T05:28:00+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -461,18 +479,6 @@
       "name": "Fox News",
       "items": [
        {
-        "title": "College football Rivalry Saturday best bets: Six plays for the day when nobody likes anybody | OutKick",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc2lQMDV1WUQzUkhaWlZCOVc3SmtwbkMzOHBtS043aVYzVUt4QWxYRTlNWUlXWjViRFBIYUU5Y1Z3OU85NDA1WkcxckJYOEdSbHFtUEFFLUJjTW1HNFhkZmkxQlVMRHVwTXJhUXFBdDZPaDY1NUdtSHN1b2ROblFlYUg3ckZVbldqR3F2WUNEQm9TVXRsajBLcXVhSUxhUmFBY1MtRTkxTGdwX1EzWGZLYk02YUtGdEhCdEhUeDFaYUE?oc=5",
-        "pub": "2026-11-28T13:58:08+00:00",
-        "outlet": "Fox News"
-       },
-       {
-        "title": "Iconic Senate sculpture completed after years of safety concerns",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FV1VITi1US0hRMFF6SDBQSm9PZmFZMDNMT2c5aGt5SEJ4OGM5dUpOdDRjd2UtNnpHWjJELTZhZy14dUFTbExRZzdaMng1LTlBZmVGM3dn?oc=5",
-        "pub": "2026-11-27T23:55:48+00:00",
-        "outlet": "Fox News"
-       },
-       {
         "title": "Big Ten playoff panic, SEC upset threats and a $26 million Deion Sanders question await on rivalry Saturday",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUW1JUUJjOHB6VW91QWVtd0lybTFhaWdUUFJDR0oyNTMxdnIxVUZTaHZ5ZDdPTWVibjBYdGFWY3NoZTEzVFd6VXlTUmtOc1hDMEtfOUU2T0paNE8wMW1aYW92VHpoQ193c3pYcFdIdXRFZ282MjNNbVFPaEtoYU9IVmdHLWRTelpzTjQzOGlXbVc1a1NnQVFBMktnM2FOT0kzZ1NtNS1ia0d0NWpSQldlV080QUdtbE95a1FQclZOY2c1VXh1Yld6Xw?oc=5",
         "pub": "2026-11-28T12:40:45+00:00",
@@ -488,6 +494,18 @@
         "title": "Former SEC head coach who landed in the Group of 5 abruptly steps down after underwhelming five-year run",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLU1SWU03MnduTnN0aER1SkRSVC1uSndNTnh5RXU0WU92dlBNa05BZzgwczdxVHAtUlNvVHV6NHpDNWU2V3l5dmJGMUlTNkZ5Z1poWFpNTmdpbGptbjRRakh0MG1kdmpUSzB4UXVXaGttUFFZRFk3RUF2UmMxWDZOem91OUFtQzZRNGU2WFRZX1IxQXVlRWxEOUdfVVNabjBEbXJhRGV4d21XS2VjOXlpbmtlMFBLcWwzSC1qTU42NWg?oc=5",
         "pub": "2026-11-28T03:45:17+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "‘VICTORY AT HAND’: President Trump insists Iran will ‘never have a nuclear weapon’",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPbVFXX2pjQUxBZGhScFZvcVZ6b0FWalY2Vmdael8wOHRDMHVjMkhEUlE2aVFpRlg5dmlSVTExUUNDRzRDMU1UNnF3Ulg0SElJeVpXZVRB?oc=5",
+        "pub": "2026-11-28T02:03:45+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Texas attorney general-elect refuses to defend Ten Commandments classroom law",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYU5Dbk5RaC1sY2d5UktveE0tcmlmQUI2LTF6bi1JTW1ONXg1ZGg2WlNBN0dld2F0ejdoMFkzdC15WTRLS1J5T0xLcW42dnBvLU84SXFBeXU2M3VVNmxta1E1QkNwQVhrclNnVFV6bmFkVGFPTlFnUjZ6V1NNOFdDd2pEVllrRS1SVWFOVUdHRk9MWDBmMG1aS1pFNEJzWUZxZng2cS1LMHJKQ2vSAbABQVVfeXFMTlpjMHJsUDFMTE1tSHlyaUNIc1kzeXRGQ2t5VEROVUxEQzA4UlVXWHJuNDdseE5COXJ4b29Yc0RNZFVLeWJNVjB4WThlUllvMGFBTHZSTTdmNHdQWUJYS2RZNzdtdW5KakM3NGMyTFYwcUtlVzBvZ2RnS3RmT2hMdWpCa1FZUmhsMkVrOWFCSWhVRFFZVDk4ejBOWndpNVp2al9CZU1ubGNmbFlmSkt2OGM?oc=5",
+        "pub": "2026-11-28T10:32:06+00:00",
         "outlet": "Fox News"
        }
       ],
@@ -511,6 +529,12 @@
         "outlet": "Fox News"
        },
        {
+        "title": "Ryan Day drops hammer on Michigan with epic NSFW postgame interview after Ohio State's historic rout",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWtmNjcyakI5NXdSY2otMC1OeHRzSEhrUFNHcDFTZUw4UV9yOFpWUVdkZ3E0WFFhamhlalhlREkwV0N1eWpjTGVkR2gybk82dGxLeHhtckxaVk14YTl1SVlvZ1JkRUpZVXR6dlVOOFBaaHRvWGpjUUd6bzkxeXB5OGxOaUw4SlBmaDJhY1ZvMEJfWDVnX3VVTUtVWENuMEp0dE1mRzAtYjQtQUZibElPM1Y0WXFjYmM4cm5lMjhvZWE?oc=5",
+        "pub": "2026-11-28T22:32:43+00:00",
+        "outlet": "Fox News"
+       },
+       {
         "title": "Steelers silence the Aaron Rodgers noise, cruise past Broncos to remain perfect at home on Black Friday",
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc05TbDRSbi1WT1hjdTEtOTFIU0JSS3ZaLXJjZGdQUVNONnpoS3ViVGprbVRHM1ZVcDFycmRLcmlKYUUyMkpjaDU4dXNxQzhBM0w0NVhubnFNQzNCdm9mUGM4UFRPV0xWdHN0THJELXFfZ19oeEYyRGYyaUktTjVZQW9iTHlNMEhoaHlOQ2t2N0FBalE3M1ZkM1FScDdNUE00MEZ2ZEh2alBMVXJSc3o2VUpRTnRaYVg4YUJtRElQLXg2UTRqS2pN?oc=5",
         "pub": "2026-11-28T00:26:51+00:00",
@@ -520,12 +544,6 @@
         "title": "Tom Brady and Terry Bradshaw roast Aaron Rodgers for McCarthy breakup; both feuded with their coaches",
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUk40MlAxaUJReEhrUFZCOG9ZMWxCVFkwWFZuNUxJVTdKSE9VZVBIMEhXX2hvZE1TRTdaTW9oclVGalBsUDdZazdoaGF5dmNVZWdkQlVOV3c1c1VVU3Uya0xZQXlBcy1aVk1BaVlDdGtBZDlvSjN6WTdnQlRZdHRHa3BYWDFidTlmM3JsRlpuZmYxVjhSXzl3eV90NkFkZDNLNWd0bFhtZEdXMVJYX2FxOHhBTWtQR0dwcFJXRXo3aGRMTVFJUS1R?oc=5",
         "pub": "2026-11-27T15:44:17+00:00",
-        "outlet": "Fox News"
-       },
-       {
-        "title": "Olympic trailblazer Anita DeFrantz, longtime advocate for women in sports, dies at 74",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPREUtV25oTEFuSWVEZFZXd2JJZmJXQlA2OXJ1VmVoRUFicmZyNU5DSHRqNGp0d1dmZWhaWUxtRTdmbHo1dW1hLWZzMWczaGNUMTZBUUh5QllMb1gwSHBXOHliY3k5SXZtWkNxdHI3NEt2M01SMko4Uy1PMTQtSFNtdmhlZkl6SElqVF95TGYxQWhYM3JOdGdaVkVDbWxfVjRhSkRxTUd4U0Q4dXlSeDFvcUdB?oc=5",
-        "pub": "2026-11-27T01:41:36+00:00",
         "outlet": "Fox News"
        }
       ],
