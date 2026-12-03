@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:57:59.132686+00:00",
+ "updated": "2026-12-03T10:41:26.159956+00:00",
  "categories": [
   {
    "id": "top",
@@ -28,24 +28,10 @@
       "name": "El País",
       "items": [
        {
-        "title": "Anticorrupción resolverá “en los próximos días” su informe sobre la imputación de Pedro Sánchez",
-        "link": "https://elpais.com/espana/2026-12-03/anticorrupcion-resolvera-en-los-proximos-dias-su-informe-sobre-la-imputacion-de-pedro-sanchez.html",
-        "pub": "2026-12-03T04:30:01+00:00",
-        "desc": "Los escenarios variarán en función del futuro profesional de Sánchez, si mantiene o no el aforamiento, y de la prisa que se den los distintos tribunales",
-        "outlet": "El País"
-       },
-       {
-        "title": "Las 22 sospechas que la UCO presenta y que Sánchez califica de “absolutamente falsas”: supuestas reuniones, mensajes de la trama y referencias al “one”",
-        "link": "https://elpais.com/espana/2026-12-03/las-22-sospechas-que-la-uco-presenta-y-que-sanchez-califica-de-absolutamente-falsas-supuestas-reuniones-mensajes-de-la-trama-y-referencias-al-one.html",
-        "pub": "2026-12-03T04:30:01+00:00",
-        "desc": "La Guardia Civil plantea al juez Pedraz los “indicios” para abocar a la imputación del presidente por su “aparente participación” en la trama del ‘caso Leire Díez’",
-        "outlet": "El País"
-       },
-       {
-        "title": "La UCO sitúa a Santos Cerdán como el “nexo de unión” entre la presunta trama de Leire Díez y Pedro Sánchez",
-        "link": "https://elpais.com/espana/2026-12-03/la-uco-situa-a-santos-cerdan-como-el-nexo-de-union-entre-la-presunta-trama-de-leire-diez-y-pedro-sanchez.html",
-        "pub": "2026-12-03T04:30:01+00:00",
-        "desc": "El informe de la Guardia Civil recupera un intercambio de mensajes entre el presidente y el exdirigente del PSOE que este último había borrado",
+        "title": "Feijóo y Abascal se reúnen para comenzar las negociaciones para formar gobierno",
+        "link": "https://elpais.com/espana/elecciones-generales/2026-12-03/feijoo-y-abascal-se-reunen-presencialmente-para-arrancar-las-negociaciones.html",
+        "pub": "2026-12-03T10:19:06+00:00",
+        "desc": "El encuentro tuvo lugar el miércoles en un hotel de Madrid. El PP quiere que Vox entre en el Gobierno",
         "outlet": "El País"
        },
        {
@@ -56,10 +42,24 @@
         "outlet": "El País"
        },
        {
-        "title": "El PP promete llegar “hasta donde se pueda” contra Sánchez en pleno traspaso de poderes",
-        "link": "https://elpais.com/espana/elecciones-generales/2026-12-03/el-pp-promete-llegar-hasta-donde-se-pueda-contra-sanchez-en-pleno-traspaso-de-poderes.html",
+        "title": "Las 22 sospechas que la UCO presenta y que Sánchez califica de “absolutamente falsas”: supuestas reuniones, mensajes de la trama y referencias al “one”",
+        "link": "https://elpais.com/espana/2026-12-03/las-22-sospechas-que-la-uco-presenta-y-que-sanchez-califica-de-absolutamente-falsas-supuestas-reuniones-mensajes-de-la-trama-y-referencias-al-one.html",
         "pub": "2026-12-03T04:30:01+00:00",
-        "desc": "El informe de la UCO sobre el exlíder del PSOE contamina el proceso de relevo institucional, mientras los populares instan al presidente en funciones a renunciar al aforamiento sin ingresar en el Cons",
+        "desc": "La Guardia Civil plantea al juez Pedraz los “indicios” para abocar a la imputación del presidente por su “aparente participación” en la trama del ‘caso Leire Díez’",
+        "outlet": "El País"
+       },
+       {
+        "title": "El día que Leire Díez y Pérez Dolset negaron ante el juez conocer a Pedro Sánchez",
+        "link": "https://elpais.com/espana/2026-12-03/el-dia-que-leire-diez-y-perez-dolset-negaron-ante-el-juez-conocer-a-pedro-sanchez.html",
+        "pub": "2026-12-03T10:27:57+00:00",
+        "desc": "La exmilitante socialista y el empresario niegan haber estado en La Moncloa con el presidente",
+        "outlet": "El País"
+       },
+       {
+        "title": "El único mensaje que la UCO incluye de Sánchez hace referencia a un informe de 17 páginas de carácter político",
+        "link": "https://elpais.com/espana/2026-12-03/el-unico-mensaje-que-la-uco-incluye-de-sanchez-hace-referencia-a-un-informe-de-17-paginas-de-caracter-politico.html",
+        "pub": "2026-12-03T09:47:06+00:00",
+        "desc": "El documento que el presidente del Gobierno compartió con Cerdán hace referencias a los presupuestos, a la Unión Europea o a la necesidad de que los ministros se dieran a conocer",
         "outlet": "El País"
        }
       ],
@@ -95,7 +95,7 @@
        {
         "title": "Golpe para los republicanos: los votos no contabilizados en el condado de Lucas en Ohio dan la ventaja a candidato demócrata",
         "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNb2FiRDlLMU5uR2htazZOVkJXWElvWTVFU2piNURMQ0l5ZFBseUo1V2lTV2VTbllpdnhyRDBrMDIzT1hRQ185bXByUUVxVWxwZExtdHluQVI4SXJtV0pTTlBnT3Z1dTFXU04yYlNLZjJvM1ZpSURwRzY5N0lfdlp5YnZvdE5qMXcxSUx1eDVldlZkaGpqTExoRlhBRTdfOFh4ckNLRUlzX282OEdSNDg4NTgwbVlCYUpmRnlMLWMtbTJOSDlmSFRDYWFYbnpEenJFX184eDlVVmFnUE9VN2ZEZXkyT0VPbXRwTW5CMWN1OE50MnVFNUZWTzhJQ3M3azlLSHlfU1lHTG9pMkY5U3pWUTJjd2NmU21ENEFYU2tLYlRZcXVhaEtDTA?oc=5",
-        "pub": "2026-12-03T00:17:57+00:00",
+        "pub": "2026-12-03T00:14:18+00:00",
         "outlet": "Univision"
        }
       ],
@@ -111,6 +111,12 @@
         "outlet": "Telemundo"
        },
        {
+        "title": "Una aeronave se estrella contra una casa en Texas",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTVIwU1Z5MlBQMWQ1MXF1NGtPR3VBTFIxTlZmdmRra3NEaURDekUwUGhzZzFqOGZqT0dIcGRVSE9lZHE1Y1psVFZkSWhxN0J3M205TDdfdktxQm1nN09xeDVLVVc4T09zR1p4QnVCakp0Z3dQUTNWSnBNeWZYcWtxTTJVU0l4OUhCeUd4bDFMbkx0bS14VUVIdDAtTW9iZ2l2VURpNjhqVTVlNzNpUlRpVTgwY3E4dy1MREg3VzBoSzg2aXZTc1pWNw?oc=5",
+        "pub": "2026-12-03T01:11:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
         "title": "Noticias Telemundo 12/02",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRW55NEVxMVd5Ymw0b0g1RDk3YUZMVXBYb3FzUHhsRVV4Rm9pMFpYb3V0dUxvVVFmamp6RmRVYl9DYzJfUnQtX1R5UlI2bVhVbTJZRGZlaXM4WEdZanFVOFd4MXZITVBZVTNWMzE5M3ZNRU9kOTgtck1LZFJQMVhqbHpBeC1fMmFmbzY5a18wOGpOMFVwZ1JjR0U1SHR0R0lLZ0dPdTBYb0tyR2xPTjN2Y3ZTeWVhZ0tVdUpTT0pmQzk2V3U5aGVuLWJCbw?oc=5",
         "pub": "2026-12-03T03:52:00+00:00",
@@ -123,15 +129,9 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Una aeronave se estrella contra una casa en Texas",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTVIwU1Z5MlBQMWQ1MXF1NGtPR3VBTFIxTlZmdmRra3NEaURDekUwUGhzZzFqOGZqT0dIcGRVSE9lZHE1Y1psVFZkSWhxN0J3M205TDdfdktxQm1nN09xeDVLVVc4T09zR1p4QnVCakp0Z3dQUTNWSnBNeWZYcWtxTTJVU0l4OUhCeUd4bDFMbkx0bS14VUVIdDAtTW9iZ2l2VURpNjhqVTVlNzNpUlRpVTgwY3E4dy1MREg3VzBoSzg2aXZTc1pWNw?oc=5",
-        "pub": "2026-12-03T01:11:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
-        "title": "Noticias Telemundo en la Noche 12/02",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNakpZSlg0ZV9KOFlxZUs5YWhGb2R0eEZscmRnemwxVUNZN28ycFRxazIzR0ZUZDVVSGlWdEFERF9sOVFsaHh6dnBQV19iSnVHSjVCeHNaZF9hSTBvSzZUMk1FODJWR2hlMVB3YkFyTnRoTUs5SWp6V21YYmlSa1lRWXB4am9IbnZwaTl3NWJpcGF4RXlyTU9Ua3NYZGJTajJfUk5rc2J4SmFzcDgxUnJkNGZoOXM4Um5pSWZSRlpWTGpHb1FrVTE0ZEtQZlIzdmJhS0tMUXBkcDRhcURpb1RLVg?oc=5",
-        "pub": "2026-12-02T23:36:00+00:00",
+        "title": "“Es muy desalentador para nosotros”: inmigrantes en España aseguran estar preocupados tras resultados de la elección",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ3NKQW05cWFkQTdFSmh3RnNSeVZkeGg0Y3ZNdngya2tnZmJDeUlmbnIzOGE0dUhjdU1TYzUxcWk4OW02bVBzcHMwQ0lhV0NLSXdrRFBaYWItR1pTT2M4ZHJ3Mkl5V29zczk0NnpVdzE4cUtwMTVScVFsMm85VXJLQWlzU1MzcnA2Mm5WMU5nN19OUDFDaFlKVDNHbE1XdzNpQ3pwVWVuNHEybWRsa2hqU3hWRHFiajBiR3RoOUpkNE1zbDEtQmtEd3pZVHVXNWNlMGc?oc=5",
+        "pub": "2026-12-02T22:25:59+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -143,15 +143,15 @@
       "name": "El País",
       "items": [
        {
-        "title": "El Madrid de Güler derrite a la Real Sociedad",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVdtVmx2NTQ0UEN6bml1aC12aGRUU3NHMkhGcUJ4MjFId0NLdDR4UXg1eHFSS2RIX05NZjlFSHFoc1RTSkRyNEs5SXJrQjlMd2FyN0ZodVdUYmJRUElNSjhWOE90TUp2eXYweTZDWV9kSDRCZ0s3YXd1MHEyQ0RxVm9MX2o4SHFZNVBjMHRXWVFOTXZnaFU4YkdTenDSAbABQVVfeXFMUHpaS3RJeGRkR0FjYmViNmxPLVQ0MHBTSm1CUnluZjliRlpwMnV5R3ZXWEtKbVJxdDhjR3c4aWdJdU44SDlHR21HNnFBcGFjZ0JaNTNmWklpM2JqTUlBc0tYcGRoZkZOSjJJYWhjOXd3WDYwLVJiVWtrSkdVTmNLQzBEdU02aGctY21OZDQ4YnhvMWRaQWhIRzZfbnYwLTd6cExzeTJHYndIMXJJUjFuOUk?oc=5",
-        "pub": "2026-12-02T20:22:26+00:00",
-        "outlet": "El País"
-       },
-       {
         "title": "Lamine hace buena a la defensa del Barça",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlVUT2dIcXdYQWpiaFpuanh5Q0Y5MDJ4ZUtvb0hON0JValZld1VjTFFyUWtLX1VTQm1UMW9mSWMwTThYTzJtbE5oSTd0Ni0wRUV5M2UyNjEwM0ZtMlJTT0w4Q0JiUmluZm5oVEZUdGFYRkxXSU9rQjdtOEJ6YWtzUG1Xb1lQZTlzQUJDZS1VYjg0dGpVTmfSAaoBQVVfeXFMUE9jVE4zZi1acTFvc2hhdjlxRjNHSWhnTnB1WGhiQ0hSSllpNWczSExST0t4RmFiaXYwR3hNUzV0MEpURURhQnZaMkk5bUhvV29VRkZzb25sZjF5bXFpNEc4bERsOGVDRTVhT2lJcEhLWXF2VVBLbUk2RVkyRHUyQ20xRkJQT2F6Y0xYSHV2cmhFN0t4ZUpBVVlxNnEwU0E0cVJNZFUyRkg5Mmc?oc=5",
         "pub": "2026-12-02T23:04:15+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "El Madrid de Güler derrite a la Real Sociedad",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVdtVmx2NTQ0UEN6bml1aC12aGRUU3NHMkhGcUJ4MjFId0NLdDR4UXg1eHFSS2RIX05NZjlFSHFoc1RTSkRyNEs5SXJrQjlMd2FyN0ZodVdUYmJRUElNSjhWOE90TUp2eXYweTZDWV9kSDRCZ0s3YXd1MHEyQ0RxVm9MX2o4SHFZNVBjMHRXWVFOTXZnaFU4YkdTenDSAbABQVVfeXFMUHpaS3RJeGRkR0FjYmViNmxPLVQ0MHBTSm1CUnluZjliRlpwMnV5R3ZXWEtKbVJxdDhjR3c4aWdJdU44SDlHR21HNnFBcGFjZ0JaNTNmWklpM2JqTUlBc0tYcGRoZkZOSjJJYWhjOXd3WDYwLVJiVWtrSkdVTmNLQzBEdU02aGctY21OZDQ4YnhvMWRaQWhIRzZfbnYwLTd6cExzeTJHYndIMXJJUjFuOUk?oc=5",
+        "pub": "2026-12-02T20:22:26+00:00",
         "outlet": "El País"
        },
        {
@@ -179,33 +179,33 @@
       "name": "Univision",
       "items": [
        {
-        "title": "César Romo",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFX0RRVEMzUTdoa3VQckxiNkZfS2NMNlR6XzFGcWZkT1JaWU9CdVJIcXAzeVRGclQ4a3NuVDVFdFBmd0gxaUY4SkNIdldheW92WkZXQw?oc=5",
-        "pub": "2026-12-02T20:36:59+00:00",
-        "outlet": "Univision"
-       },
-       {
         "title": "¿Dónde y a qué hora ver en vivo el partido Rayados vs. Chivas de la Liga MX?",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNE1zWWlmV045bExTYXhSNS15WS1pZDRPbG85anIyQm8zVmF1dmFPaFJzMHZfRDlkWHNUa0UwVUpmYWJocmNaVHdTeXRXRW9EaGFVMVBaSmdpT1p5LUwwMW5YWDJYZXM2NjNDbzVRT3p4ZTJReHFnYVM0NGc0RHk5dnVRQ05GaUQybkQycE5NYmJUQlhsNERscUJlT2pQamoxdkZocTFVNVFxQW92dVhGZm92Z0hTaGowWWFhWnF4aHJJT3Jq?oc=5",
         "pub": "2026-12-03T03:35:43+00:00",
         "outlet": "Univision"
        },
        {
-        "title": "Novio de Paola Dalay revela detalles de su encuentro con la hija de José Eduardo Derbez",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZXdUUjZVU2s3S20yck95V2w2TERKdDdjeFV1N3lPczF1ajl3REJDbkNEbzhpd0ZVencwVHpIWmlkVUlRZGFSTnlnOXhnSkR3a19KU1Y0S3J2MXpCQ2R2YkJYOVFoMnRPYlRTUElWTXZKb1ZvRGpIaHBhcGlwckpNRmVxM25LUUI5MGg0RUNkYVZicXJhVlAzSmZTZlZrM3Q3WjA3WlRn?oc=5",
-        "pub": "2026-12-02T20:26:29+00:00",
+        "title": "Ex de Toni Costa revela que ella lo terminó y rompe el silencio tras su ruptura",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX0szSldCeE05c2RhVkE2Y2xYNnBJcHU4Z2E2VnhOTTdmems3eXc1dm1pMms0YWZ1OGprWHoyWjRoN2Z5ckZVUDV2ck9vMnRiZERnOUVyZVd0aXJuQ245U1o2emxLbUV5YnhaejROXzhoNUFwRGVOTVgtV0ZXeUQyZHpGNGZkUDVSbnpQNDdIQlhBUGdjZW5rMXVsMDNkRDBNODFpYVNMRmpVMEN3a3N0c0xNSzJTdV8zNEE4?oc=5",
+        "pub": "2026-12-01T17:12:00+00:00",
         "outlet": "Univision"
        },
        {
-        "title": "Maribel Guardia responde a Imelda Tuñón sobre comentario que hizo de la “juventud”: “No es suficiente”",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYkJKOFQteUJCSGgwbGNRRXVOaXBVSVY0NUFEZmxIWXBrcEZMaGluc192OGJXeTZ5X0Q1ZExNazgzdWh6cWF1N2trOTUwR0ZIdUZ0VVlvdEQ0UGFyWTY5aEhrZ2tvRzd3Y3FEWjhBVDNIdDFvUVRYcmVySjl5RGNqWlVyZHlmYTBtM3FxWGZSU2NmZXhocUM5Tl9xcnk5SnhPUkQwRzduQldDRXVrd3djSlV0eWJCU2NVWEFJWW84Rm1lOUJ0eWpTWjB5WDc2cl9KSW5J?oc=5",
-        "pub": "2026-12-02T23:16:00+00:00",
+        "title": "Carmen Aub muestra avances de su hija con sordera con el lenguaje de señas: le dice que quiere dormir",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0Y2YlFSRFZ1ZnVrMFdIRnhEWEx6SGNJckNTdnNjSjVZc1FacV90TS1kWDJ0cXFfRjNiSzQtYl9XTDJvTHRpNmNQWFNrWlRScWszVHFZZnQ5b2JlaXVKT1J2WFA4Nk5KYjgxc01yajdMM2Nmbmc2b1k5b1dPSklrNHBUeUd3Wm1JQVpfTEpObVh1a29wTG9hakV1UDdyTkltalFNbXgtX3MtQ0l2NnlKMEhoXzg2Sm1iVWtqd0lNby0xTVJWXzlheDZxMnNKU1o3SnhlUndaWQ?oc=5",
+        "pub": "2026-12-03T01:07:00+00:00",
         "outlet": "Univision"
        },
        {
-        "title": "Paola Dalay confiesa que su nuevo galán ya convive con la hija que comparte con José Eduardo Derbez",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZUtCTnB6NGF2R2o4WmhvSThUTE9HaHZiUU9RWGoxRElDdmMxY1dtSGdESmgzVjVfc1RsdWx5c0hydGpQWUVkRU9QNXJLdklKQlFlYUJCY1dGT0t4N2I4OFVJdWJRUWExT3dtTnZZVEdwb1h4VDRrR2J2OUhLSF90MFpRVHM4MGdGaTBIeTl2bG1RZDA5bVotNi1XbGlfNDBiRi1BbGtkdlZJQTJ4YXdHc05PODR4VFUxaUhfcmtwMW1IUUprZkFEV1IwS05HeXU1T0tMWnJ3?oc=5",
-        "pub": "2026-12-02T18:35:00+00:00",
+        "title": "Pablo Lyle “en la recta final”: su hermano revela cómo está el actor a días de salir de prisión",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWlBbm1PbHBwSmtTTlBnd0dpVFI0emppRkFub2xXRW9DVTl0N0s5OGtHVkoxZTlJcGtycmVldm15eTBwdGhydDd4a2ZjLXVJT0k5NS1pcTE1S3hLc1V3NGlNT0Z1bEVxZ3Yxbm9ES0J5TkVLVGlvb1RZUjZWV0txODlVT2VWUno1ZnE2SDZIY3JsdG9wNnFqTVNn?oc=5",
+        "pub": "2026-12-03T01:08:36+00:00",
+        "outlet": "Univision"
+       },
+       {
+        "title": "Virgo, horóscopo del jueves 3 de diciembre de 2026: escucha, abraza y agradece hoy",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnNQTHhPZlo3S012X3V3RkppOUtfaE1oOHVOZGFvVG5rUUYzQW92RzMwV2VsYTNoVEJ4YTM3UDZLd2t4NHhhTU1HT0psVFVPWlk0UG1QV3VxelBFM2lkdVpjcWRZbndnQ3RNYVV3d0o4ODlfbEJJVmRCTWlKcC1Ed0tGTUF1VGJudncwZ1l4MA?oc=5",
+        "pub": "2026-12-03T04:06:06+00:00",
         "outlet": "Univision"
        }
       ],
@@ -239,9 +239,9 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "André Jardine queda fuera del futbol árabe y Toluca va por él",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQk14NGVNX1NlaXhKY0JyV243U0c3MTVXeVBmVjM2SzFqT0pTSVRqVGNhZ25HRDNfandreTI0WkY0bzgzampzZkx0TEE2Z3ZVb2E0REdnOHNBR1ZXX0tTT2pfVWJUOUt4Ni1hUkJwcERFY3FfV3BGc3ZEeGdwb0pGU0g3U2Q1VmQ1V3lHZXhTMTFxR3RFQlZjWUxoUlc0ZkZQd1lFN2ktSURTZVVaSl9YeE52cWp2Z011WFBTanBobS1JY3kzelVrSGl1VElsajlYUVR0Yg?oc=5",
-        "pub": "2026-12-02T07:45:00+00:00",
+        "title": "¡Gol de Luke Shaw! Manchester United descuenta ante Newcastle con un gran cabezazo",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM3lmVmd3Y3NrZlI3X18wQ09GMmkzRDRKZE80ZVctZWptbkUzR3NBVzBpTDNKdll6c1NvS092TldDaGVxQlZ1YmRubjNjYWhXblA5MElicXQzSXUzcVRscVh0c25ERHRKYVVTdEdxRHBSUXc4eWRsbDNrcWlVTzBDSklVSWxtcGQ0enVnZ3piYW9zQ3h6RjNlcVhLd0lHa3RfUWRmMUlMZlV2cXlkSEZvdzZZbm1Ya3AtQUVvUmR4dEJ5bHFMVTBtakVkYjQtQXNnMUhjcm9HSXFROEt6QXJLNDlqRQ?oc=5",
+        "pub": "2026-12-02T05:56:00+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -256,6 +256,30 @@
         "title": "Las políticas migratorias de Trump acelerarán la primera caída poblacional en la historia de EE UU, según un estudio",
         "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZENyNDgyWGh2eTlDck9uZ2R0dFZSQ21JX041cmg3RFdlTnFVTl90WFF2RXlzUmtveTJGaVdHZW9iUFVZRm14NEtxc2lPUElaLUtNRmk2QTlZWXpLZ1dmaHJ2RXRxNGFtYlJtejh2ek4tbjYyZDl6cWpMZlVWbVZZUlRIVFpzbTY5V1lzNl9LaTM1NWh0TGQ5VkZvYjkzVlhNZG9LNFVnM1RmT3dDY2laMHBBM3l5QVJnSE1IeldnemwwcFgwbFpTak9TY1d2NFhOeXE3WEYwTG1LUFJnbXFKRjR1SWw5TVNPWFVjNmM5c1FVazVsOWc?oc=5",
         "pub": "2026-12-02T19:23:27+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "Cómo el ICE detuvo a miles de personas en Minnesota y muchas desaparecieron de Estados Unidos",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeUdabU1LczZRX1plcUNZQXEzeS1kbXZBZ2htNmRXMFNCQmtpQm5TaHY0WDEzSzB4TnlubkZaaHlkVXYtdkM0T3NPWkhfSHlyc1p0Z1Y0WDhvZE5mVjRseVNYbnZYNGI4MG85RDhMUnVqVE15Ui1yRFpaTFp2cFRxMno5cUxrcUpLcjMydTFoRkdsQjJqNVQ4ZGtBam5JbnJ1UDhjVGhRZEhMWHRRbWFHMEpJVDkxdFBhQ3FRd2xvSElSR3dwYWhuY3ExV1RKLVYwMmdNWEROSVrSAewBQVVfeXFMUC01UlhqLU81eUNWT0JXQVd1UHRJb0x3WUJvN0E0TTZvTldyNzdQWUFjUFBmb0xDTEZmX3ZBY1IyeE1aaTdabnNfeVdZT2RjT0YxWnR5ZkFrMlZDOEZoUExDQWx6SDZpd3lTWVVZTGdFRl9sZXRHY0NRbUJoY0o5MWdhX25ZdzlSalpPdkk4UHY0dFFSUXZfNmRhZVRjaHBnUDZ6cGMweVNVNXB1c2RSR1lSeEpHOWdweW56cmJUNnljcngwMFRXSThCYUVtdFRvQjd5b0YxdU9nVi1qY1ZTWGh5RmZRWVRCRWFCVDY?oc=5",
+        "pub": "2026-12-02T09:30:00+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "Warren Buffett, el ‘Oráculo de Omaha’, muere a los 96 años",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWW9iVWdEcTEyLXdQX2JnS3FEM3FycDVnSjh3QmprWlpNeTNXMHpFMHg4b0xfS3YtLUlaOEx4Zml2RDl5WXMxYUFmdVFEWWVVTGloRzV4NnVEdzVKay1TWnZVR2YxRlp5QXRVR2duMVRjQXVXNUVFbFJGT3NPOUpodHI5ajZ5aWxWU0hOd05ieUN6S2VFOE1JMjRZY1UwbUZrTWFRN25nS1p1ZDJPdTBIeFR0UE90UdIBtgFBVV95cUxQWW9iVWdEcTEyLXdQX2JnS3FEM3FycDVnSjh3QmprWlpNeTNXMHpFMHg4b0xfS3YtLUlaOEx4Zml2RDl5WXMxYUFmdVFEWWVVTGloRzV4NnVEdzVKay1TWnZVR2YxRlp5QXRVR2duMVRjQXVXNUVFbFJGT3NPOUpodHI5ajZ5aWxWU0hOd05ieUN6S2VFOE1JMjRZY1UwbUZrTWFRN25nS1p1ZDJPdTBIeFR0UE90UQ?oc=5",
+        "pub": "2026-12-01T23:16:53+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "¿Un éxodo conservador? Algunos republicanos consideran mudarse de Texas tras la victoria demócrata",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWpUMm1MMjVzWG9DYmx1bGpNSGdzWWU2QWlnV0liWXVpOEVPYnFFWWV1X2ZlZkk5WGd0YUNpT2RrVmpxZVA2MWhaS0dac1oySHFVYlNZaE5vMTdKcUk4WjhNT3Bnc1hTckVQVXh4cUdGN1RSNGxkOGhMWV83VjBkOHBVdzluZmZ5X2xsX1BxSmdPUnZjN3d0VkxEdktEREdMSGZPcVExRk9UZFVmT2xmVUlYQXJxaHphUlh5eUR0TGNjbWlyQ2VSeUpQRWpYZ3fSAeMBQVVfeXFMTlZnSXhPQmVSOFpia2NIZjk0MWZpSDAwdFp6S1NCUXpfbEZkWjlIcFV3SmZKWDYwQzlMY2d5VUtQdEEtQi05ektrTEtTT2owZVJSTGpUTE1zNzNnSnNrY1gyQVNwczBUeFFxUERVMkJCZmpxVG9XMWJObEVXUHNjcDhHX3dBVUsxRGpBejdIQjN3QmpnWWgwRVVxaXpUX2UyTWpQUnVoZXFUb1p5RzZGNkdfdHFXOGVmZWptNXJJeldyU0R2X3FMUG0zM1FTbWExSzktci0tTTdUX1FHVnRjX0xSbkk?oc=5",
+        "pub": "2026-12-03T09:30:00+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "Una jueza de inmigración demanda al Gobierno por despedirla por tomarse una foto con Joan Baez",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONUxvQ0F1TTVFeVBaajhZT2JkeUlVV0J3aUhXd3pHaDhIek1PRG0wcHlBbVJQOGw3aVdqek5qRFRKbWRSQXB0cExDV1VxcDBWMV9vMFJ4U1pGb3V6NVpMVDZWeVFPcjRKcGdiYWUzTDU1N3pYeDNHT3NZR3lOczltWHJTdTBzdkhhMF9oV045NlluWGNuZzJ5VVVNVi02Q2hOdDhpdVZpbTZaTDdrZ2FQS01fNUh5eVNGenU2UFkyeGZ1WHlFZnBlRDZsSkdzYnEzNEstVUVMUUdCNWREWjVtb3N0Y3IxM29MbnBrYUV30gHuAUFVX3lxTE41TG9DQXVNNUV5UFpqOFlPYmR5SVVXQndpSFd3ekdoOEh6TU9EbTBweUFtUlA4bDdpV2p6TmpEVEptZFJBcHRwTENXVXFwMFYxX28wUnhTWkZvdXo1WkxUNlZ5UU9yNEpwZ2JhZTNMNTU3elh4M0dPc1lHeU5zOW1YclN1MHN2SGEwX2hXTjk2WW5YY25nMnlVVU1WLTZDaE50OGl1VmltNlpMN2tnYVBLTV81SHl5U0Z6dTZQWTJ4ZnVYeUVmcGVENmxKR3NicTM0Sy1VRUxRR0I1ZERaNW1vc3RjcjEzb0xucGthRXc?oc=5",
+        "pub": "2026-12-02T23:37:28+00:00",
         "outlet": "El País"
        }
       ],
@@ -277,15 +301,15 @@
         "outlet": "Univision"
        },
        {
-        "title": "Maribel Guardia responde a Imelda Tuñón sobre comentario que hizo de la “juventud”: “No es suficiente”",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYkJKOFQteUJCSGgwbGNRRXVOaXBVSVY0NUFEZmxIWXBrcEZMaGluc192OGJXeTZ5X0Q1ZExNazgzdWh6cWF1N2trOTUwR0ZIdUZ0VVlvdEQ0UGFyWTY5aEhrZ2tvRzd3Y3FEWjhBVDNIdDFvUVRYcmVySjl5RGNqWlVyZHlmYTBtM3FxWGZSU2NmZXhocUM5Tl9xcnk5SnhPUkQwRzduQldDRXVrd3djSlV0eWJCU2NVWEFJWW84Rm1lOUJ0eWpTWjB5WDc2cl9KSW5J?oc=5",
-        "pub": "2026-12-02T23:16:00+00:00",
-        "outlet": "Univision"
-       },
-       {
         "title": "¿Qué famosos se esconden en ¿Quién es la Máscara? 2026? Estas son las predicciones del octavo capítulo",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUGxBQWd1V1JvUjlhaEo1bThvUmxpZW84Rkh6a1hsTUlneVYyQVppY2M3VDRJOWlKdDRrUHpwOF82RFMxT2pvbk16b1VzVzB0ZEtoaks0WnVoMG0xYXVJbWxKM0ZSbGJka203NU1aRjBaN3VNa2phaFVsNkVRVTBGVlJweG5wVmhjR3BDYjFmLVJNWnZQR1BUR2tFLU1UcTRHNUhFTGcwZXpZdzJTdW5pUlppbkY2dlNjdGxQczVXOVdBOTBtalJ1bjAzR3RLMjRo?oc=5",
         "pub": "2026-12-03T03:36:38+00:00",
+        "outlet": "Univision"
+       },
+       {
+        "title": "Maribel Guardia responde a Imelda Tuñón sobre comentario que hizo de la “juventud”: “No es suficiente”",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYkJKOFQteUJCSGgwbGNRRXVOaXBVSVY0NUFEZmxIWXBrcEZMaGluc192OGJXeTZ5X0Q1ZExNazgzdWh6cWF1N2trOTUwR0ZIdUZ0VVlvdEQ0UGFyWTY5aEhrZ2tvRzd3Y3FEWjhBVDNIdDFvUVRYcmVySjl5RGNqWlVyZHlmYTBtM3FxWGZSU2NmZXhocUM5Tl9xcnk5SnhPUkQwRzduQldDRXVrd3djSlV0eWJCU2NVWEFJWW84Rm1lOUJ0eWpTWjB5WDc2cl9KSW5J?oc=5",
+        "pub": "2026-12-02T23:16:00+00:00",
         "outlet": "Univision"
        },
        {
@@ -301,12 +325,6 @@
       "name": "Telemundo",
       "items": [
        {
-        "title": "Salvador Pineda arremete contra Diego Luna y Gael García por llamarlos pilares del cine mexicano",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTVJKWGpuaFN3YnZkR1VtVW5kYTZvMFpGT0JaaUsySE5fRzZQODNpY1NKSlpJc0hSajVMcWc4RWFVZ0dpMkJnbXhhMmtNTE4tN2F6ZzFmZWcwRm1VcUxNNl92dDl0bmtSem5xT05jZVBpWGhYT21RcVJTUVktdEhvLTM2SE90VWVBU3VHeGdRSjU3ekF1WldxLWJ6TEFHX1E2dmo4RDF0SHphQy1SamFTMDFrSG9YV0dON29IVGZJNEpGVkRESTAyeVRPQ1Z6dENXd1dRMmFwTHgzUEVYLWlZZ2pBVFloNlVOVGd2ZWllQlQwSG92dFE?oc=5",
-        "pub": "2026-12-01T08:40:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
         "title": "Cuando la fama pesa más que los aplausos: Yudy Arias analiza la salud mental de los famosos",
         "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWnY1eWdhbVEwa1hRUk81VmE3eGVfcF9lMDNPV3hsdU94S0tqWjI1bHR6VUdMUEtHTm5ZcmstYVhxaE91QTdjU3hKTGlINjc1aTFVaGxCWklBZkxTZ190UTFMWExzVzNvb21xREJXNXJzRUM4eVgyNlg3bk8td1k2dlJpQ1lrNkNnTUJCWlBNbGl1UzJBOVk3ellLZVVvOE5aZklRTk44S2c0WVBfMUZubERabWdqWTE3eWZiTXcwQ3BSaFZ2YV9aZExxUlViNnBOd1ROeEVOLWdDLWVyS2FkNFY3UXIwdGdxUG4zNXNCNGRtTlRhYkZR?oc=5",
         "pub": "2026-12-02T08:55:00+00:00",
@@ -319,15 +337,21 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Miss Venezuela, Clara Vegas, hace una importante revelación sobre Jennifer Barreto",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUHI3MV96S1VtTmhYMzlNNDVhNXd4VzVGWFFKLVFLVkJsbEhwZGlEeG5xdDdFYWFoUkhKTzdaN0pOa2dDWE9GdGhqWkczd0RDV0piQ2wzRUNuNWdRcEl6ams4ZXhDMmR5Z01rVF93SWhsbk13SFhRMmkxbFlEaFJSS3F3b1RmYXZFV1ZzbF9xRjMxdmhkS3dUV3EwNnBFdFZwcGgxdXUxUGpSWGFFeWtGUlQ2ZXB2cGctZkcxY180SlBVNVgxMXpReDQtVlhpa3RqME1yb3VjOUJXeEZ6SjBDWGtLUUpyLUZnMEpfVnpOX2F1OFU?oc=5",
-        "pub": "2026-12-01T08:55:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
         "title": "Las noticias de la mañana, miércoles 2 de diciembre de 2026",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYnlQdnZvSUthNXV0WGtuNDA4MUoteHdJTjNBOXZGbm9OSHJHUEVXTFlKcVlKRlpuSkE5QlRqeTg2RzJYemFDTzd1aDNBODkzNm0yMkIwcVJ1YTlmd3FaR0M0enVsdkNxVWxXcllqSDY3Q3JVbnpuLW54ampEMVBYZU9pcHBPM0FfcXloN0tiR0s4WW9PWjR0Ni1PMWhES3NGaXVpdXBXRmlGX2VTM0dwZE4wYkxUazd0LWFpaENWWnZrQlZhck1OelBCcw?oc=5",
         "pub": "2026-12-02T22:47:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Las noticias de la mañana, martes 1 de diciembre de 2026",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLWNQbVl2N2VOLVplWWVBOWg2ZzBCWms4a21uNjhnaktwYlVLX3ZyMFVxajZEODFGNTFvdi1idER1Sm1Nd0lBSGlNRk1DMWI3WGk5MmYxQlZiNE5MUWEwZDJUNFgwU0ptblpwSl9zWFFiYTFhQm9rTmQxcVhnM2N5dWE4aTZ0TkRKWWgxWG1OUlVYRmR4amRhbFd0SDdzdVZuNzh5TUZMWkhBVmFjV200dE9VbEhKNFZZd2p1aWRrdXU3RmEtbzhr?oc=5",
+        "pub": "2026-12-01T21:41:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Aseguran que el hijo de Britney Spears sería su próximo mánager",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVlF3MjVNQkpZdU0yVy15T25DTnpodVRweEh5WmVxZG5FUlVTZUM5M3hwMmg5VllxcXRwN2Z4NjJGU1k5c0V5QUpWLVlCNWxrMHlsVEpDczBlMmthYXc2Q1JseU1EQU1EZVVhR1puWlBuMzhuaTZzazVrZlUtcjhiQWJnU0RBX0pmQTZqR19GRVNveTNFcVJEcXBmNGp6NVZaN1dOSHlKY21rSmtiaEYwQjJEaWxkeVI2OGtiY29rSVZKUnhkNkt1TFMtNWdLRk51UDVWZ21ITnF0MTU1?oc=5",
+        "pub": "2026-12-02T08:45:00+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -339,15 +363,33 @@
       "name": "El País",
       "items": [
        {
-        "title": "Las políticas migratorias de Trump acelerarán la primera caída poblacional en la historia de EE UU, según un estudio",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZENyNDgyWGh2eTlDck9uZ2R0dFZSQ21JX041cmg3RFdlTnFVTl90WFF2RXlzUmtveTJGaVdHZW9iUFVZRm14NEtxc2lPUElaLUtNRmk2QTlZWXpLZ1dmaHJ2RXRxNGFtYlJtejh2ek4tbjYyZDl6cWpMZlVWbVZZUlRIVFpzbTY5V1lzNl9LaTM1NWh0TGQ5VkZvYjkzVlhNZG9LNFVnM1RmT3dDY2laMHBBM3l5QVJnSE1IeldnemwwcFgwbFpTak9TY1d2NFhOeXE3WEYwTG1LUFJnbXFKRjR1SWw5TVNPWFVjNmM5c1FVazVsOWc?oc=5",
-        "pub": "2026-12-02T19:23:27+00:00",
+        "title": "La economía de Brasil pierde fuerza y cae por primera vez en cinco años",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa095SDRVSUdvTWFSUjJ5R2s1ZkFkSV81bDh6RGpTVGRpNHdYVEEzTGgwYURyWURlWkpZTEhYZFdnWTJTa3JZcWdPYXgyZkgxbndmeWZrUnJZaGxWM2REcE0xV3RTTzh2NzJqZnE3TWdEeHRLS05kZElwVExEN3dqZlN2emZWeC1zOGlnV0ZPdmNZZzJCenJXZWRLRzktcVI1MTI1OHFucUxEaXRBQ3BnNEtWT1_SAcgBQVVfeXFMTmJJd0FSb1k2TEc0SVZLZktSOFU2ckg4bHRsVGo2MEwyZW5MOGduSVlYWEdIOW4tWE9kcnR5cXMxd1FGbGZKdXhpRzVSVkVUTHJRTGRiUFN6V1JtYVNHVXQzYUxCenY1UXUtNUhrQ2Npai1wX3lvNmdrdW5vbGFGaWVIUjlUWGp3ajV6WU9sZjBBSVMwQ0hnNzZRWVVjbVk5MUN3TFJ0ckpfWVhrT0dDYVZ0NUllNE1rUW1pc2pXdU5fMDF4SU43T0o?oc=5",
+        "pub": "2026-12-02T18:36:25+00:00",
         "outlet": "El País"
        },
        {
-        "title": "Warren Buffett, el ‘Oráculo de Omaha’, muere a los 96 años",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWW9iVWdEcTEyLXdQX2JnS3FEM3FycDVnSjh3QmprWlpNeTNXMHpFMHg4b0xfS3YtLUlaOEx4Zml2RDl5WXMxYUFmdVFEWWVVTGloRzV4NnVEdzVKay1TWnZVR2YxRlp5QXRVR2duMVRjQXVXNUVFbFJGT3NPOUpodHI5ajZ5aWxWU0hOd05ieUN6S2VFOE1JMjRZY1UwbUZrTWFRN25nS1p1ZDJPdTBIeFR0UE90UdIBtgFBVV95cUxQWW9iVWdEcTEyLXdQX2JnS3FEM3FycDVnSjh3QmprWlpNeTNXMHpFMHg4b0xfS3YtLUlaOEx4Zml2RDl5WXMxYUFmdVFEWWVVTGloRzV4NnVEdzVKay1TWnZVR2YxRlp5QXRVR2duMVRjQXVXNUVFbFJGT3NPOUpodHI5ajZ5aWxWU0hOd05ieUN6S2VFOE1JMjRZY1UwbUZrTWFRN25nS1p1ZDJPdTBIeFR0UE90UQ?oc=5",
-        "pub": "2026-12-01T23:16:53+00:00",
+        "title": "‘Regla número 1: Nunca pierdas dinero’: 15 aforismos de Warren Buffett sobre negocios, inversiones y vida",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV3BVQlJwVWdFLUk2Q18teEtVc3Z6Z01YZ0VjLW5JSVNSdHBMMVVDQ0FTVm5FUGFrNWRGbDJrM1B3aXRoRDdCaXBReGhSa054cWYtalVDb0U5VGhXTTcxSnVNQ21LOTlsaXZZMFVYTTJxYUxsWlNIRFBISlNhWm9jazloS09OV0s5empQNURjRFJLNmJLQ09qdlJ5MlZXWlZLRl91Uk9tZVh0N19yUDlOcEg4bmc0X2xXY2xWbmJ5ZXZrNlJ6WVlUTFRVNVd1YktSYmVENWw1ZnhRSmRY0gHwAUFVX3lxTE03NDlXT2Iwei1laDdJQnE4eWdzMFRnNUNrSlVRVl9qSHg3Yjh6bEV1TE44akJXQ0Y4Skd4ZHhPSk5JVXF2dmhfa0xoOFhVMWozRXIwc1VlNzJuelliaHNEbTNaeTRHeWlnM2pGckxVbmQ0LW1WVUdLS3dpaGk4VDRwOFpzM1JJUGM3enlCNHlEMktnVEZxM0ltZEZqek5MWm5FZnlwVTJRM1VmWGVGckkwUkpuQ3R6Sm43ZWo4dU54X09pTWZlWTlIV242cGRYZDY5SjJaS183OGZOWnQteFFEN1l2YnMwLXBYS09LcTdPcw?oc=5",
+        "pub": "2026-12-02T08:56:15+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "La mutación del empleo en tiempos de la IA: 16 millones menos de puestos de oficina y 30 millones más en sanidad y construcción",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNXBvT1lWXzNubzgzQVY3T08zTl95eERhVkRabjBoRXQzSVJVVUJ4REQ0bWFiekgyU2NwSmhMTlRFb1ZLQkt1NEtjWUUwWnc2ZDl5M2lTN3ZnV09rMkhGZFN5OEI2STItWjN2U0tET200VUk0SW5sVWVWTXA4b0pqVTNadTBLVjhkZHlfa1FUS2VNMURGc04tWFhlaTV5MlpJeFIyTEl2WVNzeVlWWklFT3REa0htRTgzdFg0MGwyRXdUaW9SZjM5dWhTVEZnSzRtaENPMFBhWlVlOUtJa2Jaa1Q3UlBoQ1M1d2s3cVJrd3JaU291YTZqT3RDazZaa03SAZMCQVVfeXFMTjhRN3pjTE1xXzFWdF9kbHRhdmFiT1doTXQ5Z1ZacUJFTHBWR19uRVE1MUhvdG1SMjd6MGRRRDl4MmpvcTZHcld4dTk0SVc2V0hKeXIyN29PbDdDcUJwZ0t5ZzU3ZkQyMHdGTmxyTWRZaDBiaWdtRlpRcVpfTWFrZkc5djhlSGhtT1JtcWM1RHVNcmZ5QVduV3dFRWEtSWtqd2lKUXB0My1OdFRnUTFsNEVMeGVnRTdES1lGWDVxN2czZVNYdjJsNUxlQlA5eURQY1RmNk9nS0VhZkhUR1RUS3daTlZyRGhBN1RsR0pLaC1NMXNTVHhYSmtWUVRvT2wyTUJNcmlwYWE4Y0x3SXdwTGx6cU0?oc=5",
+        "pub": "2026-12-02T23:01:00+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "La deuda de México trepa hasta un nuevo récord y agrega estrechez a las cuentas públicas",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb1ZYV0Rqckd6RlZ1Mm43T2tsMU15RWloTnpab2FtaTZ2UmVKakp1ZGRqV3FlY3o4ckZJN0VKUTkxQUZRalZhdUI5T0RFeVNWd1Z2eGJsR3dfM3hqVnhQbUFQR2hLc3NGaVVETnJMNG9lamFEQ3g3ZVFjMUhIaHB3V0NjNUhjSFJqcnhQcjlKeE45LUN6OVU4dVBQQWRNR1hnNERENktuekduMHppT0FtQ3FrNlZkcWUxQzZhVnRPdkNCMURCRkE3aVNR0gHeAUFVX3lxTFA3Tmo0YnNsa2dxMmNMaFJYd2tSeG9QMzVSRmY3ZVBRQnhkVXVYQTBNbG04RVFUMnFOU0NaUFhuUk03VHRRcVo3R0p5SUJ5TjAtX2pTOEpleFQ4emhqc0lQWV9HNjVhYUt5MnM5b0Q4VkhQNXpySHFUczlqZnlCUGotdWw0Yzk4V1BPSFNRV1oyX19wQlNQb2x1XzFfMERtMEZmRk95bjk3VmI3ZktXa1pwTmFDdnUycGhWLXZSN3N3VElGQzJyR2w3enlzclAwdHctaHdSRzNpSTJBdU9CZw?oc=5",
+        "pub": "2026-12-02T09:30:00+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "Delcy Rodríguez anuncia indultos en Venezuela",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcVFyQnhpc3o3dlRGQ0xtUjB0Y1FPcmVwcnNBZldUVXZ2TFFjOWN6d1NNVkRTdE5ZWGlpSUI4X2RseVRJWEFjWGNsUHV2Z0tlbGxIbmx0TUhMNWJLaFNCUDJfcjFxa1hKNm5IU1FONmUwTDlJYXVBaUZlZEFab2hEUTB5QUlKOTlKc2xuM2YyWllZZ9IBpgFBVV95cUxPSVFMRDhuU0hkeGZqT3h5eUc4TWQyYzc2bFBBU0hwcnRkaGIxZWtZZFA0XzVRcW5LRHlJamxLY25XOTVZcDJ5VG1RZk1RMDFtbGF0WE9SRktZNGRDRXlnR1RiZ1FodEx2aHlTVGZLc1ZiemU5eUV1eG45M2JNWS1ZMTZuNDVlMFc5a3BXSUc2RVQwMl9ndGlQX0k1elFqcXdtNGotcTRn?oc=5",
+        "pub": "2026-12-01T21:00:12+00:00",
         "outlet": "El País"
        }
       ],
@@ -399,12 +441,6 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Tu dinero cuenta: ¿Quiénes podrán recibir hasta $1,000 del Gobierno para sus cuentas de jubilación?",
-        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQbDMzclpjOHk4RkdvbUVSN0tDbjBrQmp5TEZqeUJrVEtjb0VHMHdmNkxMRzQ0R1FmZl9NWGh5aDlEeXRITzV0YzJjX2NBZF80VlpaLU9ON2dESjhNYlB4Z1FhWXBTUmE3ZHdpMlF4U2NQVGZNOV9oNmY0U1NXckxxYWtfWFV0LThxRUdneENYSjcxUDRDQk1vQ0ZqZU9GSlNGM3hGYVhNdkxuMlp3N2EtZ0pyT1ZiNjEyNktHS1dCZHR0U1BLb1VlSTN2ZmxiYmxVNWp6bW5jVW40eW1YREN6TkVWVlhTUkpSVUh3U2oyQnBMbUdlOFZWcV82ZlZnLVdSUXNZay1pcndvQXg2WVpkSTgyOHpPSDQ?oc=5",
-        "pub": "2026-12-01T09:46:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
         "title": "Identifica los gastos que están acabando con tu dinero",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQU00bE5EZnpXVjA4Z3RHdUtJYkpyOENpNkxQU2lSWlM5Zll6dFNMcjB0TmE4ZzFEdGw5dFctUnZqcGxfWGVJMGl2V3lvVVBKakRXMjFDdGZMQW5nbW1ESnZwVGNreklMV0hSSGY0eEwwNkZLY2xLd28yeXBjVHZRbkRyQ2pDbDYzbUY4R08weEx0cENBeEZfOHNjYnhRSGpZaEZyeENQVUw4bzd0bTJGbkY5cmY1QmZzZmUtbnJFR3JJZU1jSHhqajdFOXJoUQ?oc=5",
         "pub": "2026-12-01T11:06:00+00:00",
@@ -420,6 +456,12 @@
         "title": "Respiro para los conductores: la gasolina baja a $3.45 por primera vez desde el inicio de la guerra",
         "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYTN0Wnhhd0pyZmlnVGFyVnZmeEhuVzV5UFc2VDdYN0pKaTRCSUx6NzFEWXcxS0xxWk40MUxLR05PazExeG5vLXIycS1TdWlQdGlRclY2T3BlVnBKdGZGT3NtaFcyT20tdGYxWVBndjRFTGJqbXpnanBhREdZUXpmWjN5a2tfNGFJRHpVZmpxaGJzOEJFOHpkdGFCVEZRWV9Xb0F4ZGhuWGUtZzBha2FlNndDVU9sdElVM0IxZ3dvRkdtaDVvYkY0d2lRQkxnUnFaNmhyajlkZ3NUM1R6bmhzQzB3eFJtTFhHdElPT1JWWlVIcFBXSl81NkJ3aFlReWhaY0YxdEt4UmFyREk?oc=5",
         "pub": "2026-12-02T05:38:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Un hombre mata a su hija, a su hijastro y a un policía antes de ser abatido en Nueva Jersey",
+        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNLVpsNTNld3RfX0xqaUlzXzhZSmpGc2xoZHc0RWlFazFzNURSa0FiWGdsR3RzMFZBY2ZiS0dKck1CZGpuMTVaSG41R3VHb2htbFJIdHZNLUxueXVGU18yTUpkdTBoMU5NSW5pZF9YaS1ILVZ0Vm9TdHRlNDRYVTdHRFREZG9TQ2xIRXNGVkQ5U2dVNV94aWlkZFQtN0JudVZjNEZVbTRjUmFIRVRHdGpNblhOWEo1ZDRCNnI1V1dRYUVDZGVtWHlBVVBrV1QzRWN3OUFocXdUR0VJSDVZbEMtbjVKbXBDb2VaSWttN2dmLXJ3RXVhakRoczhXdWtLbURPZTZ6RmdjWml5OUJjRS1ubE5PcVo3eHRrZXh0cHEzYw?oc=5",
+        "pub": "2026-12-02T05:26:00+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -455,15 +497,15 @@
         "outlet": "Fox News"
        },
        {
-        "title": "Measles cases surge across US as 12 deaths reported",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdGJ6ZnhvOGlucU5JaTJjWWJnbXNDd2FBZ3JEcFdUUjJQMjljakFMaDk1Y3BqTERxMnV0czVDdFM0bnMtT19KU1NmTm51SE94YzJPYURB?oc=5",
-        "pub": "2026-12-02T17:05:35+00:00",
-        "outlet": "Fox News"
-       },
-       {
         "title": "Jensen Huang's Senate responses aren't going to 'cut it,' lawmakers say",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Wd0FxWjdhOXBoTmt4SU5pcEV5aVFJR0tpNmJKeWdoRlc1SWxlMXpmUzlacF82aEtFLXlfc2t4ZTZZRl9OSkQ1d24xTUJManU3ZjMtUjF3?oc=5",
         "pub": "2026-12-03T01:17:16+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Measles cases surge across US as 12 deaths reported",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdGJ6ZnhvOGlucU5JaTJjWWJnbXNDd2FBZ3JEcFdUUjJQMjljakFMaDk1Y3BqTERxMnV0czVDdFM0bnMtT19KU1NmTm51SE94YzJPYURB?oc=5",
+        "pub": "2026-12-02T17:05:35+00:00",
         "outlet": "Fox News"
        }
       ],
@@ -475,27 +517,27 @@
       "name": "Fox News",
       "items": [
        {
-        "title": "NFL Thanksgiving ratings illustrate yet again Americans reject streaming sports",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUXd3TjdLUWZFdGYyMUVvQlVRMXFldHZuSWUtXzR3Yk5ROXEwWGFLei1rMDNCU0xDZzIzZnRwVmNyYUJkWF9fVk5pS0hfMXRlRVlYT2hEOGJvQy0xSmN6a2FqOHNrTXhCQktvYTlQSlg4QVlZdUZXZUt2RFFQMFhmdmV5c2RpdDUzZDRnVUd1RGMyRnZwRXJ6SmY5MXpLWFVGaVRGTTVTN0VBeDVW?oc=5",
-        "pub": "2026-12-02T20:08:17+00:00",
-        "outlet": "Fox News"
-       },
-       {
         "title": "Washington Dem AG’s office defends handling of girls sports law after top Democrats fought its passage",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSU4wQ0w4Y3BoM2tqN0VGenhyWVQxY3dLR09ucnI1WWVoZ2VteS15WE9Kc2ZlSU04QWE5T0FieUdOOHkwMnBxVHBBLUpjOE0yRFNxMklTUUswczNDankxRllwVEU5SjlkczFoSEFGUzFIU3o3UEFOYUVTSkQ0WXJ0bmFhaUdBQ2RtVFBYR1lJM0lLaVl4bVJQSU5UNHdVSHZkS2ZLYldYV0E2WjVwSzFtTWNNMFRCVV9iVUpwa1hQUzh5TjVu?oc=5",
         "pub": "2026-12-02T12:19:21+00:00",
         "outlet": "Fox News"
        },
        {
-        "title": "Washington Democrats push kids to skip school over bogus girls' sports genital exam claim | Matt Calkins",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdENjc1Q2OVN6YktkUVVKVGhYRXJSWGtFaEk5cld1eWx5cDBMNUZmOXY5dEFYSWd4T2ZuZE9MWDk2SkxWaC1hQVoyWFdkajFGVnBRc2F2LVNvUF9ISjlGSVFhNGR6Q200UndEYTN5cUlDVUtNLUVXWnhVMjJiUTlxLUFyTUxsb0tzT3d4UmxpZVZzWjVsN0xKTHg1dk5qUmNXd0JxQmpBWnpVUElKczNDNEx6QzFCZHpFS0NQQ1lQT3ZMVE5GYXZyd2hPcVE?oc=5",
-        "pub": "2026-12-02T11:47:04+00:00",
+        "title": "NFL Thanksgiving ratings illustrate yet again Americans reject streaming sports",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUXd3TjdLUWZFdGYyMUVvQlVRMXFldHZuSWUtXzR3Yk5ROXEwWGFLei1rMDNCU0xDZzIzZnRwVmNyYUJkWF9fVk5pS0hfMXRlRVlYT2hEOGJvQy0xSmN6a2FqOHNrTXhCQktvYTlQSlg4QVlZdUZXZUt2RFFQMFhmdmV5c2RpdDUzZDRnVUd1RGMyRnZwRXJ6SmY5MXpLWFVGaVRGTTVTN0VBeDVW?oc=5",
+        "pub": "2026-12-02T20:08:17+00:00",
         "outlet": "Fox News"
        },
        {
         "title": "Biden-appointed judge tosses lawsuit to protect girls' sports in Maine as states continue Title IX resistance",
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdE1tMGxCSUZ1NmdvUU9YeWxJR3I0UTZlU1hYVjk3c1dDTUotcTFXd3k0OFY2ZUJmdzJFdFBOSXRwVEVjaGduSWRXY1haMlZzblJDZmNNRlNaU3RWb256ZUtiR19zSURWSHphVGs0eDNteHQtS0R0TjVBTHBrX3N6SzNyWEJWWklnSTdMX2wxUC1LOVlWNFpfWllqZzYtTW5ySkQ1M2FGajhtRkZ4dGtrS1Y0TGFWOWhjcnozUlZubDVnQmctQ3JTY2h5T3pzSkZSd1Rvbw?oc=5",
         "pub": "2026-12-03T00:05:06+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Washington Democrats push kids to skip school over bogus girls' sports genital exam claim | Matt Calkins",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdENjc1Q2OVN6YktkUVVKVGhYRXJSWGtFaEk5cld1eWx5cDBMNUZmOXY5dEFYSWd4T2ZuZE9MWDk2SkxWaC1hQVoyWFdkajFGVnBRc2F2LVNvUF9ISjlGSVFhNGR6Q200UndEYTN5cUlDVUtNLUVXWnhVMjJiUTlxLUFyTUxsb0tzT3d4UmxpZVZzWjVsN0xKTHg1dk5qUmNXd0JxQmpBWnpVUElKczNDNEx6QzFCZHpFS0NQQ1lQT3ZMVE5GYXZyd2hPcVE?oc=5",
+        "pub": "2026-12-02T11:47:04+00:00",
         "outlet": "Fox News"
        },
        {
@@ -557,9 +599,9 @@
         "outlet": "Fox News"
        },
        {
-        "title": "Where Warren Buffett's $157B fortune goes next — and the strict rule his three kids must follow",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPelc5NFBBOFd5Mlc3bDAxX1c3NEtvRGdWdGVtM2xmQjlyYXlUYllTblZIVGR5YlNuTEdybTZMbks3enljcV8td0dELXV1S0JfbTd3X21Zc2tSTUZmVXU1bVllYnVVUGtuRzdTeVJNZ1J5eTNEQUZVdVNOZldCMlZLbFU3Q1dSMmd1MUUtTGxqUXJMM01wZDZZYlp2SXE1d3VuRjhyMHVJTkx6alV4QzRKMnVXTVBwU1FjTWhEdmd3N2pwVzFZcnRV0gHMAUFVX3lxTE5qem1MMjNGZ2dPTkF1NEdkMzBDVHowV3ZZY0lGTFozWGk1T2p5NWdCTVFqRWlKR0hMWGR0d1RkVkk4eHV4UzVZZ1pNWVJ6TGMtWF9TLUJ1U2c5bmpiNW1xZkVpRGZic011Y3NEejZVV19JZ29jX3JBTVROeTRGU1VDS1VDZlJpZ0NheE1SWmJxQWstSlhIbThaNEhveUNkd2k3LTgydmU1ZkZIUkk3Y19jU2h6dDRjRFBnZlBwY05uV1ZVNGVGWnNMY1YxSQ?oc=5",
-        "pub": "2026-12-02T13:16:00+00:00",
+        "title": "The advice Warren Buffett left shareholders in his final letter",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc216dXl4b3pGNGkyY2tkU01YNjRuVUdGX0xfcERFa0loMkZjWTlqOEJWREJDRi1qd1p2WWpjWkZTTW5HaGZWU29IOEdLYkNYSzl2YTZmdlhpZ0I4MWVOZ2hGZHpNb3FqN1NhUTRGSmE0UVk1eXhqYmdMb2xmdjlOVmQtZW1LdmEwZ09aS29Tck03MzM3Vjk00gGcAUFVX3lxTE1sSXZ5WXVrY291VS1DUTZqbDUwOUNnTEVKTWFKdW1yXzE4M0hud05qdzdMVy1yVEoyY2F1bGN3ZWxjVVRqYXVwdzBvME5uUm15TGxTVXB6UkxaSTJOQ2VFaVRPQ1JGaTBBTUdxREd4RmxYSGJiR01scXNBakNqZ1V4YmZ0TnFSNnBRcEZSWHVHbUMzaDFYVExYdTJwdg?oc=5",
+        "pub": "2026-12-02T19:18:00+00:00",
         "outlet": "Fox News"
        },
        {
@@ -569,15 +611,15 @@
         "outlet": "Fox News"
        },
        {
-        "title": "'Dominoes are falling for the Iranian regime' as Operation Economic Outcast hits 100-day mark, Treasury says",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUlNndDFCTnNMNGhjcEtUTkxQc2plTi1EN2h6MnhTYi14bWRuTHpKeXFqdnJ1a0R4WWo2M1JmLUdRTzFYVGwwR0FOelFqcWhrMElOMVBua3J5TjZjcUV3ZFRpVF9wX1J3X1AxakhHLWFZd3BtQnE0UVVfZ0NacTVTLXRMbEpIeUxQaFhzZF9RT0dfX05BWGFGUzVIUXRCdUFoTElvdTdPUEh2RG5UWDNhWEcyMXUzOHV6VUJLSUVXYnd6ZGhz0gHKAUFVX3lxTFBxQkdNRU91ZVBjNnI5NWpTc1k0dUpyWWY3LThvcDNYNkhUZ2lydklaajZ1dXpmU3gyVzhZcFJuM1VNaEJIelo5U0w3NGF1TE44NlJLS0g1X1lGRTQ1Vmt6dFRJT0ZCRHUxSVVYYXNJeUR4cXpNcHI3RGRRZ2lJQTRZOXlnYWNvWFVVRFFVUnZ2VURLbUpMX25ZODhaRUlMdWZrS1p1MnRRZmpTRWtpQW43b1ZHenctd2tyaFYxR3MyRFp5TGxDTDMtSHc?oc=5",
-        "pub": "2026-12-02T18:08:00+00:00",
+        "title": "Where Warren Buffett's $157B fortune goes next — and the strict rule his three kids must follow",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPelc5NFBBOFd5Mlc3bDAxX1c3NEtvRGdWdGVtM2xmQjlyYXlUYllTblZIVGR5YlNuTEdybTZMbks3enljcV8td0dELXV1S0JfbTd3X21Zc2tSTUZmVXU1bVllYnVVUGtuRzdTeVJNZ1J5eTNEQUZVdVNOZldCMlZLbFU3Q1dSMmd1MUUtTGxqUXJMM01wZDZZYlp2SXE1d3VuRjhyMHVJTkx6alV4QzRKMnVXTVBwU1FjTWhEdmd3N2pwVzFZcnRV0gHMAUFVX3lxTE5qem1MMjNGZ2dPTkF1NEdkMzBDVHowV3ZZY0lGTFozWGk1T2p5NWdCTVFqRWlKR0hMWGR0d1RkVkk4eHV4UzVZZ1pNWVJ6TGMtWF9TLUJ1U2c5bmpiNW1xZkVpRGZic011Y3NEejZVV19JZ29jX3JBTVROeTRGU1VDS1VDZlJpZ0NheE1SWmJxQWstSlhIbThaNEhveUNkd2k3LTgydmU1ZkZIUkk3Y19jU2h6dDRjRFBnZlBwY05uV1ZVNGVGWnNMY1YxSQ?oc=5",
+        "pub": "2026-12-02T13:16:00+00:00",
         "outlet": "Fox News"
        },
        {
-        "title": "FAA bars Delta, JetBlue and Breeze Airbus A220 jets from taking off in freezing fog over engine stall risk",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdG1LblRhZW1QRlk1c0VIY20ydmoyREMzNk9Sd0RnSTNSbURTaklVMDl3d055Mmt0cXhDdjFWb0cza1VVOGY1Zng2WUVMS2JleWs4bDhORGd1VTRZWTNjMUhpSTNkOTBCZDFEOHhBZ0tLMklyX0lpd3l1VVhGbVVOT2JCVzRYdVFmT3I0TVBzdjlvN2FLQUs2NWhzVEJkbmVTaVJBUmlTTE1xZXp6dEdCallqMjh1SDFpNmJoUUNlbUY3TUJR0gHKAUFVX3lxTE5Uazlza0JzdHNyd01MNzhvMGV5Q29oeVpNcGxuUEQ3TkJJbWRoQjhVZjU0UlFXdnpYS3B2NmdpMkJmakhqVTlURzJqMW5CRmRBOWtXTkZoUVR6TkdBMUFRZndhc2FIYnNtUXBDakVWdkM0Ny1DS2JuLUtqc21za3gyQmZ2TGVtM3RWSzlxclBUN3ZScHRwdm9qenJJSDZ5aC1ja2pqUG5tX1pxZUsybGhHSmRhNlFFak9oNHYtWE8teUoxWEh1NkRMV3c?oc=5",
-        "pub": "2026-12-02T20:44:01+00:00",
+        "title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWRDX1JNMmRuLW5fckc3eWtOZWdJVk5XOVloaE12ZXI1MUJ4eFFLNFo3UUxoazMxU0h0QkxDdFZQWlkzTFNRWWRYV19lUzl0aXh6VXFyQVFtRndIMm5wZXJTX2EyLXladklqdjVBcGxYLVR1LTQtR0NRNG1EYnBmSWcxZXJ2LUc1TTNMTUpBMHJid2hTdDcyZ3ROTFPSAaIBQVVfeXFMTURXQnNOTTZVYUVDOUZJTUlmd1Eta1RLWkNHdHktZDdoa1dTN25tTVlHeFhEZW1NZEtCcmdqa3N0VzV0b2xsSU5PbWd1ekNCOUNmZ2tpV2JZZjNiUENGYUJ2RG1hSHR1YnE0cWpyUWxkV2xrYW5vRERCLVZ6c3dpNFFEelIwa3VVeEptRWlmUEpZT19DbHdpLUdWczV3WUprRmhn?oc=5",
+        "pub": "2026-12-02T21:41:00+00:00",
         "outlet": "Fox News"
        }
       ],
