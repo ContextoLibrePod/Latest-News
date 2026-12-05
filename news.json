@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:30:39.048795+00:00",
+ "updated": "2026-12-05T19:36:42.170265+00:00",
  "categories": [
   {
    "id": "top",
@@ -42,6 +42,13 @@
         "outlet": "El País"
        },
        {
+        "title": "Un Comité Federal del PSOE de tregua",
+        "link": "https://elpais.com/videos/2026-12-05/un-comite-federal-del-psoe-de-tregua.html",
+        "pub": "2026-12-05T19:21:02+00:00",
+        "desc": "El partido ha aprobado por unanimidad la gestora que estará dirigida por Francina Armengol hasta la elección del relevo de Sánchez",
+        "outlet": "El País"
+       },
+       {
         "title": "Ione Belarra, la líder de Podemos fiel a Irene Montero",
         "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
         "pub": "2026-12-05T04:30:01+00:00",
@@ -53,13 +60,6 @@
         "link": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
         "pub": "2026-12-05T04:30:01+00:00",
         "desc": "El bloque de la derecha propone reducir los desembolsos del sector público, pero los expertos ven imposible una reducción ambiciosa sin tocar pensiones o sanidad",
-        "outlet": "El País"
-       },
-       {
-        "title": "El avance de Vox en España apuntala la normalización de Le Pen y la ultraderecha europea",
-        "link": "https://elpais.com/internacional/2026-12-05/el-avance-de-vox-en-espana-apuntala-la-normalizacion-de-le-pen-y-la-ultraderecha-europea.html",
-        "pub": "2026-12-05T17:48:27+00:00",
-        "desc": "El Reagrupamiento Nacional, animado por el crecimiento de sus socios europeos, prepara ya su asalto a la normativa de la UE",
         "outlet": "El País"
        }
       ],
@@ -105,9 +105,9 @@
       "name": "Telemundo",
       "items": [
        {
-        "title": "El Ejército planea ejecutar a Nidal Hasan este sábado mientras la corte analiza un último recurso legal para tratar de evitarla",
+        "title": "El Ejército planea ejecutar a Nidal Hasan este sábado luego de que su defensa agotara los recursos legales para frenarla",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZWdzakZfRVoyT1k1ZWxLdkx3cDAtN0h3WF81TGowc1JiYlF5Y3RSVl92T3kyeERMWXJVR1R1N1VEYWUwdDAyRUplM0piZExaNlNObi1jQ1Jqd1hpNXdBM2RIZUMyclVnN241YW5VLTMzRE1jRWxsRVU4V1RuSEFpRkhYX29oclcwUDh2cGJDbFY1QUJJQVFVWWh3d0Q4WWJJOXJneXFDZkg0bU5JVTlGYUlsRDMzd3JFajVzMTA1YWoyWEEtN3NRaHBtVVlsTFdRT1kzUk1n?oc=5",
-        "pub": "2026-12-05T13:42:39+00:00",
+        "pub": "2026-12-05T14:26:04+00:00",
         "outlet": "Telemundo"
        },
        {
@@ -203,9 +203,9 @@
         "outlet": "Univision"
        },
        {
-        "title": "¿Sin avances? Sebastián Rulli opina del pleito legal con Cecilia Galliano por su hijo",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON3IxbmhFSHMyX0xaMEdCV3JMSDhTeThfUjZTZkdob29BVTNfbGlfZ3VyUFVhR0JfMzkwUzItbUh6NWozWjZ6SGFBSEN5Sm5BX2JkZC15VzBJS09raWQta0FuN082aFpJSHlYWkRVdVpoWGtsV1lNUi02RFg1amVuTDVxWFA2cm1mLVJBaFA4Q3VhcXdjeC1oa3ZURDlvRlRSSVpERkpQLUMtdW9GWHc0OGMzOXY1c3QySk9RYW9TNUpKVDg0MjhjU2VFMWVGcEFfdTNmVlk5VGE?oc=5",
-        "pub": "2026-12-04T21:34:00+00:00",
+        "title": "Pareja de Yahir rompe el silencio ante la polémica con su hijo Tristán: \"Nunca lo ha hecho a un lado\"",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCN0NOYS0xMEdjX0JpZUJ0aGZheDJKQjhHQjVoaVNTM3NhZEttNVNpX2VnRDNiT09fcjZtdzYzbG9JZkRXWjluQnU3US1pX19aNGJVMFVqNkl1aE9wNUFBRDJ3ZWtQcEFqSVRqYXpuUUxKRk1QNUdz?oc=5",
+        "pub": "2026-12-05T18:41:30+00:00",
         "outlet": "Univision"
        }
       ],
@@ -239,9 +239,9 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Sorpresiva victoria del Mainz 05 sobre Leipzig y coquetea con puestos de Europa",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQV9IUTJXcDRqRTR2eHM5b1dPNXduTXZPVzI1RDZCVHRfWUJ6MzNLN1FnR0x0TTFURTdqVGJvSFpfQmRaaFROdEpRR0t4U09yWkxWZGg3eE0waFpmRGxqWXN6aTV1WmEwdExRLWpaUlhwWkpsOVNMN19NNWVMLWpTUUhibmN2RGxmaFNueTVyTVlRRkVKTXNoVEpZcXYydGpGWHBjSWRMRFQ2RTRvOV9RUHRHNnVvNFE4aUdZSWl0bEVhWWJDcmV2UW5VcWlCRHFCTUxSTDRxTHVEa1ZH?oc=5",
-        "pub": "2026-12-05T17:13:43+00:00",
+        "title": "El Hull City da la sorpresa y derrota al Bournemouth en su fortaleza",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeEdBc3pBM212dF9WR1hrRDlsaG1wa3BvN0NxSFhrSDl0Z1ZSOHhfVmNfMUV2X3lpOU1PZ2JhcEQybXVBanhFNWZubHNHM21BRkQ3TW0xRHh1VTQwdzg1bWlFMk1JLTIzUVJGYUptdzhabkl6R3VjWnNJbnVtS01jVmd4QVVYV0hRaUVBZ1I1cjVWZW9sUWRHUE1rODU4OGdaWjJPcHdaRVlpemo4aXBaWW83ejZUWG1uYjJRZDBsX3ViZF91WFV2bHBSWmRmZ0lSN2kwYXM3bHZFX0d5OTFESTcyalFDTGFWcWpnX3d3UWM?oc=5",
+        "pub": "2026-12-05T18:29:19+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -301,6 +301,12 @@
         "outlet": "Univision"
        },
        {
+        "title": "Pareja de Yahir rompe el silencio ante la polémica con su hijo Tristán: \"Nunca lo ha hecho a un lado\"",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCN0NOYS0xMEdjX0JpZUJ0aGZheDJKQjhHQjVoaVNTM3NhZEttNVNpX2VnRDNiT09fcjZtdzYzbG9JZkRXWjluQnU3US1pX19aNGJVMFVqNkl1aE9wNUFBRDJ3ZWtQcEFqSVRqYXpuUUxKRk1QNUdz?oc=5",
+        "pub": "2026-12-05T18:41:30+00:00",
+        "outlet": "Univision"
+       },
+       {
         "title": "Bis La Medium se casa en boda íntima: así lucieron los novios",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBubHlQNFhVY1hwRlZ1SEhBVGxfdFY5UkVQclNsOE5lSHJfRmNhU2JGMXc4RFBLRjhMRnVmMl9ZT1NtNzkwUmhGWTJqREhleTVTWHJrSWJUcGJyMG1faTAyS1FUemdYcktpTk9MYVZaUXplV00?oc=5",
         "pub": "2026-12-05T16:13:18+00:00",
@@ -310,12 +316,6 @@
         "title": "LG2026 - Página 16",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rR3h4dVBXYlpYR0F3S0Q0SVNfVE1rdVloZzFfMG83MW04WDlyYWhFb1Jkb1lNbHRsbzRhTHo2Q0dPNE9GNmk5a0tRT3E4RFdlbTJIUTY1ckF3UQ?oc=5",
         "pub": "2026-12-05T16:14:55+00:00",
-        "outlet": "Univision"
-       },
-       {
-        "title": "Desiguales - Página 97",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOcUszMWI2UEtLUFhmYUNwZ0I3OXRjR3hvQnFZSjlYMEJIczlFR3BPMnhxRnBhMHo4a3EzTkRiSkVheU9HMUhPcGtqYkRIWEUzWk1JMW01OE1pRHBxclVz?oc=5",
-        "pub": "2026-12-05T00:12:26+00:00",
         "outlet": "Univision"
        }
       ],
@@ -399,6 +399,12 @@
       "name": "Univision",
       "items": [
        {
+        "title": "Le confiesa que solo lo USÓ para sacarle dinero",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN2ZOMmM4TVBHYTdnTnB5dG1wZ1hhc1RIZWpvSFRQMXhLQWpveFFsR0tFV1VzNGljRVZwSjVfRlI0MFBlS2dzalJSeGpfeTBqeHNfR2RiYUVQM2s2Qi1KSW1mdEd4V2V2NWR1R2NMTGJsM0xMYTBqMzVQY2N4M0tCV3hPbjFQRTBwR3FxUDZSLTM0QXRhQ2ZEdUtLNXltWFk3Smk4TVA5aG1GTEZxcHg3eW5ZRnFQQQ?oc=5",
+        "pub": "2026-12-04T16:29:00+00:00",
+        "outlet": "Univision"
+       },
+       {
         "title": "Economía de EEUU pierde 6,000 puestos en noviembre, pero tasa de desempleo baja al 4%",
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWldoVXlSRmEwbVpzMzZnVTJlOE9leC00VV9wbi1RRkZoMFFnY0dHRi0yYjMwSWljcVlmT3VxaEpqTEhYTlJWYTZ2TWtEOWY3dTNsa3dEQTlBeGlsa3VFZkg3YWl3VmM2U3pKaUt2QzQ5MXo2YkJyQzlwVEJXcnpyVFgzblo0SS1RU0lOZFNjWkg1SVZTQk8zZGJaaVVVLVdCOTJ4MkxmcFk0OG5kTmNvTjZucVJ5cXcyVUxhbkJFNGwzOGtGNFo5eTJEdEpULU1zX3gzMTVWSHM?oc=5",
         "pub": "2026-12-04T15:17:00+00:00",
@@ -414,12 +420,6 @@
         "title": "Dinero - Página 1287",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13Ym5qSVBYVERQaWh1ekJQdC1Kd3U3T0NlanFBYkc4ejV0NUYzMFZLNkx0S19pMUdiRUhjUVdpTmpwcFRGTm13RE1zeS15NlB1S3NUR3hUUkRlandY?oc=5",
         "pub": "2026-12-04T09:34:33+00:00",
-        "outlet": "Univision"
-       },
-       {
-        "title": "¿Qué efectos tiene para las remesas un dólar fuerte? Los envíos a México rompieron récords en octubre",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ2Y0ZVFGRk9RT2RHNDVFT2RVRURucVNqSm1CVFZKVDFhc2VXMDc3RW5DZGZrYlF0dG9OMlNtdE16dHhLY3pzY01oekxGRktqYndlSkZrRF94S3BfdkV2Y2NMSDdqb2w3NkdtRlVQNTlxNUNwc3Q4a09rLUZqQ2JHa3ROcS1PRVhmWUdBVW9EMlpGTkhYZUJ3MEFsWm1ib1lXbHFMM2d4Mk16MEZ6VEdVQ1g1bkduaGg3VHc2azM1ZHpaelF1ZmZCNzZR?oc=5",
-        "pub": "2026-12-05T04:12:36+00:00",
         "outlet": "Univision"
        },
        {
@@ -485,27 +485,27 @@
         "outlet": "Fox News"
        },
        {
-        "title": "Championship Saturday betting guide: Odds for all five title games and four best bets",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHBGRlIyZXJNdVVJR3dKZEpjTkNwbFZMRjhFeHJiTmJ3TE1POXYyWTBlTWUxOS1EOFFNWkIyWEJudE5pZTJ0Q2RxcFhWY3dWX0dNenlELTZHMHlCUWFybTJhZDZwemdhMWpIU3pRanU2YU1xNDM1b1NKS3daV1kwY0RoMTlUbXdVSUVEQWZCWjlDc1pwYmozaXp6UnFTUHFBTjV6VXVyMHh5R0w3Y0U0bVpR?oc=5",
-        "pub": "2026-12-05T12:34:48+00:00",
-        "outlet": "Fox News"
-       },
-       {
-        "title": "Jaime Pressly arrested for DUI after allegedly blowing triple the legal limit following BMW crash",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2x6UU9maWJrTU8taHhjdzZrZ0pLQ1NlbVdaM3pQOU1DMFdYdTRVaExUemJfOVZnaG93S2V6VkVuaFZvZnlTM2diWmZXb2lTeENzUkU2dF9CQ29VMFYzb2ZSV045WlBTTXB0RlZnbXBkZlRTXzJxTmpJbU1rSHY5WWpzbXN6aEJSa1dKZXl3eTdLMjdqZ3ZGSnM2T3cwRmtOd09uUjFRYlVrRUxrR0hQWnRQZUtqZm9TdUhzbUlB?oc=5",
-        "pub": "2026-12-04T18:33:57+00:00",
-        "outlet": "Fox News"
-       },
-       {
         "title": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaE5GWFB5VzRveDJuZUtPVlp5N0k3YklBcnlmV21MUE5nY2owei1yRG5HOWpGUjJyOS1GWjEyajR6LWtvSG1zaVhZVkUwVU42aDdseURZbmFkQTdEUkR6SmpYTk1qT19weWJ1SDZTVXJrNUEyQXdkYlVWV0ZRRlR1Y0tpb2l0eWFMbzFBZUs3b2xISWlnVVdxMVYtSndQX0l5c09xatIBqgFBVV95cUxOVU5FWkcwQTRhbDVvc1k0ckx4dWN3TjJ5X2NxeEt5U3Frdm5CdXYyd29OUDVoTFhFamVmTDk3SjZvNXZoNlFTLWo0Snhpb3BfeDhnZVpQSDZ1cm9KaEktR2diMExscFZsWm1fWl9sVnBLeENpNXNXX3Nza2FWZDhoUjY1aXFicFJWQ3RDeXpRYmhFSVRXNFJQN2U1WjhUaThVYzNBUlplSF9yZw?oc=5",
         "pub": "2026-12-04T20:16:53+00:00",
         "outlet": "Fox News"
        },
        {
-        "title": "Georgia-Texas get the SEC’s last dance, but Indiana and UCLA have the most to lose in conference title finale",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTkoxaFlDRC1QY0pONE9kekxoQTBaRmE5YzFETERrazVaVGZGVnRIeW9vcHIwMG1fSUdGRXNTMGJ6VkNycFBkZDFsZ2NmQXowRXFqR1cxUE1QWE0tRVhhRk1OeWdFQmtJSS13NXdEU19YZ05udUlTRXZDcmZRbEtKbDBZSXF0Q0YwYlNoLURwZWZpZGw4cEtmSGJ2NzlYQ24tLVR5SG4xQXR4dTlvczhYdjBEMnJIQlhzSnNESlg2amh5Zw?oc=5",
-        "pub": "2026-12-05T12:25:43+00:00",
+        "title": "American brothers buy bankrupt $1B Obama-era solar plant for $7M — bet big on turning it around",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVZUMVE3SHlrMHpyR3VaYWxaX1ZWcEo1Vm5Vc0tyYjJzcEpFaGNfNGg1eGlVMy0zZEctOHRqYkYzZlVtaFp4T3NISzJ4RnRZZ2llUHN4Tmh0YlEtVlItOGgwYlNNVlR0VUNnakdkWmRwYS1oaXJ1WHZkUWJDNUhDelJ6cHpSeU92ZlYyT3hjemV3bkh3TzV1WGpJLTVUeVc5M05paHZyNVQ0VjI0RkNQOUg5elLSAboBQVVfeXFMT2lORi1oel9ybWw5TFFxN3FQQmktaHJONVRETXp1eDZMQVZsWGVuaGdoQ1NvMzVfY2VqQzdlWFpiSFQ2LWp0SkNnNmJ4UUVNcVdtTjhnSHpXTXdGOVpXSWdYTVlxQ1RMNFNSNkF6MTh3dzlEZHk4WmFodHF5MHhpMFlIRlVVYnJhVnRMdmt6ZHNyaURCQVB6d1lRckZTdWNES2IydlJFWjRMV0dQZ1hRM25kVzUzSkthaGpB?oc=5",
+        "pub": "2026-12-05T10:59:49+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Nidal Hasan's victims paid the price for Washington’s political correctness",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3ZxTWtmRFkwLUJzWVFwb2taMGtKY0VrR0hXR2hsa0FOMklTdUttUmhpVkUteHhlYTBCa1VROXQyejhaUm5ZeXdpdzVxRDB3WGVBMmxON29yUDlBU2hWNTVqakItLWFZYWtFS2JFamxJWk5sZ19BNWhjT2NiYzE3MTc0NTZ3V0ZPcUpETjhqbC0ySzBkOGY2S3U0d9IBoAFBVV95cUxPRk5YckZIS3RUeW00UXBQWmZmZWpVUXEzQUtfaHUzaTJsX1BGWnpxTlJUVHVNOGJENk9mdnZtejB0b2x0V1Q4OTlCVk1xT05ZcXFPcWh2TFQ1NlJZZmpnV1hwcmMxaDUxX0xBbm9LM1NwUloxRTJqaC1oMGlIS3hMTkgwRlhjS2prREZROXA2cGFncUpsWFl1SGhKQnh4N2Vo?oc=5",
+        "pub": "2026-12-05T11:50:34+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Ohio State had a chance to play Alabama, but Buckeyes are opting-out of their postseason bowl game",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVdNNm1ZVXRVRU1hdUx1dWllWnpCcGozdlNlSElkMWI2cjhTR244X0dmU291Z3RCb1l1STJpLUxqUHprVkhYRmtOMXJDNUlDS0s1ZzVnSmttYkhxRXZvOGFfeU0zWlc5SHBTbjNXQmJqUDNIY3RkQS1uNEZFRWhwS3duOXd1OVlBSXE0UTlfOHQ1U3QtLUQ1SUgwSTBYdUtrWkw2SF9VY3g0MnQ2OGM0?oc=5",
+        "pub": "2026-12-04T21:16:24+00:00",
         "outlet": "Fox News"
        }
       ],
@@ -523,9 +523,9 @@
         "outlet": "Fox News"
        },
        {
-        "title": "MICHAEL RUIZ: State senator says New Yorkers must protect themselves after deadly Thanksgiving chef attack",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNFhDRV84TzczeDhLNUFBblNWMFFMWnpsTG5jN3hsLTNUcUs1TUM2bXZZb0lJTFgwb1pkaWNVakgwUHVvYktFNDlBQ05pbERTQjNkaElzamZmVjZpYlpqYklpVzhibktPeUFvYTN1ZnFMcHhHUXJCVXlQZmkyQXRXZERiWHpWeHRjbkRRMXQ0LWxhR0dkZF9QNjBnVkliSWZoYkxKbElfZUpwNXVCejRqanFJZWlZQmhqbF9lYzlfQzI3RHUwVnNlVDZENTnSAdIBQVVfeXFMUFB1N2RaTFN5dVpuNWJCZGZhOFpZNjd2VFlFQzNtQ2g4b2hvdDlGWjdtMXZEcnZfSXNmY24zSUxFWXROZlhJZGhRNU94QmdBdm5kcVZzaTgtaXhvcl92cXdMNG93djVyOUdzcXd4b0JjTVFjMl9CbGxmZll3ZE9YOENxTDB4dmE5ME96dWVobXVHOXd3TnFxU09TUTlVN3NnQUdScWdoSnJFUUVGR1JPRy1pQXZMcXZYT0NmMFVvYUIwNmY2VXRyaGlnN2FVLW9UNk5B?oc=5",
-        "pub": "2026-12-05T11:00:18+00:00",
+        "title": "Texas Tech choked away a Big 12 title. What Joey McGuire told Utah’s coach made it even worse | OutKick",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQczJEUFcxS3lGV0V5VmV4c1dGbk5NVkhWUHp0SzZ6amE0RTcwamdDY0YwdllnVUNrcWlPY2dWczFGaFNLMjBYa3NGUnREUHUzRkRtZERoRG9hS0kzWkQ3WjdYaUFpYkR3cWsxTGtzMVJMOEEzM1pBOUVleEpOaWJLeV9USnczczNldjMyOUZPWUk3SFp0bWo1RU8xVjdfUFZXVkZENEFFbE9Ed1BFNWFncEtWT0R2SGQxTTRkRHh4bw?oc=5",
+        "pub": "2026-12-05T14:50:07+00:00",
         "outlet": "Fox News"
        },
        {
@@ -535,15 +535,15 @@
         "outlet": "Fox News"
        },
        {
-        "title": "Texas Tech choked away a Big 12 title. What Joey McGuire told Utah’s coach made it even worse | OutKick",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQczJEUFcxS3lGV0V5VmV4c1dGbk5NVkhWUHp0SzZ6amE0RTcwamdDY0YwdllnVUNrcWlPY2dWczFGaFNLMjBYa3NGUnREUHUzRkRtZERoRG9hS0kzWkQ3WjdYaUFpYkR3cWsxTGtzMVJMOEEzM1pBOUVleEpOaWJLeV9USnczczNldjMyOUZPWUk3SFp0bWo1RU8xVjdfUFZXVkZENEFFbE9Ed1BFNWFncEtWT0R2SGQxTTRkRHh4bw?oc=5",
-        "pub": "2026-12-05T14:50:07+00:00",
-        "outlet": "Fox News"
-       },
-       {
         "title": "Christian charity responds to backlash from LGBTQ activists; fans rally for Brock Purdy's \"My Cause My Cleats\" | OutKick",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeE5YY3lxR1Z5VG1xY19jR3g3UTVoX2owVml3Mmp2eEExbWtySTB1SUtvQ0h3V3N1WXBUSlRoWnVnSXR3aFp6TWo1amI0eGUyVVAxMU9KZ0hVN3FWSWxtSXloNl8weDFpR0RJdUdFc19XNFFjLThESjl3YmhlSlB2RE5RTFVaczV5SG1xaDBvRWNlZXhqR0dOQTNhVk5XOUp1YmRnMmdFMzREdjFRWnY1RUVQY2NLNXVZc3BGTTRhMWRrSFNLaENqbXNFOHBtUQ?oc=5",
         "pub": "2026-12-04T17:09:53+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Ohio State's bowl opt-out effectively ends the career of college football's greatest wide receiver | OutKick",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFExejdITzI1a2FyYnp3eFpPS0hrWEhkWjl4Mk1pX1lEVFVyNzFTc0pEM3NteTIxUHRTX1R5YUN1OG51SVZUNGtIMENCajc0OGxVX2xSQ01aSU1ab3FiMTB3ejR6Ym82cGZOclZVMDFtNUZvS0h1d3Y5eFJDTlI1ZHVnQ3dEUjg5Y252b0Y5bDZnZldxWG5BYlpieFNoLURsTjBGRkg5N1Ntakp3NmlENzd5U0NBODFEam9jdjBITi1YLWNL?oc=5",
+        "pub": "2026-12-05T13:12:49+00:00",
         "outlet": "Fox News"
        }
       ],
