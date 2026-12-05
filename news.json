@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:19:09.854787+00:00",
+ "updated": "2026-12-05T09:16:49.793827+00:00",
  "categories": [
   {
    "id": "top",
@@ -49,17 +49,17 @@
         "outlet": "El País"
        },
        {
+        "title": "Reacciones tras las elecciones generales 29N, en directo | Francina Armengol se reúne con los líderes territoriales del PSOE antes del Comité Federal",
+        "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+        "pub": "2026-12-05T09:11:07+00:00",
+        "desc": "Isabel Díaz Ayuso visita Urda, escenario del accidente ferroviario en el que muerieron 69 personas",
+        "outlet": "El País"
+       },
+       {
         "title": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
         "link": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
         "pub": "2026-12-05T04:30:01+00:00",
         "desc": "El bloque de la derecha propone reducir los desembolsos del sector público, pero los expertos ven imposible una reducción ambiciosa sin tocar pensiones o sanidad",
-        "outlet": "El País"
-       },
-       {
-        "title": "Cómo se gestiona una coalición de gobierno: lo que la política tiene que aprender de la empresa a la hora de negociar",
-        "link": "https://elpais.com/economia/negocios/2026-12-05/como-se-gestiona-una-coalicion-de-gobierno-lo-que-la-politica-tiene-que-aprender-de-la-empresa-a-la-hora-de-negociar.html",
-        "pub": "2026-12-05T04:30:00+00:00",
-        "desc": "La búsqueda de acuerdos corporativos puede servir de referencia para el pacto de investidura que pretenden alcanzar PP y Vox. En toda alianza el nudo gordiano es el reparto del poder",
         "outlet": "El País"
        }
       ],
@@ -68,6 +68,12 @@
      {
       "name": "Univision",
       "items": [
+       {
+        "title": "ICE amplía su vigilancia a las redes sociales: ¿qué plataformas y qué publicaciones monitorea?",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVm0zb1lEUEsyLXdwRTVmZmpZekVwOGhNazBOajlSSnliREpLZVpzUkhsbWhfV2xwYnN6VVpvazlUYUQxWGtPN1doV2JoS2cwbTg3aXhHMzlhb09WbXJvNU9vMUlkQlo0ZHV6amFNUC1zTFhYTzhqb2NyZTZuSjc3b0Mwejd3Z3NMdEctNGNmbV96OVhiVnRJZ1U5N2Z5dTZkQXlGVE03S24xUm1TRDQ4NHF3cks4aEwwQ01IY1ZiU1lRTFZDdF81M1dVUjdBa2xwSWtWQg?oc=5",
+        "pub": "2026-12-04T22:03:30+00:00",
+        "outlet": "Univision"
+       },
        {
         "title": "Cuba denuncia \"flagrante violación\" de su espacio aéreo tras el sobrevuelo de una avioneta sobre La Habana",
         "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQkFmUl9WSXI3OW10UXBrZnN4TW8tM0RhaTQycGE0QkFzcjM1Vy0xRm5VeFVVYWJ6VkpwdlFrd194LWRLVkNXSnlwX3lvdXc1RGpxd2F6Ukc2d0JMa3R6dW42V2tfVFpHX0FCcTdYWVIyM2N3cWp2WGlremVFNmUzemF2ZUJMSFFGc2ptTHYzTXU2NVU0bTlkZHZTSjk3M1ctZ0dQellBdkZ6dGdWdnNzOWROQUZGSklJOGVSZTdVdkFOQ3JZSDBTS2ZfcnNERWZ6VndadzBTTVJ1UndDV1IwbVB6aEk1SC1DckE?oc=5",
@@ -91,12 +97,6 @@
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS3E0Vk4xTmZVeFhrOFlEV0NlQjhxTEJkRk05T2NNcFlXbGhyT190OFoyWnc2dVk5MG9iM0lRQkFScjg5c2xoMFdMdjAzXzRnNmY3RWFvWUFYV0Z6VldRbjNSdFU3TE4yb2FaWGFBRmhOTVpQMWh3bWJXYmU0RU9VQ1Q5LXFYZURLM0JFdTZndnVKZ0I1aXNRdWpoR0FudUgzTzk1X3JhNGxmTEVqWHIyY1VOUnF6OTlrT2VWR2NwcXg5YUJmR0hHcUxLeXB2dUdpQmJBbE5INA?oc=5",
         "pub": "2026-12-05T01:23:26+00:00",
         "outlet": "Univision"
-       },
-       {
-        "title": "Un hombre en libertad condicional murió tras secuestrar a una familia en Houston; cuatro agentes resultaron heridos",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOb05PSFpiOU9RSXdaY3NLMjl0ZnVFdzVobWI0RVNoUUYzT0IwNDdsdm9WTGZMazJIZEJKeThIWHJaM2VxU05xcFF5Zi1jZnhpb0ZVVVRadVE2WWdTRjFnckpLR1V6cGdEdEE1djgwZlpKWFd0MXVkeHFZcXVQYjZCS2JfdFRfRTRoVV9ndnFiVzl2LVNjTGNYclQwMmFrZUNhUE9iR2xMOThJeGpkUXVjZExaQ2pkMWhqUHBveVJPNVFPeFozUUFuaDdvanYtbkpvSlg4NWlGRlJQd2h0VkZieTBta1V1c0pDX3VhVmhpSFdpQjYw?oc=5",
-        "pub": "2026-12-05T02:20:33+00:00",
-        "outlet": "Univision"
        }
       ],
       "error": null
@@ -108,12 +108,6 @@
         "title": "Una avioneta sobrevuela La Habana y lanza panfletos que exigen el fin del régimen comunista",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX3JoX3FBWUp6NW1WYVd0dkFVbHdLbExhNWlMMGtlVy1OaVA1UkR3cl9wdzBxX3ZIbEo0R0dGT0NvcTUwQVE5U3NwRE5ocHFEa29HT0JGRXpUUjZJVk1Feml6ZF9qaklyTUZLSlE5WWw1UDROZTJkeFM2azJBU2p3Zl9VX3NMaFRqQklFQ2ZWWk40a3h6U1RrMzZMdFpwY2t0ZXYwZUxpbTFFR1R4WnVwcQ?oc=5",
         "pub": "2026-12-04T16:01:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
-        "title": "Jensen Huang perdió su autorización de seguridad y es “poco probable” que la recupere, según un funcionario de Trump",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc3Jnam03RV9oX0NfNmhScUIxLTd5WFhkZUEtVWl3R3RRNmJib1VHa2UzY2V0eXJaQm92VGpDS2wyOXRzR0hCbVg2c2JvQ3R2UVZOWnliRld2VkI5QUNaYndpSl9OMk9FRVBxbHBEaFM2bWw1OGE1elpnUm5BMUVjaTJ4TXdoWTQyNFNQdHJ0LXdYTi1DYUhVSlQyTHNUZm9ibU5fWnN5d2VuMHVuOXJqazR5X0U2YTFodERPT2tsQjd6UlE?oc=5",
-        "pub": "2026-12-05T04:04:00+00:00",
         "outlet": "Telemundo"
        },
        {
@@ -129,9 +123,15 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "“Estaba aterrorizada”: la mujer detenida por ICE junto a su padre en el aeropuerto de Seattle exige que los liberen",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNDVNR29RYU5rSTBaeXpiZUVuYXRLN0NOcnk4MXRlRnNuWmdDS21vdUxyWW9JcWQtVkhBVllVSlJoVTM0WXRRYnk5LUt3SEVNVmg5SXVYeVhma01raHZxRlY1TkZGeGl6bWQ0SmNMd1E3OTFRUEM0Vjc4Wk5hRF9GajgwOHRyeUpZWFNzUUtQYVFwLW5XVE9TUG0xTTZPdUtxcTlSa29lcUtnNjFVbVAwbnF6QWtfTXFaUFNaZE1LV1haeWhjTjg5TVk4TQ?oc=5",
-        "pub": "2026-12-04T17:14:14+00:00",
+        "title": "Jensen Huang perdió su autorización de seguridad y es “poco probable” que la recupere, según un funcionario de Trump",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc3Jnam03RV9oX0NfNmhScUIxLTd5WFhkZUEtVWl3R3RRNmJib1VHa2UzY2V0eXJaQm92VGpDS2wyOXRzR0hCbVg2c2JvQ3R2UVZOWnliRld2VkI5QUNaYndpSl9OMk9FRVBxbHBEaFM2bWw1OGE1elpnUm5BMUVjaTJ4TXdoWTQyNFNQdHJ0LXdYTi1DYUhVSlQyTHNUZm9ibU5fWnN5d2VuMHVuOXJqazR5X0U2YTFodERPT2tsQjd6UlE?oc=5",
+        "pub": "2026-12-05T04:04:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Trump anuncia que Michael Waltz será el próximo secretario de prensa de la Casa Blanca",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNME1GZ0UtMnB3RHBZWERzWEU4VHJISGtrS2tVZGVJUlNpMHdTeXdVamh3TmxWb1d0dE80VzFqd1EwWjU0MTBfUFlUOXI1TEZKOVlUTk9ILTc2dDJrZVFfQ3VwMmdOVmhwX0xUeE5KQlkxVHNHWFY2SUlzNkRxeGk3dktfZ2tZbGtsQnptUmhCTy11NGQtUEl2ZDJpYzZlbGtaZHVsTktNbndEZU4wZnllZ0tGSlRBVmMyUFBzUWNZRnJpVmluaGNQNll3U0pUVzZkck84SjdHV0k0LUQ0aGJmcjNB?oc=5",
+        "pub": "2026-12-05T04:35:00+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -155,15 +155,15 @@
         "outlet": "El País"
        },
        {
-        "title": "Resultados Jornada Copa del Rey 2026/2027 Dieciseisavos",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaERUN09vVlZmeDJiVVd4SmxOeTh3d0FKYlVYaVpPblZZSi1EMlNocmxVcmtZeWJNNlRkUHkxZ3poaGZNdTg1b3RrMFk1Uk1RbEVOOVdiQWxNQ0Q5dGRrcHFKWDVXMFpSQmdJSTliZ2hmeV9GbU10WEd5VnhXOTdDT29wUS1mWlgzVC1jdXZJSkdPc0N2X2VkcmxFVQ?oc=5",
-        "pub": "2026-12-04T19:17:05+00:00",
-        "outlet": "El País"
-       },
-       {
         "title": "La sobredosis de realidad de Simeone desaira al Atlético",
         "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSml5S2toejdJQmNWNUJSM1E4Y09wYnUyYVFZSkdKYVZQT3R2QmI1dDZDRkdLVUNQdzNYTkRwdFRTdWZIVGZWWXZTT3Q4MkJtV0gtekRkcG9CR1YwOUdiLWVRdm9YNWVXVmFydi1PRldtcE1zQ0JERU1lTDN5WTVsYW5uLXBES1M4bXA4Y0xZN1RndU5TdzcyZzJMSlpfckd2MkNrYWV6c28zbmNmWEthU2E2LURNNWtuM0hTd0VobXlvWnJsY3FsZ1YwdnZUSXIzSk5XbGZaOTRTWUFYTnQxelFOcjFqcHo5S2ww0gH_AUFVX3lxTE9hMjZzeHdZbDFadm5zOXhnUUtBVlp6elVZX0l5WlZmSW1YUlppTWV2bm14N2gtV1pMTDlMOWlWTWdOUVBkOWlwNVNvVTFnaWtCeUh3QllGS2h6WEcyelI4RGZRanc1T3pmbDUtZGh0Wm1sa2VRQ2F3ZXVDY25mWW8zd1F3b09tUU1zQURGajFnS0hSVGctLU5OeUVIUkMyV29objBlQ29tRVIyZzRwTjlqemxxWE5TNEVsd2ZpQXlSN3M1RXVUZFphRlZ4ZlFkREZVejBWdzd4UDVHc1MzbWtqMkdXQklCWDlEajhibThxSUF1LUI2ODBoLW15U2xGVQ?oc=5",
         "pub": "2026-12-03T12:42:26+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "Resultados Jornada Copa del Rey 2026/2027 Dieciseisavos",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaERUN09vVlZmeDJiVVd4SmxOeTh3d0FKYlVYaVpPblZZSi1EMlNocmxVcmtZeWJNNlRkUHkxZ3poaGZNdTg1b3RrMFk1Uk1RbEVOOVdiQWxNQ0Q5dGRrcHFKWDVXMFpSQmdJSTliZ2hmeV9GbU10WEd5VnhXOTdDT29wUS1mWlgzVC1jdXZJSkdPc0N2X2VkcmxFVQ?oc=5",
+        "pub": "2026-12-04T19:17:05+00:00",
         "outlet": "El País"
        },
        {
@@ -185,6 +185,12 @@
         "outlet": "Univision"
        },
        {
+        "title": "La Corte Suprema no detendrá la ejecución por fusilamiento de Nidal Hasan, quien mató a 13 personas en Fort Hood",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTFB2TjVCMHh4OFJrWDVtaDJ4VFRoSXg1aVhUMTQyRzYxQWJqM1BGWFRwUlFvdnN4bl9PdEUtWldLT05kTDFUUGNUS1JtcEowUHNZb1VxUGtoX0U0aHJLWHNXT1BlcUZMMDNldzRlbFZDUnFnSk4xVWJEbms0SjIteUxKUmVIWFlJVjdob1JNM1NSWVFJRnprZjlSTGRWQ1A4OUhmbUkwMkNtM1h4OVREc09GVWRrdG5SZ2tkNjdxaWxKTl8xUmNoUi1zenVCaGE5TDdQdE9wR2J6N29lcDlBeTBFMXQ5TXo3Nmww?oc=5",
+        "pub": "2026-12-04T19:32:19+00:00",
+        "outlet": "Univision"
+       },
+       {
         "title": "Cruz Azul vs Toluca: ¿Dónde y cuándo ver en vivo la semifinal de vuelta de la Liga MX?",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnNfUXFZMjREYXBqY0ExUFA1MFBDN0g4RXZBQWFrUVBJNHlxYjAwX1FGMU9wSVdCTXpqcHJMTjEyTEdNaFBReW1jTy1RcktQQzdBOWNTcTBab1ZkRVNVdlBaMmlYNGJ4V3RNemZmRWNzVGh5dWVoTktYNThIRFNLTnZYUkd5UmFRQVdEVmJIaFlpZVVBUk5TV0hOTlhtZWx5VFRBMDNoTmdOOTVFMXdxTURMYU9ySUVfVVhyR28xRWs0UQ?oc=5",
         "pub": "2026-12-05T01:30:00+00:00",
@@ -197,15 +203,9 @@
         "outlet": "Univision"
        },
        {
-        "title": "LG2026",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ycmxqdmNOV1RMOHVtZndvQ1BRa20xVlVoMG9XZWZieXkzaTlWOWpiNWVYRWVndTNncmtyQ0JWcmg3cjl4OWJiWmwyWnBUYldZdld2Q3EyOHVMUQ?oc=5",
-        "pub": "2026-12-05T03:14:36+00:00",
-        "outlet": "Univision"
-       },
-       {
-        "title": "Aylín Mujica \"cierra\" el 2026 recordando a su hijo: “El año más difícil de mi vida…”",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNazMxMzAtQ1J3bl9oNTNvZ05zTENjU1FCa2JiMDlSU0dZb1dkYVZsbXlEdTFSOElIUWxfcmt2RDVBSHE1ZVV3Mi1Ub25aT3ZNd0U4VTQ0alBtdTZNdDhJUmtPajhaQUZVSWdIMHQzYU5PYzBhUUNBVTkwNDhyQ1V3NVd1bmNMSHMybVZZZWxXdVNLMHB5RE1WNjZDdVdxUDkxNWxNdFV2cTBmdFoxYXJwRnNaYXItSnVnZGEwOGNsMERNRU1LZXc?oc=5",
-        "pub": "2026-12-05T01:26:00+00:00",
+        "title": "Escorpión, horóscopo del sábado 5 de diciembre de 2026: Define hoy tu prioridad",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaldsdVBtalE1ZmdZYzQxYVZpRDFaTTh4UXc5Y2tNWFpTbEU2M0RLdlNWWU9FREYzazljbUN6N1NlSmZOaTE0NG9WX2RONUdURjRoS3c5bE5tUjI0aWhMMkdsamVZbDRQc19aWmFJQkZrVWJNUUdyeFJkMGU0OXlJQUFLMXF1VzgxZUxXcVdCQjRrcmFF?oc=5",
+        "pub": "2026-12-05T04:07:05+00:00",
         "outlet": "Univision"
        }
       ],
@@ -289,15 +289,15 @@
       "name": "Univision",
       "items": [
        {
-        "title": "Famosos",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJV05WSy1JZktGRjFObDJnNDUxdm1IOFFVWmF1cnlWUl9lQkszaTk5bWFITEszSnJYNmtBMXFVQ3Fia2xYcTlyWEFfa1RKMmRpTWxsTTRtMzA2RTlwYmc?oc=5",
-        "pub": "2026-12-05T03:12:51+00:00",
-        "outlet": "Univision"
-       },
-       {
         "title": "Lili Estefan, Maribel Guardia y más famosos presumen su árbol de Navidad",
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPelJNSnd5V0lxdzdSYS1hVE93bjZ5U0g3Um9XeW9uM0xTMDBrc29ISkhJQUhyWHVLc05GRE9pWG94dEszbF9qQ3UxeHp4WDEyX2ZLaWJHX2w2aWQ4NHprd2tpT0ljMVRLWExYSkxhNXd2dW5IVHVqdTYwaW9KTTkzUlQ1am14NWZnbHNUQzAxTVlHdVJhYlkyNkxXTUFFSUxxWHlVaXJBcmdvM3JmSkh0M3VGdFNaSld0M3EwQXNZd3E3T0ZtdjdPYVRscS1WN0xia2E3dg?oc=5",
         "pub": "2026-12-04T21:45:00+00:00",
+        "outlet": "Univision"
+       },
+       {
+        "title": "Famosos",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJV05WSy1JZktGRjFObDJnNDUxdm1IOFFVWmF1cnlWUl9lQkszaTk5bWFITEszSnJYNmtBMXFVQ3Fia2xYcTlyWEFfa1RKMmRpTWxsTTRtMzA2RTlwYmc?oc=5",
+        "pub": "2026-12-05T03:12:51+00:00",
         "outlet": "Univision"
        },
        {
@@ -349,9 +349,9 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Sergio Mayer llega a El Horno y responde a las calumnias en su contra",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSkVidmJERVB5blR6T3gyRUdqSnQ4bUJVLVpTVkViRE9ic0loNThpd0lrVVlPT3RRN0NvYWNvdThEXzA1S2pmRFBJMjlRUW5mMkNSNmRoVlRRUlBoSW1KNFZIQ2FEU0RiLXBJVDU5NkQ2eGk1eEhBZGUxQ2FqQ1NhQzlmS0d3eU4wYUVaR3hqQms1OVJEUE5VTmM0b3JfYS1OMkRQMkpNbm9tTTE1SlNWX2loT2ZIejhfWUdsVGdWNFAzZFR2cXJITUJsWTNNWUZoR1Z6RTBFc3hMVGdjQUI4MDRPX2o?oc=5",
-        "pub": "2026-12-03T08:30:00+00:00",
+        "title": "Trump responde con una medida ejecutiva al retiro del nombre del actor John Wayne de un aeropuerto en California",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb3ZsSGcyeWRfTDRoR09kUXAyS3kwWVBDR1Ziamh5Q3JUMTF5VERWQ1VMNzZaWFFGN1VFSE5YMGluTVNTQ2VRSWl2TXhVTFd4RkJUNUdrRl9iVzRBWXhMZTFhNzNnYVNQSFFPeWNOTVpreUpObWxJMnpUb095RmZMT3JKcWQ3ZHFoSlJDRHZmWjVPQXFoak96aGQ1RWhUN2lWTHA0TWJDTkpfM29CWEhmdDhpMWM1SWNtb3ptUnE5SXYzMXkydzlsNFUzRUxEWm0xOVRCeVpMOXlNZw?oc=5",
+        "pub": "2026-12-05T04:45:00+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -361,39 +361,8 @@
     "fin": [
      {
       "name": "El País",
-      "items": [
-       {
-        "title": "El PP busca un tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd1gtQkRvNlhQZjJuaHVXb1hMd2ozNGFiLUhiRFNyZ3oxM0JLS1g4aUdKbzc2WkJhM2pIcXIycENLUFhqUVN4c05OY0xtSVZ3ektacTlpdmdNV0xiYjZkMTdoVlhLLV9KR1FiSE9qTjlSbV9ZSHFvSHA1ZXpPUW92SUhZSVpPUG5XZlJLU29XS2JqLXlzVjNYcHp0Si1RQ1NFcVJpSmg3RngtbTc0MTQtcnJZTXpCZFJ2RV91YWU1Tzk0OVBZYk1FOFlXRnp3V3JQUlHSAeYBQVVfeXFMTnFaXzhjVmtvaU1CckRhTFpYTWFhMXdOQmRidEpPSGZpbHczTTVfelJxY1hJcktCOFN5OHIwblM0VXFtcEctX0xpSFMtMWdJT3pMakI3b0dYdDVhSm9wN2RFTW9IZjB4Qnd1dUtCRTQ4WFRpQzhFQ0xJTG5iVWZ2S2M4N29yeDNuMnZaRDYzNWJiVTRIak9fMzF5OXdkd0pxM252RXZJaUpoZm1IU2hYR21oc0xMWlYtcUo4cnBnLU9COGkxZmxrTkNWakZyWlNsQm1sRDlrQTcyTUs4SUtIY0hPRkNvVnc?oc=5",
-        "pub": "2026-12-04T04:45:01+00:00",
-        "outlet": "El País"
-       },
-       {
-        "title": "Los turistas británicos y estadounidenses alegran las cuentas de las hoteleras en el cierre de 2026",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRTVKVWxoS2FFY1FSSno3clZYRUNRNVVCOGlwU1RVY3ZQTE9kMGk2cXNqN1FnZ0JsQWtpMGlmOWNpcHAtUUxZblcxbVpWUmZfeGJ2ZS1EQkxncUpqRVExSzM4Mkc2ZnNGWXdabmh2bHotd3ZUbHE0NE1SeGdjeDA0WWVOMUhFdk91QUhKQ25obUE2MDBBQ3VGckFFUTllVnpMVEZ4MDNTM09UUmZ5WUVhR1paUEJPZVYySVpDZ2l5aGxkX0QxRjY2LXNFZ0VVdzBEem15YXJzTHRFeTdmdk9NMnNtWlNRYlA40gH8AUFVX3lxTE5JbENzbUwtcUxWOU1mX3dTcmRnU0pZUXM1em1LWWMtb0E0Xy12aEZxVFlac1Bobk1zaElGaUdpMEN2dUtvX2kwRkJMLWJQUGdvVHpUdkozNHRmS0c1RVcyb2ZrTDFraTRWd3V3NFJSSGhFUk41OHlhSnJCWkQ5U0FrU0R5S0N6dzVNb3ZQcUEwTDR1elJ1UXlMcmJHaFFxMFg5WVB0UVBzTlV2dVRXR2s3RUdfbm82NjFVdEJNTUg0TEVtbEt0eHZ3U2RkRWp0SDU4a2pMSUNGNndteDFBd2RwbzR0alp4ZHhMVGN3QXp0OFg5cWxhV2xPd192TA?oc=5",
-        "pub": "2026-12-04T12:41:23+00:00",
-        "outlet": "El País"
-       },
-       {
-        "title": "Amancio Ortega supera a Bernard Arnault y se convierte en la mayor fortuna de Europa",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSkNleS1EN1R5azFhd1Y4THB3ZkFhMFF3MWJ4Z3VmMmd6SHIybHI3Ny04MDlWd3h0c2ZIVm9uR1l6dUxNZm5tZURsX1FjR01aUDJCMXlRRmNhd2E5M3J0b25rUW9ieVdLSkl0blA0Nm43ejFIYk00QndUdXNIcTRuMml5bUtNT1d5Y1NUd3BkUHBqdFlaczg1R0QzbktKdzJ6dFFvTHAyUFM3WkRSUWR4WGlLMl8zVkIyTVdSSmxCeWcxZUhhdEdGa254dlVTZktjX2VjM9IB6AFBVV95cUxPYVRfOWZDbjUxbEVaOUpjZVNPZGlDeGFZRlhxVHRlSldyanZsUzVqbjRpbVFtd3RYTGltZXRVTFRhUDlaNU5SRG1pR1lYcUtVMlcyNTNCcXJ0cVJIbTl3aFE0bHA1d3RRcmFrRElDbVRna3RuR1l3WGc4aEVIWlBXeGNTY2xEbUluZVZsQUN0WkQ3Rm1DcXJjV0VzNF9QTmEwT1FWb21qN3dSOWxLaVRvaEtxdnJoUnphbFFlM3FaYl9OTUNlWm91V2JTRU9sVnFLYmtZTkh1NEZhMzcwcXYxQTdHTW81VmRv?oc=5",
-        "pub": "2026-12-04T09:35:18+00:00",
-        "outlet": "El País"
-       },
-       {
-        "title": "México se posiciona en los planes de de inversión de BlackRock: “Nos gusta, creemos que es una buena oportunidad”",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYzRpUGRqV0twMUhJUUVBZFQtd2NVc3dwaWdyaktvZDExWkhmMW5GcE9DWWJYaWFKMU05UVAyWkdNWVpaVlU4eENRaGZ5MTBUbjhTR01odFJYUWZQTVAzdWxuZW1VbUszdTlId3dkSGV4WTZ0cUFJdlllRWIxMUpZQlJUT1JsZVg2VDlMbWRVMkp5TDgwSG8tblpoMm1EN0xyTFc0YV9odGN3RHFzTm9OOGU5Z3MteUdINHRiLXVLVkU3UzEzendfY2tfYUF5NG9XNDlsemFnWFdya1BMdk1zdG1Ja1liSWFxQzRqT2k3U3pJd9IBhgJBVV95cUxONVNscW1qcXRlZGlCOVc5V1pBUVVpYjdpWjAzTTlBRVdqUVA4cTh0b2l5RmQ4NGxKQW9scDBwVi02TXAyN1hxMW5LdXFVQmtNNlV6b3hzSUYySW9MdUY1WEtzSlpOMFo2SG9fTEZJOXl2dTROb1Rtc2lhUU1CanBxeHgyX1FobEcxdXJqTXQyWHBkSkNZZzFHVVEtbVQtcFFSa042RFpmbGVwV3F0QXQ5NGpLcWMzaDZEVVc3bm1HTWZOcEpiR21jeUxpZExYd0lZU1h5R2pLaVJTdWJJVjNPS3ZnZWJ0Nk5fT3MwNkU4U3NoaTIySjZUdVhNREFvSERBSWxZREtR?oc=5",
-        "pub": "2026-12-04T09:30:00+00:00",
-        "outlet": "El País"
-       },
-       {
-        "title": "El mercado laboral de Estados Unidos se estancó en un noviembre marcado por las elecciones y la festividad de Acción de Gracias",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNnQ1M1lFV3Y1SU9SUG1WMkxnYkliMHlOdGN2WEs1cU5Eei1xSS1BMUJNYXVKYXN6eUNudUlaVUFuVHp3Y1ZBdXE4ZHZsMFVoRUQ4NDRRZExPdGVLSjJFd2NRa0xnS1VjZlpKZWM0dk9HZW4wUjRXdktkcjg0T242eUozTl84N2x2dzdQcGVpT014ZHF6aEROXzBaR2FBOG9YZ1FBci1zNmRJUWFSNHVoQTF6UlZoS01LT09yVTVvYVRzRnBGNDFmODJUUUlfWWFtUklxTHl3Sm5jRVc1c09YSjc5RUVwUnJST1NpdzA2bkRhM2JDTUJIQUJ1ampZblZW?oc=5",
-        "pub": "2026-12-04T13:34:57+00:00",
-        "outlet": "El País"
-       }
-      ],
-      "error": null
+      "items": [],
+      "error": "No se pudo leer: HTTP Error 429: Too Many Requests"
      },
      {
       "name": "Univision",
@@ -459,9 +428,9 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "¿Qué hacer si no puedes pagar el deducible de tu seguro médico? Una experta responde",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcjRuTHpJcVZaZ0JPLW9KZkJzZmNHQjJURmVnT19jVnFTOVU5MElrWEpJNkhRVWN1eDVfSEZoUm1QVGhBTXlFZXNCQ1Z1TWs3anZDbkpSM2U2TTdnU2JEWUlzVkVVemJOOE1wblhrX0JCUmtZOHdQd25OVjhQRFJ1TzJFSEhSRHdndUQ2M2FWT0syakhmMXNQV0RPRFFFXzl6ZGxpZVhXdHM1cUE5ZHg2V0pfVE9VcWFpTTFwb2x0SnExV3dxUXlfQXFqODZTVldfZlVBZ0kwc2Z5MnNkWjRuc2pfV3UtX3BYa0RRUEI2QU1QaDQ?oc=5",
-        "pub": "2026-12-03T08:22:00+00:00",
+        "title": "Los sectores de salud, manufactura y construcción tienen un aumento de trabajadores",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPS2F1TzI0U2ZtR3hOcEZZQnFoYndUVVV4WUxEd09WM2NpbVkzTDl0N3h5am1GYXFxOGE5LTFlcmJYb1czR1Zhcnc5LXNGWURFTkN6SkF0eHhCcWZ0VzVFcU9VN0RlZEdkay0taFVGYV9YTFV6dEp3clpKWVNTcTlVV241Y1JUOVJleEd1ak5NdWU3eXRTRHhDaFFxaWVmY3ZxdFBNSTlDTUFSbE9jRjRYcVM3ZUphbFc4VTdoZkpkbzBtMzJxbFVuWm1xakFCOHIwWWxkN3hIcC1reHd2cDktZEhac1NWeTNlTlZPS252YTlnQS02S1hWTG9NNHRCWi15OVpyOXJOUQ?oc=5",
+        "pub": "2026-12-04T05:32:00+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -485,21 +454,21 @@
         "outlet": "Fox News"
        },
        {
-        "title": "Rubio's longtime 'trusted' adviser to exit top role at State Department: report",
+        "title": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaE5GWFB5VzRveDJuZUtPVlp5N0k3YklBcnlmV21MUE5nY2owei1yRG5HOWpGUjJyOS1GWjEyajR6LWtvSG1zaVhZVkUwVU42aDdseURZbmFkQTdEUkR6SmpYTk1qT19weWJ1SDZTVXJrNUEyQXdkYlVWV0ZRRlR1Y0tpb2l0eWFMbzFBZUs3b2xISWlnVVdxMVYtSndQX0l5c09xatIBqgFBVV95cUxOVU5FWkcwQTRhbDVvc1k0ckx4dWN3TjJ5X2NxeEt5U3Frdm5CdXYyd29OUDVoTFhFamVmTDk3SjZvNXZoNlFTLWo0Snhpb3BfeDhnZVpQSDZ1cm9KaEktR2diMExscFZsWm1fWl9sVnBLeENpNXNXX3Nza2FWZDhoUjY1aXFicFJWQ3RDeXpRYmhFSVRXNFJQN2U1WjhUaThVYzNBUlplSF9yZw?oc=5",
         "pub": "2026-12-04T20:16:53+00:00",
-        "outlet": "Fox News"
-       },
-       {
-        "title": "UConn takes on Illinois in a college basketball showdown with the over looking hard to resist",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnlkcjJQNFQ5NUx6bHg2WERodXZ2YVNlblgxdmJhMVFYUU5QZFA4ZXJfV2RZakJyOWVfZGlSTFNzcGI1ZVNPd004Y0xQc3AyYzRGLUpfOU1mdXp6M1hNa01yUkdnZHY3OEJ6eGxiZUEzM3JpR2hEMzY3MS1iUHVsWXUxT0RLZDVZNXg2eWRJbVRBazhCWk53dk1Fd0ZCUjFhZGVwQXJyOUhUajkteEsyTFdxUQ?oc=5",
-        "pub": "2026-12-04T18:23:01+00:00",
         "outlet": "Fox News"
        },
        {
         "title": "Christian charity responds to backlash from LGBTQ activists; fans rally for Brock Purdy's \"My Cause My Cleats\" | OutKick",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeE5YY3lxR1Z5VG1xY19jR3g3UTVoX2owVml3Mmp2eEExbWtySTB1SUtvQ0h3V3N1WXBUSlRoWnVnSXR3aFp6TWo1amI0eGUyVVAxMU9KZ0hVN3FWSWxtSXloNl8weDFpR0RJdUdFc19XNFFjLThESjl3YmhlSlB2RE5RTFVaczV5SG1xaDBvRWNlZXhqR0dOQTNhVk5XOUp1YmRnMmdFMzREdjFRWnY1RUVQY2NLNXVZc3BGTTRhMWRrSFNLaENqbXNFOHBtUQ?oc=5",
         "pub": "2026-12-04T17:09:53+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "UConn takes on Illinois in a college basketball showdown with the over looking hard to resist",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnlkcjJQNFQ5NUx6bHg2WERodXZ2YVNlblgxdmJhMVFYUU5QZFA4ZXJfV2RZakJyOWVfZGlSTFNzcGI1ZVNPd004Y0xQc3AyYzRGLUpfOU1mdXp6M1hNa01yUkdnZHY3OEJ6eGxiZUEzM3JpR2hEMzY3MS1iUHVsWXUxT0RLZDVZNXg2eWRJbVRBazhCWk53dk1Fd0ZCUjFhZGVwQXJyOUhUajkteEsyTFdxUQ?oc=5",
+        "pub": "2026-12-04T18:23:01+00:00",
         "outlet": "Fox News"
        },
        {
@@ -535,15 +504,15 @@
         "outlet": "Fox News"
        },
        {
-        "title": "If this video Jaxson Dart's model girlfriend made him dance in is any indication, his recovery is going well",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0szcWs5dnN4eWpOeG1zZkg1d3RoLWlfNTgzdDdBdlhvcHBQUFItbTVwLXVweEdxMG9sbTNnR09RenRfd1JfVGRCSVBkUUo1WVBfc01nRi1rYTE5LWhvV1dZR05PNmstaVJNOGtpVUp2VEU4dGdpT3lzWWtxeEI0czlhcWpkWndiTEswLXVSQjVjMGoyUlNrQl9uZVRybGs4NUxDN0d0MjNDWEFz?oc=5",
-        "pub": "2026-12-04T00:35:02+00:00",
+        "title": "Sarah Spain said ESPN was wrong to pass on her women’s sports show, so how’s it doing at iHeart?",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRlZLdF94dDEyRFBCRTN0dFNYODQydE5qVHM4dWZ2S1d6Y0FCeWdNZU9KMlNfQ2d0RGRuZ1FFUmpTU0RTUnctSjFiQnlEZmJ3VUlzTklHOGlvSlM2WWY5LVB4MC1PaW5xeXZVTGI4Ri1BLTZRUUVObXR3dzhlZ1lVc0lETVR5clIxMl90LUhDT2l6cEFQelozT2l6cUJmNy1iYnkyNlNMOFc2eFE?oc=5",
+        "pub": "2026-12-04T12:51:31+00:00",
         "outlet": "Fox News"
        },
        {
-        "title": "Judge restricts use of 'biological male' in hearing over Washington's voter-approved girls' sports law | OutKick",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN0tFRENQRk9qOXZINlVoVWRRMlFZU0I1TlhKejA3dGVCRG5vWWJPV2U0eVlTTy1JYVpQck9SZW9femMzUURWT2EtODFPc28wOWFQZmNGZFEyaUZYNllxSWdONm5RdkNmSU9EVl83MEE1U2pxVjZFVXpBd0ZkU0w5TDRhQmNObkZ5N1M0TnB6cVBXY1BsdnNsNDNSSlBhTWpGNkRGUHJFYlFVcU1UY2tGd3BRNU1IeEZrTGs1NXlZM3oxMmgy?oc=5",
-        "pub": "2026-12-03T21:56:16+00:00",
+        "title": "If this video Jaxson Dart's model girlfriend made him dance in is any indication, his recovery is going well",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0szcWs5dnN4eWpOeG1zZkg1d3RoLWlfNTgzdDdBdlhvcHBQUFItbTVwLXVweEdxMG9sbTNnR09RenRfd1JfVGRCSVBkUUo1WVBfc01nRi1rYTE5LWhvV1dZR05PNmstaVJNOGtpVUp2VEU4dGdpT3lzWWtxeEI0czlhcWpkWndiTEswLXVSQjVjMGoyUlNrQl9uZVRybGs4NUxDN0d0MjNDWEFz?oc=5",
+        "pub": "2026-12-04T00:35:02+00:00",
         "outlet": "Fox News"
        }
       ],
@@ -555,27 +524,27 @@
       "name": "Fox News",
       "items": [
        {
-        "title": "‘Baywatch’ stars Brooks Nader and Shay Mitchell strip down for ‘Playboy’",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGYxX3lickdKNGFZcEduZENJeFVHN2NQaFFqS2thMWlnSmpKcXNvbWZfTHhhQktfZnZfTTg5bVI0eGlZdnVablFtWjRyZjgzdTdvQnZ3WEQ1M21Pa3pBUmZjZ2dLTjlCbVpIOHQ4MHBjS2lJUWJoTDhDZ2hLVkkxNmpBRV9XRWRURTRYRExwTk43cVZuXzRUaDF1TXdxYU3SAaQBQVVfeXFMTU9IcjZUWHVZLXByUEpDbTZfeVAxdG1MVW9JRkMwYjY0TTMxdDdsX3ZZMTF1b3psQlJ1VHhLTUE2MjBhRGZ6VC1UTFNzdEo3YVlraENJbmVjU1NyTkhfNFZBRjJSUnlQckZQZG1kSHNzZE8wczR4Z2tFMUw4ekZrNno0VnRtLTFRWEJjdXE0RklJR2QwVC0wazc1UUhCMUUxZGlqazI?oc=5",
-        "pub": "2026-12-03T23:11:27+00:00",
-        "outlet": "Fox News"
-       },
-       {
         "title": "'Hawaii Five-O' star Chi McBride dead at 66",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWVp2Y0t5OVVPZ1AtZF9DNS1JSU82RTY0ell3TWhyT1d5MEd6NW44M2ItZ2ozRjdUSnVfVDZrVTVZN2RwMVFvd185dEc3RTM5Snh5Ym15VkR4YnMzbnZlZnpTZk95RnM2SjJhb0cyUU5NQlR1TTI4SndpdjBqbVluNHFn0gGHAUFVX3lxTE8zLWFIeDlGUzlHTENmWi1CRkwzVlZBZ3paM3ZFOVpNSnFVcF9lR0kyN1Zud2tsaTZsQ1ROTkhGMk85X3FwU3A5QmZhSElYMjBnYWFyb1RGanFkaDJRam1ZYUVQa25Ua29XZDlEcUdTOTY5X1g4cUNwUVF2eU1BTFVkdkpsWWtsQQ?oc=5",
         "pub": "2026-12-04T00:48:22+00:00",
         "outlet": "Fox News"
        },
        {
-        "title": "Country star Ella Langley stunned by ‘insane year’ of ‘jaw-dropping moments’ as surprises keep coming",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObURJd3A3MWZZTkg4VFFIUkpCOHpoVU1oR1dnNkJISzl5Zlo4d2tZb2ZGS3pVSjVZYk1SeW5LTEVlYUdxZEhvanBUWUdTaVRTQWhTV3dUQ0N1QlVRSFlkTUtRMW16OC1oOUg5a3EwUXpDRFM0YWxHMkZ1Nl9mcU8wLXRPTVBOWnNUNEV6bUdseHM0QXo4OWFyRjRHZ1k1dmRFcUd3dXNLUW5paVN6WEoxbkdQOGxFakVUMWl6a25ULUxOQmZy0gHKAUFVX3lxTE4ycy1jNkZvRnQ2bzNGMkFsTlp2V1c1NDVvbUJZcVdnVDVZTGVVSDdScVdicTR0T3l5TmZzYklhZWYwSlN4Sy12WUxWbHljLVpKV2JNVnppbk56NFBnX3RodnZMb1dJVTgwS19IcXJTdU5RcXl1ZHBLN0tXUmR0OENZYk1tRDNXSlhsLUlTM3BaNi03OWVhTmc3WHpRY0RRazl4M2lsRFhSY2h5YmpQLVJhbkxxRnNiV1JtemtzcTM3TFE0TWNxUmtXY2c?oc=5",
-        "pub": "2026-12-03T22:07:37+00:00",
+        "title": "‘Baywatch’ stars Brooks Nader and Shay Mitchell strip down for ‘Playboy’",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGYxX3lickdKNGFZcEduZENJeFVHN2NQaFFqS2thMWlnSmpKcXNvbWZfTHhhQktfZnZfTTg5bVI0eGlZdnVablFtWjRyZjgzdTdvQnZ3WEQ1M21Pa3pBUmZjZ2dLTjlCbVpIOHQ4MHBjS2lJUWJoTDhDZ2hLVkkxNmpBRV9XRWRURTRYRExwTk43cVZuXzRUaDF1TXdxYU3SAaQBQVVfeXFMTU9IcjZUWHVZLXByUEpDbTZfeVAxdG1MVW9JRkMwYjY0TTMxdDdsX3ZZMTF1b3psQlJ1VHhLTUE2MjBhRGZ6VC1UTFNzdEo3YVlraENJbmVjU1NyTkhfNFZBRjJSUnlQckZQZG1kSHNzZE8wczR4Z2tFMUw4ekZrNno0VnRtLTFRWEJjdXE0RklJR2QwVC0wazc1UUhCMUUxZGlqazI?oc=5",
+        "pub": "2026-12-03T23:11:27+00:00",
         "outlet": "Fox News"
        },
        {
         "title": "Charlie Sheen hasn’t dated in nine years after sober turnaround, says ‘eventually it’ll happen’",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc19BOVJ5T1dBLWkxVGRXQTBrZG9RYncwaEZncjJUTGkyM01wbjJZTVQ2UnIzMXlGeV9PWGJtNXNNNjFIRFVjRHpuRzI4WGZLODdsOS02ZnMtTXlIS0ZjM0tUV3BLZU9jcDNKTm5RNkpnQ2ZQcGJIbXlQQjI3TG4yb0Q3ZkZOcUcwYWtZVUF3U1BGZ0MxVWl6V2xjUVBQdUc2bUhqYWxqcUxmbmxUaXlrdENObVBoZVFrSmtEck9Ja09UcknSAcgBQVVfeXFMUE96X2lQSW1JSTJUdmhzd0pFNENJZURWNUdYR2ttUEdTQ1FLZm51cDh4c0lKRHNXSEpWVUZabnppU05HVTBfb0hwY0dfV043RDNFSTZUSGNyT2pWUzlnRHBxbHBNaF83WEdJdFBqdzBXU2F6YzRYWWZ2Si1BaVdhelNuNzNzdnFkYkdnY2RyakVCZl9IYmZDcUFYZ1NXVllReTFrd2R5UE9JR19fR1hFeFd3cTdWaEJyNHNUcWFTSldrN01ydlJsUjE?oc=5",
         "pub": "2026-12-04T00:00:52+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Country star Ella Langley stunned by ‘insane year’ of ‘jaw-dropping moments’ as surprises keep coming",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObURJd3A3MWZZTkg4VFFIUkpCOHpoVU1oR1dnNkJISzl5Zlo4d2tZb2ZGS3pVSjVZYk1SeW5LTEVlYUdxZEhvanBUWUdTaVRTQWhTV3dUQ0N1QlVRSFlkTUtRMW16OC1oOUg5a3EwUXpDRFM0YWxHMkZ1Nl9mcU8wLXRPTVBOWnNUNEV6bUdseHM0QXo4OWFyRjRHZ1k1dmRFcUd3dXNLUW5paVN6WEoxbkdQOGxFakVUMWl6a25ULUxOQmZy0gHKAUFVX3lxTE4ycy1jNkZvRnQ2bzNGMkFsTlp2V1c1NDVvbUJZcVdnVDVZTGVVSDdScVdicTR0T3l5TmZzYklhZWYwSlN4Sy12WUxWbHljLVpKV2JNVnppbk56NFBnX3RodnZMb1dJVTgwS19IcXJTdU5RcXl1ZHBLN0tXUmR0OENZYk1tRDNXSlhsLUlTM3BaNi03OWVhTmc3WHpRY0RRazl4M2lsRFhSY2h5YmpQLVJhbkxxRnNiV1JtemtzcTM3TFE0TWNxUmtXY2c?oc=5",
+        "pub": "2026-12-03T22:07:37+00:00",
         "outlet": "Fox News"
        },
        {
