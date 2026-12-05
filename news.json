@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:10:04.602613+00:00",
+ "updated": "2026-12-05T13:16:07.607505+00:00",
  "categories": [
   {
    "id": "top",
@@ -28,10 +28,17 @@
       "name": "El País",
       "items": [
        {
-        "title": "Reacciones tras las elecciones generales 29N, en directo | El PSOE respalda a Armengol y reivindica a Sánchez: “Os necesito en pie y luchando, la calle nos espera”",
+        "title": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+        "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
+        "pub": "2026-12-05T12:20:53+00:00",
+        "desc": "La presidenta de la dirección interina reivindica el legado de Sánchez y destaca su “dignidad enorme” en un cónclave que ha ovacionado al exsecretario general",
+        "outlet": "El País"
+       },
+       {
+        "title": "Reacciones tras las elecciones generales 29N, en directo | Los socialistas insisten en que no es el día para poner fecha al congreso, salvo López, que espera que sea “cuanto antes”",
         "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
-        "pub": "2026-12-05T12:06:03+00:00",
-        "desc": "El comité federal de los socialistas aprueba por unanimidad la comisión gestora que pilotará el partido | Los socialistas insisten en que no es el día para poner fecha al congreso extraordinario del p",
+        "pub": "2026-12-05T13:01:43+00:00",
+        "desc": "El PSOE respalda a Armengol y reivindica a Sánchez: “Os necesito en pie y luchando, la calle nos espera” | El comité federal de los socialistas aprueba por unanimidad la comisión gestora que pilotará ",
         "outlet": "El País"
        },
        {
@@ -53,13 +60,6 @@
         "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
         "pub": "2026-12-05T04:30:01+00:00",
         "desc": "La secretaria general completa más cinco años al frente de la organización con una estrategia que ha acabado por dilapidar el legado del partido",
-        "outlet": "El País"
-       },
-       {
-        "title": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
-        "link": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
-        "pub": "2026-12-05T04:30:01+00:00",
-        "desc": "El bloque de la derecha propone reducir los desembolsos del sector público, pero los expertos ven imposible una reducción ambiciosa sin tocar pensiones o sanidad",
         "outlet": "El País"
        }
       ],
@@ -111,12 +111,6 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "Noticias Telemundo 12/04",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYU1xMURSM0JSN0h0NTZEeE5hZ3R5VjBlZHh3UUtGZW9zWGwxLV9jZlJsOEdKakg3STBWTWZNN25menFrSjQwQUFnYWlSM2JjSlZjTENSaWl5d2hXRkF2eUV5QnJ1WUI5TndDcnZ1dEFzdmJzb214UzhHVmVCOExCbk9LZEJvUVFyQWNjcXkxbzM4TmsxS1ZiYzdpWHFjVDJqSGFOOFoyVFhNS0Z5WVB6NU10OF9VdzhocFp1c1BVUzJPc0E3ZjBKUE9qWQ?oc=5",
-        "pub": "2026-12-05T08:48:34+00:00",
-        "outlet": "Telemundo"
-       },
-       {
         "title": "Muere hombre que fue atacado en el metro de Nueva York tras una semana hospitalizado",
         "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZU82a2ZGd2hoeFV5WnZOdzlfWjJ4UmpGa2RVQl90anhOTEJHQmRzTTdpRVZOQWVBa0swaFFSZExpMGpjcjkxUmFzZ25WSWFTa2NGbFBpMmNUdENKdXZrdzdtNGZDQzdtcldFbFZMWUZiUC0wRzdua0xlN3VmYlliSkdYOU1OUkhxcFFocXpDZjdXRVZaWkhydTRmZEtzNWdsZEg3MGduTC1QQlp1QjkwbmlFN19JTjdBRWJMZGJ0YS1KQk9MckhFcWFSNTZTUWxpNUM2dEZ5dEp3Tjd2YVFGaXJfenJSdVdzb1E?oc=5",
         "pub": "2026-12-04T22:49:43+00:00",
@@ -126,6 +120,12 @@
         "title": "Un hombre resulta herido en un tiroteo de agentes de ICE en San Antonio, Texas",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS3FyN2VLTE40Qms3YkdBVTJ6Z1pBb1BiU2swUUsxdzl6RlVTYVU5bDVLLUdnMjVLWFN0c0x4dHljaE1JVnFyckQ0UWY4MTNTTTRLbDdPcEZxZFp5VGZJQjFRM19rbV90OGpvVVc1bl8xRHd6SzE1MFBqR3Nlc3RSMUJ5ejRfNWhfMG5XSkNhcERlamFadk9pdEtTcjNDbGlKM2syMnhCWlRSTVhrTWVJWjgyeWU?oc=5",
         "pub": "2026-12-04T23:59:44+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Noticias Telemundo 12/04",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYU1xMURSM0JSN0h0NTZEeE5hZ3R5VjBlZHh3UUtGZW9zWGwxLV9jZlJsOEdKakg3STBWTWZNN25menFrSjQwQUFnYWlSM2JjSlZjTENSaWl5d2hXRkF2eUV5QnJ1WUI5TndDcnZ1dEFzdmJzb214UzhHVmVCOExCbk9LZEJvUVFyQWNjcXkxbzM4TmsxS1ZiYzdpWHFjVDJqSGFOOFoyVFhNS0Z5WVB6NU10OF9VdzhocFp1c1BVUzJPc0E3ZjBKUE9qWQ?oc=5",
+        "pub": "2026-12-05T08:48:34+00:00",
         "outlet": "Telemundo"
        },
        {
@@ -161,15 +161,15 @@
         "outlet": "El País"
        },
        {
-        "title": "La sobredosis de realidad de Simeone desaira al Atlético",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSml5S2toejdJQmNWNUJSM1E4Y09wYnUyYVFZSkdKYVZQT3R2QmI1dDZDRkdLVUNQdzNYTkRwdFRTdWZIVGZWWXZTT3Q4MkJtV0gtekRkcG9CR1YwOUdiLWVRdm9YNWVXVmFydi1PRldtcE1zQ0JERU1lTDN5WTVsYW5uLXBES1M4bXA4Y0xZN1RndU5TdzcyZzJMSlpfckd2MkNrYWV6c28zbmNmWEthU2E2LURNNWtuM0hTd0VobXlvWnJsY3FsZ1YwdnZUSXIzSk5XbGZaOTRTWUFYTnQxelFOcjFqcHo5S2ww0gH_AUFVX3lxTE9hMjZzeHdZbDFadm5zOXhnUUtBVlp6elVZX0l5WlZmSW1YUlppTWV2bm14N2gtV1pMTDlMOWlWTWdOUVBkOWlwNVNvVTFnaWtCeUh3QllGS2h6WEcyelI4RGZRanc1T3pmbDUtZGh0Wm1sa2VRQ2F3ZXVDY25mWW8zd1F3b09tUU1zQURGajFnS0hSVGctLU5OeUVIUkMyV29objBlQ29tRVIyZzRwTjlqemxxWE5TNEVsd2ZpQXlSN3M1RXVUZFphRlZ4ZlFkREZVejBWdzd4UDVHc1MzbWtqMkdXQklCWDlEajhibThxSUF1LUI2ODBoLW15U2xGVQ?oc=5",
-        "pub": "2026-12-03T12:42:26+00:00",
-        "outlet": "El País"
-       },
-       {
         "title": "Alineaciones Kauno Zalgiris vs Riga | Conference League 2026/2027",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEV0LWNkSzR5QzUzM1FVdFpCeE4yRU5vbzdoRHZwX3M4RjVmTnNMSEtJdktmSjZ5TExwdWxONG5icUtJX0NsXzlFUkNSVEpaRHg4WFQ1NGNfSzN2V2ZoVG5FMmFTWElwaHowZktUd1VRd3oydnlyQ0x5b3g5MDA5cS1pVk92b3dMQTIzQXpCRnpXcXFjakYzcmJINUp2cG5ZeHB4bzd4cG9aOGhOUU1DNzh5RmxGRFRHUzJDNkNLTFM?oc=5",
         "pub": "2026-12-04T12:35:25+00:00",
+        "outlet": "El País"
+       },
+       {
+        "title": "Para celebrar su 36 cumpleaños, Adel Mechaal se regala un maratón",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMm1uMWM1Sk5lblM3Y1IxUUtNT0R0TEhBUWFuM0JiOWJOZU91VzhvX2trQ1Btd0tnVUZ2VDJqbHRuX1lkWllHSkc5OVM1WmpTN3JVN19qc05SZWwxMlVhaWx4MnQ0dURnUEszWFotTEZqWF9zQk1HM2l5dDVRejFPNFRQSDlzMUFwWndfMjk2Ml81dXVBbnFkekduUjNIdTg2RzE5YlQ1RDh0R3RLS2VsWXVmNGRHd1RoYzhLSF8ydXjSAcABQVVfeXFMUDJtbjFjNUpOZW5TN2NSMVFLTU9EdExIQVFhbjNCYjliTmVPdVc4b19ra0NQbXdLZ1VGdlQyamx0bl9ZZFpZR0pHOTlTNVpqUzdyVTdfanNOUmVsMTJVYWlseDJ0NHVEZ1BLM1haLUxGalhfc0JNRzNpeXQ1UXoxTzRUUEg5czFBcFp3XzI5NjJfNXV1QW5xZHpHblIzSHU4NkcxOWJUNUQ4dEd0S0tlbFl1ZjRkR3dUaGM4S0hfMnV4?oc=5",
+        "pub": "2026-12-04T19:30:53+00:00",
         "outlet": "El País"
        }
       ],
@@ -203,9 +203,9 @@
         "outlet": "Univision"
        },
        {
-        "title": "Piscis, horóscopo del sábado 5 de diciembre de 2026: Sin paciencia, no habrá abundancia",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0ZHek5JVUFNUmtaVXVoY01jYkpKNF9zTmoxVWptZVZ1dWRaN1owWm1Ud1JDZWE2Vk5uYVZMQUx3WDlXTERQME5TZ0NPdjJJbWpHS2hjeGY3VzhpTWhyWEQxNGZxQl9leGJESkFzRjJYX0RNdlNtSXdjblFPSW44YVJPeHI5Zlg2cGNaYkI1cEY?oc=5",
-        "pub": "2026-12-05T04:07:02+00:00",
+        "title": "NFL, NBA y futbol: así termina el calendario deportivo de 2026",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWdsN3lPS3M0Z0J5WWNINXdXa0Frc3UySmpIWkxhLWxFMjlGTmlsUEdZc2RlT3Bud2xiYXhObmllaGduRlRUdkFtNjNKS0VRVWdJMmR4aUo1cTFFTVZadWxDRC0xeW9lRnY1UUVPdkc5cHFfUF83WjZLWVhvSk81bEt5SUp3MEpGVWFLR0xFSHVGMk1VNm1ybXVTaGoycVRNLUx1TWhjTGt1c2pJcHZhYm12dVFvZw?oc=5",
+        "pub": "2026-12-04T12:01:20+00:00",
         "outlet": "Univision"
        }
       ],
@@ -233,15 +233,15 @@
         "outlet": "Telemundo"
        },
        {
-        "title": "¡Tottenham y Fulham reparten puntos! Bergvall rescata el empate 1-1 en la Premier League",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWWFZUU92T2p3LUtfcy1Qb29tTGRTdEpldzJNamFJS25CSVNzUzNGX1JHTjRacnJIZE1veFRkTnZxNDRLNUd0UmtuZ202RGpNdGhERTI0bnA4cjBYZUFYYlhIT2h2a1B2OXZJenR3STZNWWR4TjdXbkU3OWJaWUx3eHF6bzZwRXlXWDVEdVNuUDU2OWdoTHEzcEpYdmNkYWVyTkZ0anV5SjRmN2JiVW9wZlFENkh2VkZhTEFqYmpJUE9URllOaFRDcUU1NFBqYk5BdUczV2ZZakxubVgxZWxDTW9hTzlRbVNpczBF?oc=5",
-        "pub": "2026-12-03T19:42:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
         "title": "Miguel Layún confiesa que pensó en suicidarse",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSDFQWjc3U0swWVBDMW0yY1RMQ3ZBd0tGc0RqWExNSl85bWRlNVY4c0FQcTltS3p6YkJENmFCejZyUU8ySzZ0d1BjcW1nYmxiQ1R1T3BMbDVmaEk2Y0syeFNHNk1DcFU4WXBKTEExVjVfLXAzcVM1Q1BoSDB5OUxlWU1RZDNndExOaHB5NmVpWktzRi1KMC1fNHVTbUlRcmhUellVY0VOTWE5RTJfZXl1MQ?oc=5",
         "pub": "2026-12-04T07:36:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "¡Tottenham y Fulham reparten puntos! Bergvall rescata el empate 1-1 en la Premier League",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWWFZUU92T2p3LUtfcy1Qb29tTGRTdEpldzJNamFJS25CSVNzUzNGX1JHTjRacnJIZE1veFRkTnZxNDRLNUd0UmtuZ202RGpNdGhERTI0bnA4cjBYZUFYYlhIT2h2a1B2OXZJenR3STZNWWR4TjdXbkU3OWJaWUx3eHF6bzZwRXlXWDVEdVNuUDU2OWdoTHEzcEpYdmNkYWVyTkZ0anV5SjRmN2JiVW9wZlFENkh2VkZhTEFqYmpJUE9URllOaFRDcUU1NFBqYk5BdUczV2ZZakxubVgxZWxDTW9hTzlRbVNpczBF?oc=5",
+        "pub": "2026-12-03T19:42:00+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -435,12 +435,6 @@
       "name": "Telemundo",
       "items": [
        {
-        "title": "¿Está en riesgo su dinero en el banco? Un experto en ciberseguridad aclara las dudas",
-        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTWNudEVYaHRxTUplRWVBaEtDTVdrVVU5b01OczJSY1JEUkVnZXVjQnhhaHMtaEU0ZkN4OU55OE9YUTNkbU93YVR1MDdRUWFJYWIwY3h1M281ZkpIZ205bjE1LXdJQno2QVdDZDdrcEtGSWJoeGI0UVFpcEZ2Z09RWUNnaTZXWmdtejNKQWZpNFVwWGl0MkFJU3E1dVdGWF9oSEQ0NVFBVGVTTEpHNEs3Q1dHWTRfcVRBX3ZkUnhXU2VlYUo3Z0JhMlNDWDdDMFBDSVJYckxDRzFXLXNHV1ZIVC1HdlNjUFIxcTIyVnJ0WHpZaS0wRGVLVmtfaU1fU0JwcVFPUHB1cw?oc=5",
-        "pub": "2026-12-03T12:36:00+00:00",
-        "outlet": "Telemundo"
-       },
-       {
         "title": "Federico Valverde renueva su contrato con Real Madrid y Pochettino pasa horas oscuras",
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQazBxdE1HTWt2eWUyNkstOVltc21WZEpVRUxsSzY5aGVDYmFtUjlvLVF5S1FhOWZCcmZSYXh1SEQyX2FFcXhWaUZWcG1tVnlkMlpOcVlVWE5FZGxHZlhUMlRjQzZ5VG9hOHExeGRGWVpldURZUmNNOThQWFlnSTV3SEVXeHFoMS1pVWRuVUlEanJXYjJxX1o0bHREZmVxYl9mWlY2UUZaM1d6RHEwdXg0WXpVRTdvNkVEQ3BXeUZPbDM3SFg5TlB1WUJlck9NNVlBUjkzUDRkOVVoNy1n?oc=5",
         "pub": "2026-12-04T09:34:00+00:00",
@@ -462,6 +456,12 @@
         "title": "Se perdieron 6,000 puestos: el reporte de empleo de noviembre sorprende a los economistas",
         "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVS0wRUk5SjBleGRfNzYtSnBYWWF5OF9ob0N5YzZIOVowN21rNHdxOTJZeDFiT0VlWGU3MGEtaXc3cDE2amhKZE9GTHpkSmVCTUYya2RrTWlQR0x4cjY4YnlOS3hDMFNMSmdPV2wzX01DSjYteTJQMzJKQjdQOW9ISERxVC1IZmo5Y0xkaFltX0tiTWdHb19ueXZmbThqbGhRVktUQVk2MUd4WEw4VjQ5VDVzeHU5OUdjNndtWG9JQ2FQVmdWbjI4X25JVnRLdEpzWHJUc3c0b1pvNl9iYnZnSWZqZm16NnhxUjZuWU9qM3lHbm5iaFBQdFNBbk55VXpXWG1WSGxUZ01QMjQ?oc=5",
         "pub": "2026-12-04T07:07:00+00:00",
+        "outlet": "Telemundo"
+       },
+       {
+        "title": "Se prevé un nuevo aumento en los precios de los alquileres de viviendas en 2027",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNm9vRzJQVk5aUlhSU0kxQWNmRXFrazVZbmpiUEFLSThjclAzcDc4MHRyamJZa2tqNllRUzdfOWNUWUhmNVFXTU9waXlObnBtdnpQU21hQzhsV2JIZzk4MXFJbjNyc2Z2WTNjbTQ2bExOcno3TnVTblRfYklYX0JXZmh6eVNSd1BHd0tvM2c0cUJyLWhIV0xkVG9kbDJ3TnFBUllWRnZmQ1NrV2d6Q2pXU1lRd1lYWGJiN0ZWU19JNVNYNFhLbTZtdm1Bc2kzZC1iOFYxZUVvdnNMMFp2Y3ZDcE1GX1dvcHNTTjVqcW44WGxFelE?oc=5",
+        "pub": "2026-12-03T14:51:17+00:00",
         "outlet": "Telemundo"
        }
       ],
@@ -485,12 +485,6 @@
         "outlet": "Fox News"
        },
        {
-        "title": "Why Utah gets the moneyline pick over Texas Tech in the Big 12 Championship despite road game concerns | OutKick",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU2hQR1V2SGItYjFxWUxTa3IyVTA2M1RqVlFNQmNRSmRKeWtpSjN1V1pJdEVraHp5c0VrWFRuSXc4alJIcVdVNEd1QmcyV1o1QkJTQVJKaXZxVWNVVHhWXzFZX3QxLVhBVFRiaE1falZLQWI3TVZJMHlBb3FJQmZfMk8zSUJ2YlhjcWhnSFl5c2N3clFMQU9aX3hjOE5jRERiYjFTTVVNd19uTjNnc0NWc09pQWZSWGdwQWpqMEZkblVFSUhjeDlSUmFZaw?oc=5",
-        "pub": "2026-12-04T16:27:38+00:00",
-        "outlet": "Fox News"
-       },
-       {
         "title": "Jaime Pressly arrested for DUI after allegedly blowing triple the legal limit following BMW crash",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2x6UU9maWJrTU8taHhjdzZrZ0pLQ1NlbVdaM3pQOU1DMFdYdTRVaExUemJfOVZnaG93S2V6VkVuaFZvZnlTM2diWmZXb2lTeENzUkU2dF9CQ29VMFYzb2ZSV045WlBTTXB0RlZnbXBkZlRTXzJxTmpJbU1rSHY5WWpzbXN6aEJSa1dKZXl3eTdLMjdqZ3ZGSnM2T3cwRmtOd09uUjFRYlVrRUxrR0hQWnRQZUtqZm9TdUhzbUlB?oc=5",
         "pub": "2026-12-04T18:33:57+00:00",
@@ -503,9 +497,15 @@
         "outlet": "Fox News"
        },
        {
-        "title": "UConn takes on Illinois in a college basketball showdown with the over looking hard to resist",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnlkcjJQNFQ5NUx6bHg2WERodXZ2YVNlblgxdmJhMVFYUU5QZFA4ZXJfV2RZakJyOWVfZGlSTFNzcGI1ZVNPd004Y0xQc3AyYzRGLUpfOU1mdXp6M1hNa01yUkdnZHY3OEJ6eGxiZUEzM3JpR2hEMzY3MS1iUHVsWXUxT0RLZDVZNXg2eWRJbVRBazhCWk53dk1Fd0ZCUjFhZGVwQXJyOUhUajkteEsyTFdxUQ?oc=5",
-        "pub": "2026-12-04T18:23:01+00:00",
+        "title": "Why Utah gets the moneyline pick over Texas Tech in the Big 12 Championship despite road game concerns | OutKick",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU2hQR1V2SGItYjFxWUxTa3IyVTA2M1RqVlFNQmNRSmRKeWtpSjN1V1pJdEVraHp5c0VrWFRuSXc4alJIcVdVNEd1QmcyV1o1QkJTQVJKaXZxVWNVVHhWXzFZX3QxLVhBVFRiaE1falZLQWI3TVZJMHlBb3FJQmZfMk8zSUJ2YlhjcWhnSFl5c2N3clFMQU9aX3hjOE5jRERiYjFTTVVNd19uTjNnc0NWc09pQWZSWGdwQWpqMEZkblVFSUhjeDlSUmFZaw?oc=5",
+        "pub": "2026-12-04T16:27:38+00:00",
+        "outlet": "Fox News"
+       },
+       {
+        "title": "Taylor Swift pregnancy rumors take off as suburban moms spot major clue at Chiefs-Rams game",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdlBIWm1obHZFMXA3RmtPTldnSFZibW5TOEhLY2ZQQXNaR3dULWxiWHBzOTJqNGEwOHh0c0F3MUd4bTNjOGU1R3c3T293RXVyYndwdzdYbldjQkRjelU5dkJkdHVQd0FiR3hHTDItVUxFMy1ZakJla0lZQlJSc21BVEFvQkRKaVBrZU5LZXA0TWhLemRwN01GQlZVblprY0M5ZVZWdlgtUHFjeHhuMVVGa082cVAzZw?oc=5",
+        "pub": "2026-12-04T15:12:31+00:00",
         "outlet": "Fox News"
        }
       ],
@@ -517,15 +517,15 @@
       "name": "Fox News",
       "items": [
        {
-        "title": "Ohio State had a chance to play Alabama, but Buckeyes are opting-out of their postseason bowl game",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVdNNm1ZVXRVRU1hdUx1dWllWnpCcGozdlNlSElkMWI2cjhTR244X0dmU291Z3RCb1l1STJpLUxqUHprVkhYRmtOMXJDNUlDS0s1ZzVnSmttYkhxRXZvOGFfeU0zWlc5SHBTbjNXQmJqUDNIY3RkQS1uNEZFRWhwS3duOXd1OVlBSXE0UTlfOHQ1U3QtLUQ1SUgwSTBYdUtrWkw2SF9VY3g0MnQ2OGM0?oc=5",
-        "pub": "2026-12-04T21:16:24+00:00",
+        "title": "Who is Maureen McKee? Seattle judge who blocked girls' sports measure with a record of leniency for criminals",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVlZCN2c2SlhuZnFjVy1vTVY3cTdrdjVPajR4VGZYb0VuNWc4SW9qclNFY1RKQmdvekRuZC16eWRaQnhxWXk1bzJvZF8wZTJwUDczWXptNWlHRkpMX1JNck96MnphMURoN1YwajdBOS11WUZoN1cySkpmVVllb3hDM2pqMmNhYU5feE1BRF9JQ1V2TlBJaWpHUU1PUGNISTEtaloxQm9Xc25HbDNseXdvekh6aXc3VDVqTXRaUHVn?oc=5",
+        "pub": "2026-12-05T11:59:40+00:00",
         "outlet": "Fox News"
        },
        {
-        "title": "Ohio State might have to skip its postseason bowl game, as college football's landscape is ever changing | OutKick",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMGpjV2p2RU9FbV9xTW10LVM2dENhcm1VWWptaEoyQnlCNVFJekIwa1ZjNGpoU0RUbFhMS3lJWlRDcWs5QTc0b01INTRUR1FDQWVzWUcydkdUTjJyRjhoUmNWNC1xMllmQ3hUZDVQZ1JCeFR3NnEwYnRzb0pBc1FhUGhuRXpPSXl1Y1Nzb21KRWR1aWg3RS13SnN3dFRGRHRxNEh1RDEzUHVETmF6dVVGb28tWVZhNFFz?oc=5",
-        "pub": "2026-12-03T17:11:30+00:00",
+        "title": "Ohio State had a chance to play Alabama, but Buckeyes are opting-out of their postseason bowl game",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVdNNm1ZVXRVRU1hdUx1dWllWnpCcGozdlNlSElkMWI2cjhTR244X0dmU291Z3RCb1l1STJpLUxqUHprVkhYRmtOMXJDNUlDS0s1ZzVnSmttYkhxRXZvOGFfeU0zWlc5SHBTbjNXQmJqUDNIY3RkQS1uNEZFRWhwS3duOXd1OVlBSXE0UTlfOHQ1U3QtLUQ1SUgwSTBYdUtrWkw2SF9VY3g0MnQ2OGM0?oc=5",
+        "pub": "2026-12-04T21:16:24+00:00",
         "outlet": "Fox News"
        },
        {
@@ -535,15 +535,15 @@
         "outlet": "Fox News"
        },
        {
-        "title": "Fenway Sports Group reportedly made an unsolicited bid to buy the Boston Bruins and TD Garden | OutKick",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmFIcmJZRFN5dXh6cnZfeHJKblJrYlQ3OUV5ZGRNNmR5c3pUSG9nSUtHU2hCYUFpUWI3b3dVVVNQYURRRV9BUE1qcnZEZkpMaHFUTWJsSE83V3RDczdpTDNrRXEzVmw1SG5qalZVckR0YWs2U09Na1lJeHBaQUVfNlEyQ3Qzd1hOWG9qN0dQT1dlbkZCdVh0WGRIMDhVVFVhMG96RTJFdWtKQTFHcm5ocVZTWHVVcXhPcUE?oc=5",
-        "pub": "2026-12-04T22:35:03+00:00",
+        "title": "Ohio State might have to skip its postseason bowl game, as college football's landscape is ever changing | OutKick",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMGpjV2p2RU9FbV9xTW10LVM2dENhcm1VWWptaEoyQnlCNVFJekIwa1ZjNGpoU0RUbFhMS3lJWlRDcWs5QTc0b01INTRUR1FDQWVzWUcydkdUTjJyRjhoUmNWNC1xMllmQ3hUZDVQZ1JCeFR3NnEwYnRzb0pBc1FhUGhuRXpPSXl1Y1Nzb21KRWR1aWg3RS13SnN3dFRGRHRxNEh1RDEzUHVETmF6dVVGb28tWVZhNFFz?oc=5",
+        "pub": "2026-12-03T17:11:30+00:00",
         "outlet": "Fox News"
        },
        {
-        "title": "If this video Jaxson Dart's model girlfriend made him dance in is any indication, his recovery is going well",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0szcWs5dnN4eWpOeG1zZkg1d3RoLWlfNTgzdDdBdlhvcHBQUFItbTVwLXVweEdxMG9sbTNnR09RenRfd1JfVGRCSVBkUUo1WVBfc01nRi1rYTE5LWhvV1dZR05PNmstaVJNOGtpVUp2VEU4dGdpT3lzWWtxeEI0czlhcWpkWndiTEswLXVSQjVjMGoyUlNrQl9uZVRybGs4NUxDN0d0MjNDWEFz?oc=5",
-        "pub": "2026-12-04T00:35:02+00:00",
+        "title": "Fenway Sports Group reportedly made an unsolicited bid to buy the Boston Bruins and TD Garden | OutKick",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmFIcmJZRFN5dXh6cnZfeHJKblJrYlQ3OUV5ZGRNNmR5c3pUSG9nSUtHU2hCYUFpUWI3b3dVVVNQYURRRV9BUE1qcnZEZkpMaHFUTWJsSE83V3RDczdpTDNrRXEzVmw1SG5qalZVckR0YWs2U09Na1lJeHBaQUVfNlEyQ3Qzd1hOWG9qN0dQT1dlbkZCdVh0WGRIMDhVVFVhMG96RTJFdWtKQTFHcm5ocVZTWHVVcXhPcUE?oc=5",
+        "pub": "2026-12-04T22:35:03+00:00",
         "outlet": "Fox News"
        }
       ],
